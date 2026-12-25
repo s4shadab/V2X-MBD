@@ -1,0 +1,14 @@
+check,value
+duplicate messageID values,0
+fully duplicated rows (all loaded columns),0
+"duplicated (sender, sendTime) pairs",0
+vehicles with more than one class,0
+pseudonyms used by more than one vehicle,1
+sendTime min (s),240.602763370378
+sendTime max (s),86399.98493806412
+traffic periods (gaps > 30 min),1
+period 0 start-end (s),240.6-86400.0
+messages per vehicle min/median/max,1/115/1494
+genuine beacon interval median (s),1.0
+genuine beacon interval p95 (s),1.0
+vehicles in more than one partition,0

@@ -1,0 +1,11 @@
+stage,mean_us,median_us,p99_us,samples
+linking,5.59,2.9,46.9,2976272.0
+history features,38.4,32.5,136.4,2976272.0
+replay and density evidence,21.08,17.4,67.8,2976272.0
+road-map lookup,42.03,29.2,141.1,2976272.0
+classification (1 message),867.37,767.0,2680.23,5000.0
+evidence accumulation,15.6,13.9,45.8,5000.0
+"classification (batch of 100, per message)",105.8,107.69,140.95,49.0
+TreeSHAP explanation (1 message),34482.7,34420.6,38554.04,500.0
+end-to-end per message (features + 1-message classification + accumulation),990.07,,,
+"throughput, feature extraction only (messages/s)",7948.28,,,2976272.0

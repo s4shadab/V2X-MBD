@@ -1,0 +1,1505 @@
+sybil_identities,view,policy,model,class,messages,precision,recall,f1
+none,global observer,none,B_S,genuine,77591,0.8783,0.997,0.9339
+none,global observer,none,B_S,accelerationMultiplication,1512,0.6367,0.2295,0.3374
+none,global observer,none,B_S,constantPositionOffset,2827,0.0,0.0,0.0
+none,global observer,none,B_S,constantSpeedOffset,2384,0.9924,0.8708,0.9276
+none,global observer,none,B_S,dataReplay,2793,0.9303,0.9083,0.9192
+none,global observer,none,B_S,dosAttack,11427,1.0,0.9971,0.9986
+none,global observer,none,B_S,feignedBraking,1011,0.8178,0.1909,0.3095
+none,global observer,none,B_S,positionMirroring,3263,0.7625,0.0561,0.1045
+none,global observer,none,B_S,randomPositionOffset,3636,0.992,0.9876,0.9898
+none,global observer,none,B_S,randomSpeedOffset,4271,0.9768,0.9768,0.9768
+none,global observer,none,B_S,reversedHeading,3148,0.999,0.9895,0.9943
+none,global observer,none,B_S,suddenConstantSpeed,377,0.947,0.3793,0.5417
+none,global observer,none,B_S,suddenStop,1668,0.984,0.9604,0.9721
+none,global observer,none,B_S,timeDelayAttack,2235,0.0,0.0,0.0
+none,global observer,none,B_S,zeroSpeedReport,3598,0.9986,0.9978,0.9982
+none,global observer,none,B_M,genuine,77591,0.8796,0.9969,0.9346
+none,global observer,none,B_M,accelerationMultiplication,1512,0.5842,0.1951,0.2925
+none,global observer,none,B_M,constantPositionOffset,2827,0.0,0.0,0.0
+none,global observer,none,B_M,constantSpeedOffset,2384,0.9666,0.8981,0.9311
+none,global observer,none,B_M,dataReplay,2793,0.9218,0.908,0.9149
+none,global observer,none,B_M,dosAttack,11427,1.0,0.997,0.9985
+none,global observer,none,B_M,feignedBraking,1011,0.7586,0.1958,0.3113
+none,global observer,none,B_M,positionMirroring,3263,0.798,0.0739,0.1352
+none,global observer,none,B_M,randomPositionOffset,3636,0.992,0.9887,0.9904
+none,global observer,none,B_M,randomSpeedOffset,4271,0.9734,0.978,0.9757
+none,global observer,none,B_M,reversedHeading,3148,0.9994,0.9892,0.9943
+none,global observer,none,B_M,suddenConstantSpeed,377,0.8511,0.1061,0.1887
+none,global observer,none,B_M,suddenStop,1668,0.982,0.9502,0.9659
+none,global observer,none,B_M,timeDelayAttack,2235,0.0,0.0,0.0
+none,global observer,none,B_M,zeroSpeedReport,3598,0.9992,0.9975,0.9983
+none,global observer,none,P_M,genuine,77591,0.8797,0.9964,0.9344
+none,global observer,none,P_M,accelerationMultiplication,1512,0.6201,0.2288,0.3343
+none,global observer,none,P_M,constantPositionOffset,2827,0.0,0.0,0.0
+none,global observer,none,P_M,constantSpeedOffset,2384,0.9815,0.8662,0.9202
+none,global observer,none,P_M,dataReplay,2793,0.9317,0.947,0.9393
+none,global observer,none,P_M,dosAttack,11427,0.9998,0.997,0.9984
+none,global observer,none,P_M,feignedBraking,1011,0.7761,0.2057,0.3253
+none,global observer,none,P_M,positionMirroring,3263,0.8142,0.0457,0.0865
+none,global observer,none,P_M,randomPositionOffset,3636,0.9934,0.9887,0.991
+none,global observer,none,P_M,randomSpeedOffset,4271,0.9789,0.9787,0.9788
+none,global observer,none,P_M,reversedHeading,3148,0.9978,0.9886,0.9931
+none,global observer,none,P_M,suddenConstantSpeed,377,0.8987,0.3767,0.5308
+none,global observer,none,P_M,suddenStop,1668,0.9847,0.9652,0.9749
+none,global observer,none,P_M,timeDelayAttack,2235,0.0,0.0,0.0
+none,global observer,none,P_M,zeroSpeedReport,3598,0.9992,0.9953,0.9972
+none,global observer,60,B_S,genuine,77591,0.8718,0.9968,0.9301
+none,global observer,60,B_S,accelerationMultiplication,1512,0.6285,0.2216,0.3276
+none,global observer,60,B_S,constantPositionOffset,2827,0.0,0.0,0.0
+none,global observer,60,B_S,constantSpeedOffset,2384,0.9809,0.8414,0.9058
+none,global observer,60,B_S,dataReplay,2793,0.9244,0.8403,0.8803
+none,global observer,60,B_S,dosAttack,11427,1.0,0.9922,0.9961
+none,global observer,60,B_S,feignedBraking,1011,0.8151,0.1919,0.3106
+none,global observer,60,B_S,positionMirroring,3263,0.6693,0.0515,0.0956
+none,global observer,60,B_S,randomPositionOffset,3636,0.9896,0.9656,0.9774
+none,global observer,60,B_S,randomSpeedOffset,4271,0.9724,0.9497,0.9609
+none,global observer,60,B_S,reversedHeading,3148,0.9984,0.9698,0.9839
+none,global observer,60,B_S,suddenConstantSpeed,377,0.9841,0.1645,0.2818
+none,global observer,60,B_S,suddenStop,1668,0.9831,0.94,0.9611
+none,global observer,60,B_S,timeDelayAttack,2235,0.0,0.0,0.0
+none,global observer,60,B_S,zeroSpeedReport,3598,0.9961,0.9978,0.9969
+none,global observer,60,B_M,genuine,77591,0.8746,0.9969,0.9317
+none,global observer,60,B_M,accelerationMultiplication,1512,0.5903,0.1925,0.2903
+none,global observer,60,B_M,constantPositionOffset,2827,0.0,0.0,0.0
+none,global observer,60,B_M,constantSpeedOffset,2384,0.9644,0.8867,0.924
+none,global observer,60,B_M,dataReplay,2793,0.9171,0.8396,0.8766
+none,global observer,60,B_M,dosAttack,11427,1.0,0.9922,0.9961
+none,global observer,60,B_M,feignedBraking,1011,0.7606,0.1949,0.3102
+none,global observer,60,B_M,positionMirroring,3263,0.7778,0.0644,0.1189
+none,global observer,60,B_M,randomPositionOffset,3636,0.989,0.9678,0.9783
+none,global observer,60,B_M,randomSpeedOffset,4271,0.969,0.9576,0.9633
+none,global observer,60,B_M,reversedHeading,3148,0.9987,0.9701,0.9842
+none,global observer,60,B_M,suddenConstantSpeed,377,0.8571,0.1114,0.1972
+none,global observer,60,B_M,suddenStop,1668,0.9803,0.9526,0.9663
+none,global observer,60,B_M,timeDelayAttack,2235,0.0,0.0,0.0
+none,global observer,60,B_M,zeroSpeedReport,3598,0.9986,0.9967,0.9976
+none,global observer,60,P_M,genuine,77591,0.875,0.9945,0.931
+none,global observer,60,P_M,accelerationMultiplication,1512,0.6099,0.2037,0.3054
+none,global observer,60,P_M,constantPositionOffset,2827,0.0,0.0,0.0
+none,global observer,60,P_M,constantSpeedOffset,2384,0.9799,0.8607,0.9165
+none,global observer,60,P_M,dataReplay,2793,0.9242,0.9388,0.9314
+none,global observer,60,P_M,dosAttack,11427,0.9998,0.9943,0.9971
+none,global observer,60,P_M,feignedBraking,1011,0.7386,0.1118,0.1942
+none,global observer,60,P_M,positionMirroring,3263,0.5987,0.0288,0.055
+none,global observer,60,P_M,randomPositionOffset,3636,0.993,0.9689,0.9808
+none,global observer,60,P_M,randomSpeedOffset,4271,0.9804,0.971,0.9756
+none,global observer,60,P_M,reversedHeading,3148,0.9977,0.9698,0.9836
+none,global observer,60,P_M,suddenConstantSpeed,377,0.8788,0.3846,0.5351
+none,global observer,60,P_M,suddenStop,1668,0.9852,0.961,0.973
+none,global observer,60,P_M,timeDelayAttack,2235,0.0,0.0,0.0
+none,global observer,60,P_M,zeroSpeedReport,3598,0.9992,0.995,0.9971
+none,global observer,60s10,B_S,genuine,65376,0.8702,0.9968,0.9292
+none,global observer,60s10,B_S,accelerationMultiplication,1272,0.6182,0.2138,0.3178
+none,global observer,60s10,B_S,constantPositionOffset,2404,0.0,0.0,0.0
+none,global observer,60s10,B_S,constantSpeedOffset,1975,0.9774,0.8339,0.9
+none,global observer,60s10,B_S,dataReplay,2398,0.918,0.8219,0.8673
+none,global observer,60s10,B_S,dosAttack,9861,1.0,0.9916,0.9958
+none,global observer,60s10,B_S,feignedBraking,842,0.803,0.1888,0.3058
+none,global observer,60s10,B_S,positionMirroring,2777,0.6878,0.0547,0.1014
+none,global observer,60s10,B_S,randomPositionOffset,3056,0.9882,0.9627,0.9753
+none,global observer,60s10,B_S,randomSpeedOffset,3597,0.9731,0.9455,0.9591
+none,global observer,60s10,B_S,reversedHeading,2645,0.9984,0.9682,0.9831
+none,global observer,60s10,B_S,suddenConstantSpeed,323,0.9722,0.1084,0.195
+none,global observer,60s10,B_S,suddenStop,1341,0.985,0.9299,0.9567
+none,global observer,60s10,B_S,timeDelayAttack,1874,0.0,0.0,0.0
+none,global observer,60s10,B_S,zeroSpeedReport,3063,0.9958,0.9977,0.9967
+none,global observer,60s10,B_M,genuine,65376,0.8725,0.9968,0.9305
+none,global observer,60s10,B_M,accelerationMultiplication,1272,0.5764,0.1808,0.2753
+none,global observer,60s10,B_M,constantPositionOffset,2404,0.0,0.0,0.0
+none,global observer,60s10,B_M,constantSpeedOffset,1975,0.9584,0.8749,0.9148
+none,global observer,60s10,B_M,dataReplay,2398,0.914,0.8194,0.8641
+none,global observer,60s10,B_M,dosAttack,9861,1.0,0.9916,0.9958
+none,global observer,60s10,B_M,feignedBraking,842,0.7381,0.1841,0.2947
+none,global observer,60s10,B_M,positionMirroring,2777,0.7851,0.0684,0.1259
+none,global observer,60s10,B_M,randomPositionOffset,3056,0.9876,0.9666,0.977
+none,global observer,60s10,B_M,randomSpeedOffset,3597,0.9722,0.9513,0.9616
+none,global observer,60s10,B_M,reversedHeading,2645,0.9988,0.9679,0.9831
+none,global observer,60s10,B_M,suddenConstantSpeed,323,0.7407,0.0619,0.1143
+none,global observer,60s10,B_M,suddenStop,1341,0.9814,0.9426,0.9616
+none,global observer,60s10,B_M,timeDelayAttack,1874,0.0,0.0,0.0
+none,global observer,60s10,B_M,zeroSpeedReport,3063,0.998,0.9967,0.9974
+none,global observer,60s10,P_M,genuine,65376,0.8731,0.9959,0.9305
+none,global observer,60s10,P_M,accelerationMultiplication,1272,0.5991,0.2186,0.3203
+none,global observer,60s10,P_M,constantPositionOffset,2404,0.0213,0.0004,0.0008
+none,global observer,60s10,P_M,constantSpeedOffset,1975,0.97,0.8354,0.8977
+none,global observer,60s10,P_M,dataReplay,2398,0.9131,0.8891,0.9009
+none,global observer,60s10,P_M,dosAttack,9861,0.999,0.9914,0.9952
+none,global observer,60s10,P_M,feignedBraking,842,0.7523,0.1948,0.3094
+none,global observer,60s10,P_M,positionMirroring,2777,0.8222,0.04,0.0762
+none,global observer,60s10,P_M,randomPositionOffset,3056,0.9899,0.966,0.9778
+none,global observer,60s10,P_M,randomSpeedOffset,3597,0.9747,0.9433,0.9587
+none,global observer,60s10,P_M,reversedHeading,2645,0.9961,0.9584,0.9769
+none,global observer,60s10,P_M,suddenConstantSpeed,323,0.8972,0.2972,0.4465
+none,global observer,60s10,P_M,suddenStop,1341,0.981,0.9612,0.971
+none,global observer,60s10,P_M,timeDelayAttack,1874,0.0,0.0,0.0
+none,global observer,60s10,P_M,zeroSpeedReport,3063,0.9977,0.9951,0.9964
+none,global observer,mix,B_S,genuine,71673,0.8705,0.9968,0.9294
+none,global observer,mix,B_S,accelerationMultiplication,1419,0.6421,0.2213,0.3291
+none,global observer,mix,B_S,constantPositionOffset,2675,0.0,0.0,0.0
+none,global observer,mix,B_S,constantSpeedOffset,2173,0.9822,0.8362,0.9033
+none,global observer,mix,B_S,dataReplay,2617,0.9223,0.8258,0.8714
+none,global observer,mix,B_S,dosAttack,10794,1.0,0.9919,0.996
+none,global observer,mix,B_S,feignedBraking,888,0.7941,0.1824,0.2967
+none,global observer,mix,B_S,positionMirroring,2955,0.6833,0.0555,0.1027
+none,global observer,mix,B_S,randomPositionOffset,3386,0.9903,0.9637,0.9768
+none,global observer,mix,B_S,randomSpeedOffset,4005,0.9736,0.9476,0.9604
+none,global observer,mix,B_S,reversedHeading,3001,0.9976,0.9687,0.9829
+none,global observer,mix,B_S,suddenConstantSpeed,359,0.9796,0.1337,0.2353
+none,global observer,mix,B_S,suddenStop,1538,0.9843,0.935,0.959
+none,global observer,mix,B_S,timeDelayAttack,2085,0.0,0.0,0.0
+none,global observer,mix,B_S,zeroSpeedReport,3370,0.9961,0.9973,0.9967
+none,global observer,mix,B_M,genuine,71673,0.8732,0.9968,0.9309
+none,global observer,mix,B_M,accelerationMultiplication,1419,0.5951,0.1896,0.2875
+none,global observer,mix,B_M,constantPositionOffset,2675,0.0,0.0,0.0
+none,global observer,mix,B_M,constantSpeedOffset,2173,0.9603,0.879,0.9178
+none,global observer,mix,B_M,dataReplay,2617,0.914,0.8242,0.8668
+none,global observer,mix,B_M,dosAttack,10794,1.0,0.9919,0.996
+none,global observer,mix,B_M,feignedBraking,888,0.7162,0.1791,0.2865
+none,global observer,mix,B_M,positionMirroring,2955,0.7816,0.069,0.1269
+none,global observer,mix,B_M,randomPositionOffset,3386,0.9897,0.9666,0.978
+none,global observer,mix,B_M,randomSpeedOffset,4005,0.9703,0.9538,0.962
+none,global observer,mix,B_M,reversedHeading,3001,0.9976,0.969,0.9831
+none,global observer,mix,B_M,suddenConstantSpeed,359,0.8056,0.0808,0.1468
+none,global observer,mix,B_M,suddenStop,1538,0.9812,0.9493,0.965
+none,global observer,mix,B_M,timeDelayAttack,2085,0.0,0.0,0.0
+none,global observer,mix,B_M,zeroSpeedReport,3370,0.9985,0.9967,0.9976
+none,global observer,mix,P_M,genuine,71673,0.8735,0.9961,0.9308
+none,global observer,mix,P_M,accelerationMultiplication,1419,0.6266,0.2023,0.3058
+none,global observer,mix,P_M,constantPositionOffset,2675,0.0227,0.0004,0.0007
+none,global observer,mix,P_M,constantSpeedOffset,2173,0.9731,0.8481,0.9063
+none,global observer,mix,P_M,dataReplay,2617,0.9238,0.9075,0.9156
+none,global observer,mix,P_M,dosAttack,10794,0.9994,0.9925,0.996
+none,global observer,mix,P_M,feignedBraking,888,0.7867,0.1869,0.3021
+none,global observer,mix,P_M,positionMirroring,2955,0.8112,0.0393,0.0749
+none,global observer,mix,P_M,randomPositionOffset,3386,0.9921,0.9669,0.9794
+none,global observer,mix,P_M,randomSpeedOffset,4005,0.978,0.9538,0.9657
+none,global observer,mix,P_M,reversedHeading,3001,0.9959,0.9597,0.9774
+none,global observer,mix,P_M,suddenConstantSpeed,359,0.8705,0.337,0.4859
+none,global observer,mix,P_M,suddenStop,1538,0.9814,0.9616,0.9714
+none,global observer,mix,P_M,timeDelayAttack,2085,0.0,0.0,0.0
+none,global observer,mix,P_M,zeroSpeedReport,3370,0.9985,0.995,0.9967
+none,"receiver logs, send time, extra loss 0%",none,B_S,genuine,276496,0.8823,0.9976,0.9364
+none,"receiver logs, send time, extra loss 0%",none,B_S,accelerationMultiplication,4466,0.6263,0.2476,0.3549
+none,"receiver logs, send time, extra loss 0%",none,B_S,constantPositionOffset,8832,0.0,0.0,0.0
+none,"receiver logs, send time, extra loss 0%",none,B_S,constantSpeedOffset,8720,0.9766,0.8413,0.9039
+none,"receiver logs, send time, extra loss 0%",none,B_S,dataReplay,10878,0.9426,0.8359,0.886
+none,"receiver logs, send time, extra loss 0%",none,B_S,dosAttack,41869,1.0,0.9909,0.9955
+none,"receiver logs, send time, extra loss 0%",none,B_S,feignedBraking,3622,0.8553,0.1615,0.2717
+none,"receiver logs, send time, extra loss 0%",none,B_S,positionMirroring,9511,0.6463,0.0502,0.0931
+none,"receiver logs, send time, extra loss 0%",none,B_S,randomPositionOffset,12991,0.9873,0.9604,0.9737
+none,"receiver logs, send time, extra loss 0%",none,B_S,randomSpeedOffset,16205,0.9817,0.9448,0.9629
+none,"receiver logs, send time, extra loss 0%",none,B_S,reversedHeading,14323,0.9984,0.9714,0.9847
+none,"receiver logs, send time, extra loss 0%",none,B_S,suddenConstantSpeed,1351,0.9269,0.2065,0.3378
+none,"receiver logs, send time, extra loss 0%",none,B_S,suddenStop,5330,0.9719,0.9266,0.9487
+none,"receiver logs, send time, extra loss 0%",none,B_S,timeDelayAttack,7598,0.0,0.0,0.0
+none,"receiver logs, send time, extra loss 0%",none,B_S,zeroSpeedReport,13573,0.9965,0.9973,0.9969
+none,"receiver logs, send time, extra loss 0%",none,B_M,genuine,276496,0.885,0.9974,0.9378
+none,"receiver logs, send time, extra loss 0%",none,B_M,accelerationMultiplication,4466,0.5572,0.2094,0.3044
+none,"receiver logs, send time, extra loss 0%",none,B_M,constantPositionOffset,8832,0.0,0.0,0.0
+none,"receiver logs, send time, extra loss 0%",none,B_M,constantSpeedOffset,8720,0.9626,0.8923,0.9261
+none,"receiver logs, send time, extra loss 0%",none,B_M,dataReplay,10878,0.9323,0.832,0.8793
+none,"receiver logs, send time, extra loss 0%",none,B_M,dosAttack,41869,1.0,0.9909,0.9954
+none,"receiver logs, send time, extra loss 0%",none,B_M,feignedBraking,3622,0.7892,0.1737,0.2847
+none,"receiver logs, send time, extra loss 0%",none,B_M,positionMirroring,9511,0.7109,0.0732,0.1327
+none,"receiver logs, send time, extra loss 0%",none,B_M,randomPositionOffset,12991,0.9869,0.9653,0.976
+none,"receiver logs, send time, extra loss 0%",none,B_M,randomSpeedOffset,16205,0.9788,0.9514,0.9649
+none,"receiver logs, send time, extra loss 0%",none,B_M,reversedHeading,14323,0.9988,0.9712,0.9848
+none,"receiver logs, send time, extra loss 0%",none,B_M,suddenConstantSpeed,1351,0.9091,0.0814,0.1495
+none,"receiver logs, send time, extra loss 0%",none,B_M,suddenStop,5330,0.9685,0.9281,0.9479
+none,"receiver logs, send time, extra loss 0%",none,B_M,timeDelayAttack,7598,0.0,0.0,0.0
+none,"receiver logs, send time, extra loss 0%",none,B_M,zeroSpeedReport,13573,0.9987,0.9978,0.9983
+none,"receiver logs, send time, extra loss 0%",none,B_Rx,genuine,276496,0.8798,0.9971,0.9348
+none,"receiver logs, send time, extra loss 0%",none,B_Rx,accelerationMultiplication,4466,0.621,0.1563,0.2497
+none,"receiver logs, send time, extra loss 0%",none,B_Rx,constantPositionOffset,8832,0.0,0.0,0.0
+none,"receiver logs, send time, extra loss 0%",none,B_Rx,constantSpeedOffset,8720,0.9868,0.8427,0.9091
+none,"receiver logs, send time, extra loss 0%",none,B_Rx,dataReplay,10878,0.9319,0.8498,0.889
+none,"receiver logs, send time, extra loss 0%",none,B_Rx,dosAttack,41869,0.9998,0.9909,0.9953
+none,"receiver logs, send time, extra loss 0%",none,B_Rx,feignedBraking,3622,0.9193,0.1668,0.2823
+none,"receiver logs, send time, extra loss 0%",none,B_Rx,positionMirroring,9511,0.4386,0.038,0.0699
+none,"receiver logs, send time, extra loss 0%",none,B_Rx,randomPositionOffset,12991,0.9899,0.9664,0.978
+none,"receiver logs, send time, extra loss 0%",none,B_Rx,randomSpeedOffset,16205,0.9775,0.9521,0.9646
+none,"receiver logs, send time, extra loss 0%",none,B_Rx,reversedHeading,14323,0.9989,0.97,0.9842
+none,"receiver logs, send time, extra loss 0%",none,B_Rx,suddenConstantSpeed,1351,0.8704,0.0348,0.0669
+none,"receiver logs, send time, extra loss 0%",none,B_Rx,suddenStop,5330,0.9738,0.8709,0.9195
+none,"receiver logs, send time, extra loss 0%",none,B_Rx,timeDelayAttack,7598,0.0,0.0,0.0
+none,"receiver logs, send time, extra loss 0%",none,B_Rx,zeroSpeedReport,13573,0.9991,0.9961,0.9976
+none,"receiver logs, send time, extra loss 0%",none,P_M,genuine,276496,0.884,0.9967,0.937
+none,"receiver logs, send time, extra loss 0%",none,P_M,accelerationMultiplication,4466,0.5985,0.2443,0.347
+none,"receiver logs, send time, extra loss 0%",none,P_M,constantPositionOffset,8832,0.0,0.0,0.0
+none,"receiver logs, send time, extra loss 0%",none,P_M,constantSpeedOffset,8720,0.9703,0.8393,0.9001
+none,"receiver logs, send time, extra loss 0%",none,P_M,dataReplay,10878,0.9374,0.8478,0.8903
+none,"receiver logs, send time, extra loss 0%",none,P_M,dosAttack,41869,0.9991,0.9909,0.995
+none,"receiver logs, send time, extra loss 0%",none,P_M,feignedBraking,3622,0.7949,0.1883,0.3045
+none,"receiver logs, send time, extra loss 0%",none,P_M,positionMirroring,9511,0.743,0.0444,0.0837
+none,"receiver logs, send time, extra loss 0%",none,P_M,randomPositionOffset,12991,0.9887,0.9658,0.9771
+none,"receiver logs, send time, extra loss 0%",none,P_M,randomSpeedOffset,16205,0.9821,0.9522,0.9669
+none,"receiver logs, send time, extra loss 0%",none,P_M,reversedHeading,14323,0.997,0.9689,0.9828
+none,"receiver logs, send time, extra loss 0%",none,P_M,suddenConstantSpeed,1351,0.9246,0.3449,0.5024
+none,"receiver logs, send time, extra loss 0%",none,P_M,suddenStop,5330,0.9715,0.9353,0.9531
+none,"receiver logs, send time, extra loss 0%",none,P_M,timeDelayAttack,7598,0.0,0.0,0.0
+none,"receiver logs, send time, extra loss 0%",none,P_M,zeroSpeedReport,13573,0.9986,0.9967,0.9976
+none,"receiver logs, send time, extra loss 0%",none,P_Rx,genuine,276496,0.8829,0.9957,0.9359
+none,"receiver logs, send time, extra loss 0%",none,P_Rx,accelerationMultiplication,4466,0.6369,0.2156,0.3222
+none,"receiver logs, send time, extra loss 0%",none,P_Rx,constantPositionOffset,8832,0.0,0.0,0.0
+none,"receiver logs, send time, extra loss 0%",none,P_Rx,constantSpeedOffset,8720,0.9865,0.831,0.9021
+none,"receiver logs, send time, extra loss 0%",none,P_Rx,dataReplay,10878,0.929,0.8716,0.8994
+none,"receiver logs, send time, extra loss 0%",none,P_Rx,dosAttack,41869,0.9996,0.9907,0.9951
+none,"receiver logs, send time, extra loss 0%",none,P_Rx,feignedBraking,3622,0.8867,0.2766,0.4217
+none,"receiver logs, send time, extra loss 0%",none,P_Rx,positionMirroring,9511,0.5008,0.0311,0.0586
+none,"receiver logs, send time, extra loss 0%",none,P_Rx,randomPositionOffset,12991,0.9905,0.9654,0.9778
+none,"receiver logs, send time, extra loss 0%",none,P_Rx,randomSpeedOffset,16205,0.9743,0.9529,0.9634
+none,"receiver logs, send time, extra loss 0%",none,P_Rx,reversedHeading,14323,0.9991,0.9615,0.9799
+none,"receiver logs, send time, extra loss 0%",none,P_Rx,suddenConstantSpeed,1351,0.741,0.4574,0.5657
+none,"receiver logs, send time, extra loss 0%",none,P_Rx,suddenStop,5330,0.9722,0.8672,0.9167
+none,"receiver logs, send time, extra loss 0%",none,P_Rx,timeDelayAttack,7598,0.0,0.0,0.0
+none,"receiver logs, send time, extra loss 0%",none,P_Rx,zeroSpeedReport,13573,0.9992,0.9864,0.9928
+none,"receiver logs, receive time, extra loss 0%",none,B_S,genuine,276496,0.8844,0.7054,0.7848
+none,"receiver logs, receive time, extra loss 0%",none,B_S,accelerationMultiplication,4466,0.64,0.1382,0.2273
+none,"receiver logs, receive time, extra loss 0%",none,B_S,constantPositionOffset,8832,0.0,0.0,0.0
+none,"receiver logs, receive time, extra loss 0%",none,B_S,constantSpeedOffset,8720,0.9868,0.754,0.8548
+none,"receiver logs, receive time, extra loss 0%",none,B_S,dataReplay,10878,0.9531,0.458,0.6187
+none,"receiver logs, receive time, extra loss 0%",none,B_S,dosAttack,41869,0.2863,0.9909,0.4442
+none,"receiver logs, receive time, extra loss 0%",none,B_S,feignedBraking,3622,0.8883,0.0878,0.1598
+none,"receiver logs, receive time, extra loss 0%",none,B_S,positionMirroring,9511,0.6419,0.0254,0.0489
+none,"receiver logs, receive time, extra loss 0%",none,B_S,randomPositionOffset,12991,0.993,0.9375,0.9644
+none,"receiver logs, receive time, extra loss 0%",none,B_S,randomSpeedOffset,16205,0.9866,0.8596,0.9187
+none,"receiver logs, receive time, extra loss 0%",none,B_S,reversedHeading,14323,0.9985,0.9544,0.976
+none,"receiver logs, receive time, extra loss 0%",none,B_S,suddenConstantSpeed,1351,0.9128,0.1007,0.1813
+none,"receiver logs, receive time, extra loss 0%",none,B_S,suddenStop,5330,0.9788,0.5805,0.7288
+none,"receiver logs, receive time, extra loss 0%",none,B_S,timeDelayAttack,7598,0.0,0.0,0.0
+none,"receiver logs, receive time, extra loss 0%",none,B_S,zeroSpeedReport,13573,0.9968,0.9741,0.9854
+none,"receiver logs, receive time, extra loss 0%",none,B_M,genuine,276496,0.8851,0.588,0.7066
+none,"receiver logs, receive time, extra loss 0%",none,B_M,accelerationMultiplication,4466,0.5589,0.0999,0.1695
+none,"receiver logs, receive time, extra loss 0%",none,B_M,constantPositionOffset,8832,0.0,0.0,0.0
+none,"receiver logs, receive time, extra loss 0%",none,B_M,constantSpeedOffset,8720,0.9722,0.605,0.7459
+none,"receiver logs, receive time, extra loss 0%",none,B_M,dataReplay,10878,0.9415,0.417,0.578
+none,"receiver logs, receive time, extra loss 0%",none,B_M,dosAttack,41869,0.2249,0.9909,0.3665
+none,"receiver logs, receive time, extra loss 0%",none,B_M,feignedBraking,3622,0.8201,0.0881,0.1591
+none,"receiver logs, receive time, extra loss 0%",none,B_M,positionMirroring,9511,0.6962,0.0347,0.0661
+none,"receiver logs, receive time, extra loss 0%",none,B_M,randomPositionOffset,12991,0.9935,0.939,0.9655
+none,"receiver logs, receive time, extra loss 0%",none,B_M,randomSpeedOffset,16205,0.9874,0.8592,0.9188
+none,"receiver logs, receive time, extra loss 0%",none,B_M,reversedHeading,14323,0.9991,0.9316,0.9642
+none,"receiver logs, receive time, extra loss 0%",none,B_M,suddenConstantSpeed,1351,0.8906,0.0422,0.0806
+none,"receiver logs, receive time, extra loss 0%",none,B_M,suddenStop,5330,0.9725,0.4711,0.6347
+none,"receiver logs, receive time, extra loss 0%",none,B_M,timeDelayAttack,7598,0.0,0.0,0.0
+none,"receiver logs, receive time, extra loss 0%",none,B_M,zeroSpeedReport,13573,0.9991,0.9677,0.9832
+none,"receiver logs, receive time, extra loss 0%",none,B_Rx,genuine,276496,0.8809,0.5934,0.7091
+none,"receiver logs, receive time, extra loss 0%",none,B_Rx,accelerationMultiplication,4466,0.6104,0.0737,0.1315
+none,"receiver logs, receive time, extra loss 0%",none,B_Rx,constantPositionOffset,8832,0.0,0.0,0.0
+none,"receiver logs, receive time, extra loss 0%",none,B_Rx,constantSpeedOffset,8720,0.9909,0.5752,0.7279
+none,"receiver logs, receive time, extra loss 0%",none,B_Rx,dataReplay,10878,0.9393,0.4254,0.5856
+none,"receiver logs, receive time, extra loss 0%",none,B_Rx,dosAttack,41869,0.2165,0.9909,0.3553
+none,"receiver logs, receive time, extra loss 0%",none,B_Rx,feignedBraking,3622,0.9359,0.0806,0.1484
+none,"receiver logs, receive time, extra loss 0%",none,B_Rx,positionMirroring,9511,0.4489,0.0199,0.0381
+none,"receiver logs, receive time, extra loss 0%",none,B_Rx,randomPositionOffset,12991,0.9943,0.8584,0.9213
+none,"receiver logs, receive time, extra loss 0%",none,B_Rx,randomSpeedOffset,16205,0.9753,0.4799,0.6432
+none,"receiver logs, receive time, extra loss 0%",none,B_Rx,reversedHeading,14323,0.9992,0.8297,0.9066
+none,"receiver logs, receive time, extra loss 0%",none,B_Rx,suddenConstantSpeed,1351,0.8519,0.017,0.0334
+none,"receiver logs, receive time, extra loss 0%",none,B_Rx,suddenStop,5330,0.9763,0.44,0.6066
+none,"receiver logs, receive time, extra loss 0%",none,B_Rx,timeDelayAttack,7598,0.0,0.0,0.0
+none,"receiver logs, receive time, extra loss 0%",none,B_Rx,zeroSpeedReport,13573,0.9992,0.9542,0.9762
+none,"receiver logs, receive time, extra loss 0%",none,P_M,genuine,276496,0.8786,0.9973,0.9342
+none,"receiver logs, receive time, extra loss 0%",none,P_M,accelerationMultiplication,4466,0.5985,0.2443,0.347
+none,"receiver logs, receive time, extra loss 0%",none,P_M,constantPositionOffset,8832,0.0,0.0,0.0
+none,"receiver logs, receive time, extra loss 0%",none,P_M,constantSpeedOffset,8720,0.9702,0.8391,0.8999
+none,"receiver logs, receive time, extra loss 0%",none,P_M,dataReplay,10878,0.951,0.7118,0.8142
+none,"receiver logs, receive time, extra loss 0%",none,P_M,dosAttack,41869,0.9991,0.9909,0.995
+none,"receiver logs, receive time, extra loss 0%",none,P_M,feignedBraking,3622,0.7934,0.1866,0.3022
+none,"receiver logs, receive time, extra loss 0%",none,P_M,positionMirroring,9511,0.7282,0.0369,0.0702
+none,"receiver logs, receive time, extra loss 0%",none,P_M,randomPositionOffset,12991,0.9876,0.9658,0.9766
+none,"receiver logs, receive time, extra loss 0%",none,P_M,randomSpeedOffset,16205,0.985,0.9514,0.968
+none,"receiver logs, receive time, extra loss 0%",none,P_M,reversedHeading,14323,0.997,0.9689,0.9828
+none,"receiver logs, receive time, extra loss 0%",none,P_M,suddenConstantSpeed,1351,0.9174,0.3124,0.466
+none,"receiver logs, receive time, extra loss 0%",none,P_M,suddenStop,5330,0.9745,0.9017,0.9367
+none,"receiver logs, receive time, extra loss 0%",none,P_M,timeDelayAttack,7598,0.0,0.0,0.0
+none,"receiver logs, receive time, extra loss 0%",none,P_M,zeroSpeedReport,13573,0.9986,0.9967,0.9976
+none,"receiver logs, receive time, extra loss 0%",none,P_Rx,genuine,276496,0.8774,0.9963,0.9331
+none,"receiver logs, receive time, extra loss 0%",none,P_Rx,accelerationMultiplication,4466,0.6361,0.2161,0.3226
+none,"receiver logs, receive time, extra loss 0%",none,P_Rx,constantPositionOffset,8832,0.0,0.0,0.0
+none,"receiver logs, receive time, extra loss 0%",none,P_Rx,constantSpeedOffset,8720,0.9859,0.8331,0.9031
+none,"receiver logs, receive time, extra loss 0%",none,P_Rx,dataReplay,10878,0.9371,0.7145,0.8108
+none,"receiver logs, receive time, extra loss 0%",none,P_Rx,dosAttack,41869,0.9996,0.9907,0.9951
+none,"receiver logs, receive time, extra loss 0%",none,P_Rx,feignedBraking,3622,0.8866,0.2764,0.4214
+none,"receiver logs, receive time, extra loss 0%",none,P_Rx,positionMirroring,9511,0.4361,0.0233,0.0443
+none,"receiver logs, receive time, extra loss 0%",none,P_Rx,randomPositionOffset,12991,0.9899,0.9654,0.9775
+none,"receiver logs, receive time, extra loss 0%",none,P_Rx,randomSpeedOffset,16205,0.9799,0.9506,0.965
+none,"receiver logs, receive time, extra loss 0%",none,P_Rx,reversedHeading,14323,0.9991,0.9615,0.9799
+none,"receiver logs, receive time, extra loss 0%",none,P_Rx,suddenConstantSpeed,1351,0.7503,0.4604,0.5706
+none,"receiver logs, receive time, extra loss 0%",none,P_Rx,suddenStop,5330,0.9767,0.8585,0.9138
+none,"receiver logs, receive time, extra loss 0%",none,P_Rx,timeDelayAttack,7598,0.0,0.0,0.0
+none,"receiver logs, receive time, extra loss 0%",none,P_Rx,zeroSpeedReport,13573,0.9992,0.9867,0.9929
+none,"receiver logs, send time, extra loss 0%",mix,B_S,genuine,255008,0.875,0.9975,0.9322
+none,"receiver logs, send time, extra loss 0%",mix,B_S,accelerationMultiplication,4199,0.6248,0.2367,0.3434
+none,"receiver logs, send time, extra loss 0%",mix,B_S,constantPositionOffset,8309,0.0,0.0,0.0
+none,"receiver logs, send time, extra loss 0%",mix,B_S,constantSpeedOffset,7918,0.9712,0.8082,0.8822
+none,"receiver logs, send time, extra loss 0%",mix,B_S,dataReplay,10168,0.9344,0.7632,0.8401
+none,"receiver logs, send time, extra loss 0%",mix,B_S,dosAttack,39418,1.0,0.986,0.993
+none,"receiver logs, send time, extra loss 0%",mix,B_S,feignedBraking,3223,0.8425,0.1561,0.2634
+none,"receiver logs, send time, extra loss 0%",mix,B_S,positionMirroring,8606,0.5421,0.0494,0.0905
+none,"receiver logs, send time, extra loss 0%",mix,B_S,randomPositionOffset,12247,0.9852,0.9402,0.9622
+none,"receiver logs, send time, extra loss 0%",mix,B_S,randomSpeedOffset,15251,0.9819,0.9193,0.9496
+none,"receiver logs, send time, extra loss 0%",mix,B_S,reversedHeading,13522,0.9972,0.9516,0.9739
+none,"receiver logs, send time, extra loss 0%",mix,B_S,suddenConstantSpeed,1305,0.9787,0.0705,0.1315
+none,"receiver logs, send time, extra loss 0%",mix,B_S,suddenStop,4806,0.9703,0.9047,0.9364
+none,"receiver logs, send time, extra loss 0%",mix,B_S,timeDelayAttack,7045,0.0,0.0,0.0
+none,"receiver logs, send time, extra loss 0%",mix,B_S,zeroSpeedReport,12787,0.9948,0.9968,0.9958
+none,"receiver logs, send time, extra loss 0%",mix,B_M,genuine,255008,0.8783,0.9973,0.934
+none,"receiver logs, send time, extra loss 0%",mix,B_M,accelerationMultiplication,4199,0.5581,0.2003,0.2948
+none,"receiver logs, send time, extra loss 0%",mix,B_M,constantPositionOffset,8309,0.0,0.0,0.0
+none,"receiver logs, send time, extra loss 0%",mix,B_M,constantSpeedOffset,7918,0.9572,0.8645,0.9085
+none,"receiver logs, send time, extra loss 0%",mix,B_M,dataReplay,10168,0.924,0.7584,0.833
+none,"receiver logs, send time, extra loss 0%",mix,B_M,dosAttack,39418,1.0,0.986,0.9929
+none,"receiver logs, send time, extra loss 0%",mix,B_M,feignedBraking,3223,0.7514,0.1623,0.2669
+none,"receiver logs, send time, extra loss 0%",mix,B_M,positionMirroring,8606,0.6969,0.0687,0.125
+none,"receiver logs, send time, extra loss 0%",mix,B_M,randomPositionOffset,12247,0.9849,0.9464,0.9652
+none,"receiver logs, send time, extra loss 0%",mix,B_M,randomSpeedOffset,15251,0.9786,0.9294,0.9534
+none,"receiver logs, send time, extra loss 0%",mix,B_M,reversedHeading,13522,0.9976,0.952,0.9743
+none,"receiver logs, send time, extra loss 0%",mix,B_M,suddenConstantSpeed,1305,0.8817,0.0628,0.1173
+none,"receiver logs, send time, extra loss 0%",mix,B_M,suddenStop,4806,0.9663,0.9309,0.9483
+none,"receiver logs, send time, extra loss 0%",mix,B_M,timeDelayAttack,7045,0.0,0.0,0.0
+none,"receiver logs, send time, extra loss 0%",mix,B_M,zeroSpeedReport,12787,0.9986,0.9971,0.9978
+none,"receiver logs, send time, extra loss 0%",mix,B_Rx,genuine,255008,0.8738,0.9969,0.9313
+none,"receiver logs, send time, extra loss 0%",mix,B_Rx,accelerationMultiplication,4199,0.6378,0.151,0.2442
+none,"receiver logs, send time, extra loss 0%",mix,B_Rx,constantPositionOffset,8309,0.0,0.0,0.0
+none,"receiver logs, send time, extra loss 0%",mix,B_Rx,constantSpeedOffset,7918,0.9786,0.8218,0.8934
+none,"receiver logs, send time, extra loss 0%",mix,B_Rx,dataReplay,10168,0.9231,0.7796,0.8453
+none,"receiver logs, send time, extra loss 0%",mix,B_Rx,dosAttack,39418,0.9998,0.986,0.9928
+none,"receiver logs, send time, extra loss 0%",mix,B_Rx,feignedBraking,3223,0.9107,0.1582,0.2696
+none,"receiver logs, send time, extra loss 0%",mix,B_Rx,positionMirroring,8606,0.3836,0.0337,0.062
+none,"receiver logs, send time, extra loss 0%",mix,B_Rx,randomPositionOffset,12247,0.988,0.9486,0.9679
+none,"receiver logs, send time, extra loss 0%",mix,B_Rx,randomSpeedOffset,15251,0.976,0.9309,0.9529
+none,"receiver logs, send time, extra loss 0%",mix,B_Rx,reversedHeading,13522,0.9983,0.9511,0.9741
+none,"receiver logs, send time, extra loss 0%",mix,B_Rx,suddenConstantSpeed,1305,0.8444,0.0291,0.0563
+none,"receiver logs, send time, extra loss 0%",mix,B_Rx,suddenStop,4806,0.9691,0.8689,0.9163
+none,"receiver logs, send time, extra loss 0%",mix,B_Rx,timeDelayAttack,7045,0.0,0.0,0.0
+none,"receiver logs, send time, extra loss 0%",mix,B_Rx,zeroSpeedReport,12787,0.9989,0.9945,0.9967
+none,"receiver logs, send time, extra loss 0%",mix,P_M,genuine,255008,0.8783,0.9964,0.9336
+none,"receiver logs, send time, extra loss 0%",mix,P_M,accelerationMultiplication,4199,0.6009,0.2241,0.3265
+none,"receiver logs, send time, extra loss 0%",mix,P_M,constantPositionOffset,8309,0.0364,0.0007,0.0014
+none,"receiver logs, send time, extra loss 0%",mix,P_M,constantSpeedOffset,7918,0.963,0.8147,0.8827
+none,"receiver logs, send time, extra loss 0%",mix,P_M,dataReplay,10168,0.9283,0.8049,0.8622
+none,"receiver logs, send time, extra loss 0%",mix,P_M,dosAttack,39418,0.9985,0.987,0.9927
+none,"receiver logs, send time, extra loss 0%",mix,P_M,feignedBraking,3223,0.7636,0.1744,0.2839
+none,"receiver logs, send time, extra loss 0%",mix,P_M,positionMirroring,8606,0.7715,0.0396,0.0754
+none,"receiver logs, send time, extra loss 0%",mix,P_M,randomPositionOffset,12247,0.9876,0.9479,0.9673
+none,"receiver logs, send time, extra loss 0%",mix,P_M,randomSpeedOffset,15251,0.9829,0.9338,0.9577
+none,"receiver logs, send time, extra loss 0%",mix,P_M,reversedHeading,13522,0.9953,0.9458,0.9699
+none,"receiver logs, send time, extra loss 0%",mix,P_M,suddenConstantSpeed,1305,0.9129,0.3372,0.4924
+none,"receiver logs, send time, extra loss 0%",mix,P_M,suddenStop,4806,0.9673,0.9299,0.9482
+none,"receiver logs, send time, extra loss 0%",mix,P_M,timeDelayAttack,7045,0.0,0.0,0.0
+none,"receiver logs, send time, extra loss 0%",mix,P_M,zeroSpeedReport,12787,0.9984,0.9965,0.9975
+none,"receiver logs, send time, extra loss 0%",mix,P_Rx,genuine,255008,0.8771,0.9956,0.9326
+none,"receiver logs, send time, extra loss 0%",mix,P_Rx,accelerationMultiplication,4199,0.6466,0.2096,0.3165
+none,"receiver logs, send time, extra loss 0%",mix,P_Rx,constantPositionOffset,8309,0.0,0.0,0.0
+none,"receiver logs, send time, extra loss 0%",mix,P_Rx,constantSpeedOffset,7918,0.9813,0.8068,0.8855
+none,"receiver logs, send time, extra loss 0%",mix,P_Rx,dataReplay,10168,0.9199,0.824,0.8693
+none,"receiver logs, send time, extra loss 0%",mix,P_Rx,dosAttack,39418,0.9992,0.9864,0.9927
+none,"receiver logs, send time, extra loss 0%",mix,P_Rx,feignedBraking,3223,0.872,0.2662,0.4079
+none,"receiver logs, send time, extra loss 0%",mix,P_Rx,positionMirroring,8606,0.4592,0.0294,0.0553
+none,"receiver logs, send time, extra loss 0%",mix,P_Rx,randomPositionOffset,12247,0.9898,0.9482,0.9686
+none,"receiver logs, send time, extra loss 0%",mix,P_Rx,randomSpeedOffset,15251,0.976,0.9346,0.9548
+none,"receiver logs, send time, extra loss 0%",mix,P_Rx,reversedHeading,13522,0.9983,0.9331,0.9646
+none,"receiver logs, send time, extra loss 0%",mix,P_Rx,suddenConstantSpeed,1305,0.7343,0.4215,0.5355
+none,"receiver logs, send time, extra loss 0%",mix,P_Rx,suddenStop,4806,0.9688,0.8581,0.9101
+none,"receiver logs, send time, extra loss 0%",mix,P_Rx,timeDelayAttack,7045,0.0,0.0,0.0
+none,"receiver logs, send time, extra loss 0%",mix,P_Rx,zeroSpeedReport,12787,0.999,0.9858,0.9924
+none,"receiver logs, send time, extra loss 10%",mix,B_S,genuine,229580,0.8707,0.9974,0.9298
+none,"receiver logs, send time, extra loss 10%",mix,B_S,accelerationMultiplication,3769,0.6191,0.2372,0.343
+none,"receiver logs, send time, extra loss 10%",mix,B_S,constantPositionOffset,7500,0.0,0.0,0.0
+none,"receiver logs, send time, extra loss 10%",mix,B_S,constantSpeedOffset,7110,0.9683,0.7979,0.8749
+none,"receiver logs, send time, extra loss 10%",mix,B_S,dataReplay,9134,0.941,0.7468,0.8327
+none,"receiver logs, send time, extra loss 10%",mix,B_S,dosAttack,35469,1.0,0.9679,0.9837
+none,"receiver logs, send time, extra loss 10%",mix,B_S,feignedBraking,2886,0.8223,0.1459,0.2478
+none,"receiver logs, send time, extra loss 10%",mix,B_S,positionMirroring,7773,0.492,0.0355,0.0662
+none,"receiver logs, send time, extra loss 10%",mix,B_S,randomPositionOffset,11001,0.9791,0.9317,0.9548
+none,"receiver logs, send time, extra loss 10%",mix,B_S,randomSpeedOffset,13720,0.9788,0.9101,0.9432
+none,"receiver logs, send time, extra loss 10%",mix,B_S,reversedHeading,12120,0.9966,0.9463,0.9708
+none,"receiver logs, send time, extra loss 10%",mix,B_S,suddenConstantSpeed,1158,0.9649,0.0475,0.0905
+none,"receiver logs, send time, extra loss 10%",mix,B_S,suddenStop,4282,0.9718,0.901,0.935
+none,"receiver logs, send time, extra loss 10%",mix,B_S,timeDelayAttack,6352,0.0,0.0,0.0
+none,"receiver logs, send time, extra loss 10%",mix,B_S,zeroSpeedReport,11517,0.9941,0.9962,0.9951
+none,"receiver logs, send time, extra loss 10%",mix,B_M,genuine,229580,0.8737,0.9973,0.9314
+none,"receiver logs, send time, extra loss 10%",mix,B_M,accelerationMultiplication,3769,0.5698,0.1993,0.2953
+none,"receiver logs, send time, extra loss 10%",mix,B_M,constantPositionOffset,7500,0.0,0.0,0.0
+none,"receiver logs, send time, extra loss 10%",mix,B_M,constantSpeedOffset,7110,0.9571,0.8471,0.8988
+none,"receiver logs, send time, extra loss 10%",mix,B_M,dataReplay,9134,0.9297,0.7418,0.8252
+none,"receiver logs, send time, extra loss 10%",mix,B_M,dosAttack,35469,1.0,0.9681,0.9838
+none,"receiver logs, send time, extra loss 10%",mix,B_M,feignedBraking,2886,0.7522,0.1483,0.2478
+none,"receiver logs, send time, extra loss 10%",mix,B_M,positionMirroring,7773,0.6324,0.0482,0.0896
+none,"receiver logs, send time, extra loss 10%",mix,B_M,randomPositionOffset,11001,0.9791,0.9396,0.9589
+none,"receiver logs, send time, extra loss 10%",mix,B_M,randomSpeedOffset,13720,0.9726,0.9219,0.9466
+none,"receiver logs, send time, extra loss 10%",mix,B_M,reversedHeading,12120,0.997,0.9465,0.9711
+none,"receiver logs, send time, extra loss 10%",mix,B_M,suddenConstantSpeed,1158,0.8889,0.0553,0.1041
+none,"receiver logs, send time, extra loss 10%",mix,B_M,suddenStop,4282,0.9689,0.9327,0.9505
+none,"receiver logs, send time, extra loss 10%",mix,B_M,timeDelayAttack,6352,0.0,0.0,0.0
+none,"receiver logs, send time, extra loss 10%",mix,B_M,zeroSpeedReport,11517,0.9982,0.9967,0.9974
+none,"receiver logs, send time, extra loss 10%",mix,B_Rx,genuine,229580,0.8697,0.9969,0.929
+none,"receiver logs, send time, extra loss 10%",mix,B_Rx,accelerationMultiplication,3769,0.6344,0.1528,0.2463
+none,"receiver logs, send time, extra loss 10%",mix,B_Rx,constantPositionOffset,7500,0.0,0.0,0.0
+none,"receiver logs, send time, extra loss 10%",mix,B_Rx,constantSpeedOffset,7110,0.9781,0.8056,0.8835
+none,"receiver logs, send time, extra loss 10%",mix,B_Rx,dataReplay,9134,0.9288,0.7629,0.8377
+none,"receiver logs, send time, extra loss 10%",mix,B_Rx,dosAttack,35469,0.9998,0.968,0.9836
+none,"receiver logs, send time, extra loss 10%",mix,B_Rx,feignedBraking,2886,0.8937,0.1428,0.2462
+none,"receiver logs, send time, extra loss 10%",mix,B_Rx,positionMirroring,7773,0.3478,0.0269,0.0499
+none,"receiver logs, send time, extra loss 10%",mix,B_Rx,randomPositionOffset,11001,0.9818,0.9416,0.9613
+none,"receiver logs, send time, extra loss 10%",mix,B_Rx,randomSpeedOffset,13720,0.9724,0.9228,0.9469
+none,"receiver logs, send time, extra loss 10%",mix,B_Rx,reversedHeading,12120,0.9978,0.9453,0.9708
+none,"receiver logs, send time, extra loss 10%",mix,B_Rx,suddenConstantSpeed,1158,0.8333,0.0259,0.0503
+none,"receiver logs, send time, extra loss 10%",mix,B_Rx,suddenStop,4282,0.9681,0.8718,0.9174
+none,"receiver logs, send time, extra loss 10%",mix,B_Rx,timeDelayAttack,6352,0.0,0.0,0.0
+none,"receiver logs, send time, extra loss 10%",mix,B_Rx,zeroSpeedReport,11517,0.9985,0.9937,0.9961
+none,"receiver logs, send time, extra loss 10%",mix,P_M,genuine,229580,0.8739,0.9944,0.9302
+none,"receiver logs, send time, extra loss 10%",mix,P_M,accelerationMultiplication,3769,0.592,0.2237,0.3247
+none,"receiver logs, send time, extra loss 10%",mix,P_M,constantPositionOffset,7500,0.0284,0.0005,0.001
+none,"receiver logs, send time, extra loss 10%",mix,P_M,constantSpeedOffset,7110,0.9629,0.8,0.8739
+none,"receiver logs, send time, extra loss 10%",mix,P_M,dataReplay,9134,0.8777,0.7878,0.8303
+none,"receiver logs, send time, extra loss 10%",mix,P_M,dosAttack,35469,0.9979,0.969,0.9832
+none,"receiver logs, send time, extra loss 10%",mix,P_M,feignedBraking,2886,0.75,0.1684,0.275
+none,"receiver logs, send time, extra loss 10%",mix,P_M,positionMirroring,7773,0.6806,0.0271,0.0522
+none,"receiver logs, send time, extra loss 10%",mix,P_M,randomPositionOffset,11001,0.9833,0.9404,0.9613
+none,"receiver logs, send time, extra loss 10%",mix,P_M,randomSpeedOffset,13720,0.9758,0.9245,0.9494
+none,"receiver logs, send time, extra loss 10%",mix,P_M,reversedHeading,12120,0.9933,0.9332,0.9623
+none,"receiver logs, send time, extra loss 10%",mix,P_M,suddenConstantSpeed,1158,0.9158,0.3195,0.4738
+none,"receiver logs, send time, extra loss 10%",mix,P_M,suddenStop,4282,0.9692,0.925,0.9466
+none,"receiver logs, send time, extra loss 10%",mix,P_M,timeDelayAttack,6352,0.0,0.0,0.0
+none,"receiver logs, send time, extra loss 10%",mix,P_M,zeroSpeedReport,11517,0.9982,0.9958,0.997
+none,"receiver logs, send time, extra loss 10%",mix,P_Rx,genuine,229580,0.8729,0.9933,0.9292
+none,"receiver logs, send time, extra loss 10%",mix,P_Rx,accelerationMultiplication,3769,0.6383,0.207,0.3126
+none,"receiver logs, send time, extra loss 10%",mix,P_Rx,constantPositionOffset,7500,0.0,0.0,0.0
+none,"receiver logs, send time, extra loss 10%",mix,P_Rx,constantSpeedOffset,7110,0.9794,0.7875,0.873
+none,"receiver logs, send time, extra loss 10%",mix,P_Rx,dataReplay,9134,0.8545,0.8068,0.8299
+none,"receiver logs, send time, extra loss 10%",mix,P_Rx,dosAttack,35469,0.9987,0.9683,0.9832
+none,"receiver logs, send time, extra loss 10%",mix,P_Rx,feignedBraking,2886,0.8556,0.2484,0.3851
+none,"receiver logs, send time, extra loss 10%",mix,P_Rx,positionMirroring,7773,0.3904,0.0208,0.0396
+none,"receiver logs, send time, extra loss 10%",mix,P_Rx,randomPositionOffset,11001,0.9852,0.9414,0.9628
+none,"receiver logs, send time, extra loss 10%",mix,P_Rx,randomSpeedOffset,13720,0.9692,0.9251,0.9466
+none,"receiver logs, send time, extra loss 10%",mix,P_Rx,reversedHeading,12120,0.9973,0.9275,0.9611
+none,"receiver logs, send time, extra loss 10%",mix,P_Rx,suddenConstantSpeed,1158,0.728,0.3791,0.4986
+none,"receiver logs, send time, extra loss 10%",mix,P_Rx,suddenStop,4282,0.9707,0.8599,0.912
+none,"receiver logs, send time, extra loss 10%",mix,P_Rx,timeDelayAttack,6352,0.0061,0.0002,0.0003
+none,"receiver logs, send time, extra loss 10%",mix,P_Rx,zeroSpeedReport,11517,0.9985,0.9854,0.9919
+1 in 64,global observer,none,B_S,genuine,77591,0.8762,0.9916,0.9303
+1 in 64,global observer,none,B_S,accelerationMultiplication,1512,0.6406,0.2546,0.3644
+1 in 64,global observer,none,B_S,constantPositionOffset,2827,0.0,0.0,0.0
+1 in 64,global observer,none,B_S,constantSpeedOffset,2384,0.9836,0.8784,0.928
+1 in 64,global observer,none,B_S,dataReplay,2793,0.9223,0.9184,0.9203
+1 in 64,global observer,none,B_S,dosAttack,11427,1.0,0.9973,0.9986
+1 in 64,global observer,none,B_S,feignedBraking,1011,0.8061,0.2631,0.3967
+1 in 64,global observer,none,B_S,positionMirroring,3263,0.8128,0.0546,0.1022
+1 in 64,global observer,none,B_S,randomPositionOffset,3636,0.992,0.9876,0.9898
+1 in 64,global observer,none,B_S,randomSpeedOffset,4271,0.9748,0.978,0.9764
+1 in 64,global observer,none,B_S,reversedHeading,3148,0.9987,0.9895,0.9941
+1 in 64,global observer,none,B_S,suddenConstantSpeed,377,0.9492,0.4456,0.6065
+1 in 64,global observer,none,B_S,suddenStop,1668,0.9853,0.964,0.9745
+1 in 64,global observer,none,B_S,timeDelayAttack,2235,0.0,0.0,0.0
+1 in 64,global observer,none,B_S,zeroSpeedReport,3598,0.9994,0.9981,0.9987
+1 in 64,global observer,none,B_S,trafficCongestionSybil,1591,0.6391,0.621,0.6299
+1 in 64,global observer,none,B_M,genuine,77591,0.8665,0.9961,0.9268
+1 in 64,global observer,none,B_M,accelerationMultiplication,1512,0.6374,0.2255,0.3332
+1 in 64,global observer,none,B_M,constantPositionOffset,2827,0.0,0.0,0.0
+1 in 64,global observer,none,B_M,constantSpeedOffset,2384,0.977,0.8922,0.9327
+1 in 64,global observer,none,B_M,dataReplay,2793,0.9197,0.9066,0.9131
+1 in 64,global observer,none,B_M,dosAttack,11427,1.0,0.997,0.9985
+1 in 64,global observer,none,B_M,feignedBraking,1011,0.7799,0.277,0.4088
+1 in 64,global observer,none,B_M,positionMirroring,3263,0.6966,0.0619,0.1137
+1 in 64,global observer,none,B_M,randomPositionOffset,3636,0.9912,0.9887,0.9899
+1 in 64,global observer,none,B_M,randomSpeedOffset,4271,0.9703,0.978,0.9741
+1 in 64,global observer,none,B_M,reversedHeading,3148,0.9994,0.9898,0.9946
+1 in 64,global observer,none,B_M,suddenConstantSpeed,377,0.9029,0.2467,0.3875
+1 in 64,global observer,none,B_M,suddenStop,1668,0.9834,0.9598,0.9715
+1 in 64,global observer,none,B_M,timeDelayAttack,2235,0.0,0.0,0.0
+1 in 64,global observer,none,B_M,zeroSpeedReport,3598,0.9986,0.9969,0.9978
+1 in 64,global observer,none,B_M,trafficCongestionSybil,1591,0.6646,0.0685,0.1242
+1 in 64,global observer,none,P_M,genuine,77591,0.8675,0.996,0.9273
+1 in 64,global observer,none,P_M,accelerationMultiplication,1512,0.6214,0.2116,0.3157
+1 in 64,global observer,none,P_M,constantPositionOffset,2827,0.0,0.0,0.0
+1 in 64,global observer,none,P_M,constantSpeedOffset,2384,0.9907,0.8523,0.9163
+1 in 64,global observer,none,P_M,dataReplay,2793,0.9278,0.9434,0.9356
+1 in 64,global observer,none,P_M,dosAttack,11427,0.9999,0.9969,0.9984
+1 in 64,global observer,none,P_M,feignedBraking,1011,0.7767,0.2374,0.3636
+1 in 64,global observer,none,P_M,positionMirroring,3263,0.8042,0.0466,0.0881
+1 in 64,global observer,none,P_M,randomPositionOffset,3636,0.9934,0.9882,0.9908
+1 in 64,global observer,none,P_M,randomSpeedOffset,4271,0.9684,0.9764,0.9724
+1 in 64,global observer,none,P_M,reversedHeading,3148,0.9987,0.986,0.9923
+1 in 64,global observer,none,P_M,suddenConstantSpeed,377,0.8791,0.4244,0.5725
+1 in 64,global observer,none,P_M,suddenStop,1668,0.9838,0.9442,0.9636
+1 in 64,global observer,none,P_M,timeDelayAttack,2235,0.0,0.0,0.0
+1 in 64,global observer,none,P_M,zeroSpeedReport,3598,0.9989,0.9956,0.9972
+1 in 64,global observer,none,P_M,trafficCongestionSybil,1591,0.8186,0.2043,0.327
+1 in 64,global observer,60,B_S,genuine,77591,0.8728,0.9798,0.9232
+1 in 64,global observer,60,B_S,accelerationMultiplication,1512,0.6421,0.254,0.364
+1 in 64,global observer,60,B_S,constantPositionOffset,2827,0.0,0.0,0.0
+1 in 64,global observer,60,B_S,constantSpeedOffset,2384,0.9599,0.8528,0.9032
+1 in 64,global observer,60,B_S,dataReplay,2793,0.9176,0.8493,0.8821
+1 in 64,global observer,60,B_S,dosAttack,11427,1.0,0.9923,0.9961
+1 in 64,global observer,60,B_S,feignedBraking,1011,0.8043,0.2601,0.3931
+1 in 64,global observer,60,B_S,positionMirroring,3263,0.6916,0.0481,0.09
+1 in 64,global observer,60,B_S,randomPositionOffset,3636,0.9896,0.9656,0.9774
+1 in 64,global observer,60,B_S,randomSpeedOffset,4271,0.9709,0.9541,0.9624
+1 in 64,global observer,60,B_S,reversedHeading,3148,0.9984,0.9701,0.9841
+1 in 64,global observer,60,B_S,suddenConstantSpeed,377,0.975,0.2069,0.3414
+1 in 64,global observer,60,B_S,suddenStop,1668,0.9838,0.9448,0.9639
+1 in 64,global observer,60,B_S,timeDelayAttack,2235,0.0,0.0,0.0
+1 in 64,global observer,60,B_S,zeroSpeedReport,3598,0.9992,0.9986,0.9989
+1 in 64,global observer,60,B_S,trafficCongestionSybil,1591,0.3449,0.621,0.4434
+1 in 64,global observer,60,B_M,genuine,77591,0.8617,0.9946,0.9234
+1 in 64,global observer,60,B_M,accelerationMultiplication,1512,0.6374,0.2163,0.323
+1 in 64,global observer,60,B_M,constantPositionOffset,2827,0.0,0.0,0.0
+1 in 64,global observer,60,B_M,constantSpeedOffset,2384,0.9727,0.8826,0.9254
+1 in 64,global observer,60,B_M,dataReplay,2793,0.9116,0.8378,0.8731
+1 in 64,global observer,60,B_M,dosAttack,11427,1.0,0.9922,0.9961
+1 in 64,global observer,60,B_M,feignedBraking,1011,0.7778,0.277,0.4085
+1 in 64,global observer,60,B_M,positionMirroring,3263,0.6718,0.0539,0.0999
+1 in 64,global observer,60,B_M,randomPositionOffset,3636,0.9885,0.9678,0.978
+1 in 64,global observer,60,B_M,randomSpeedOffset,4271,0.9669,0.9579,0.9624
+1 in 64,global observer,60,B_M,reversedHeading,3148,0.9987,0.9708,0.9845
+1 in 64,global observer,60,B_M,suddenConstantSpeed,377,0.9121,0.2202,0.3547
+1 in 64,global observer,60,B_M,suddenStop,1668,0.981,0.9616,0.9712
+1 in 64,global observer,60,B_M,timeDelayAttack,2235,0.0,0.0,0.0
+1 in 64,global observer,60,B_M,zeroSpeedReport,3598,0.9978,0.9972,0.9975
+1 in 64,global observer,60,B_M,trafficCongestionSybil,1591,0.3375,0.0685,0.1139
+1 in 64,global observer,60,P_M,genuine,77591,0.8632,0.9938,0.9239
+1 in 64,global observer,60,P_M,accelerationMultiplication,1512,0.6139,0.1925,0.2931
+1 in 64,global observer,60,P_M,constantPositionOffset,2827,0.0,0.0,0.0
+1 in 64,global observer,60,P_M,constantSpeedOffset,2384,0.9888,0.8503,0.9143
+1 in 64,global observer,60,P_M,dataReplay,2793,0.9202,0.9377,0.9289
+1 in 64,global observer,60,P_M,dosAttack,11427,0.9999,0.9943,0.9971
+1 in 64,global observer,60,P_M,feignedBraking,1011,0.7121,0.1395,0.2333
+1 in 64,global observer,60,P_M,positionMirroring,3263,0.6,0.0294,0.0561
+1 in 64,global observer,60,P_M,randomPositionOffset,3636,0.9929,0.9684,0.9805
+1 in 64,global observer,60,P_M,randomSpeedOffset,4271,0.9711,0.9684,0.9698
+1 in 64,global observer,60,P_M,reversedHeading,3148,0.9987,0.9673,0.9827
+1 in 64,global observer,60,P_M,suddenConstantSpeed,377,0.8865,0.435,0.5836
+1 in 64,global observer,60,P_M,suddenStop,1668,0.9825,0.943,0.9624
+1 in 64,global observer,60,P_M,timeDelayAttack,2235,0.0,0.0,0.0
+1 in 64,global observer,60,P_M,zeroSpeedReport,3598,0.9992,0.9956,0.9974
+1 in 64,global observer,60,P_M,trafficCongestionSybil,1591,0.7466,0.2055,0.3223
+1 in 64,global observer,60s10,B_S,genuine,65376,0.8701,0.9779,0.9208
+1 in 64,global observer,60s10,B_S,accelerationMultiplication,1272,0.6255,0.2429,0.3499
+1 in 64,global observer,60s10,B_S,constantPositionOffset,2404,0.0,0.0,0.0
+1 in 64,global observer,60s10,B_S,constantSpeedOffset,1975,0.9515,0.8446,0.8948
+1 in 64,global observer,60s10,B_S,dataReplay,2398,0.9102,0.8286,0.8675
+1 in 64,global observer,60s10,B_S,dosAttack,9861,1.0,0.9917,0.9958
+1 in 64,global observer,60s10,B_S,feignedBraking,842,0.7761,0.2387,0.3651
+1 in 64,global observer,60s10,B_S,positionMirroring,2777,0.7282,0.054,0.1006
+1 in 64,global observer,60s10,B_S,randomPositionOffset,3056,0.9882,0.9624,0.9751
+1 in 64,global observer,60s10,B_S,randomSpeedOffset,3597,0.9696,0.9483,0.9588
+1 in 64,global observer,60s10,B_S,reversedHeading,2645,0.9984,0.9682,0.9831
+1 in 64,global observer,60s10,B_S,suddenConstantSpeed,323,0.9474,0.1115,0.1994
+1 in 64,global observer,60s10,B_S,suddenStop,1341,0.9851,0.9366,0.9602
+1 in 64,global observer,60s10,B_S,timeDelayAttack,1874,0.0,0.0,0.0
+1 in 64,global observer,60s10,B_S,zeroSpeedReport,3063,0.9987,0.9987,0.9987
+1 in 64,global observer,60s10,B_S,trafficCongestionSybil,1591,0.3622,0.621,0.4575
+1 in 64,global observer,60s10,B_M,genuine,65376,0.8572,0.9943,0.9207
+1 in 64,global observer,60s10,B_M,accelerationMultiplication,1272,0.6259,0.2052,0.3091
+1 in 64,global observer,60s10,B_M,constantPositionOffset,2404,0.0,0.0,0.0
+1 in 64,global observer,60s10,B_M,constantSpeedOffset,1975,0.9641,0.8704,0.9148
+1 in 64,global observer,60s10,B_M,dataReplay,2398,0.905,0.814,0.8571
+1 in 64,global observer,60s10,B_M,dosAttack,9861,1.0,0.9916,0.9958
+1 in 64,global observer,60s10,B_M,feignedBraking,842,0.7643,0.2696,0.3986
+1 in 64,global observer,60s10,B_M,positionMirroring,2777,0.671,0.0558,0.1031
+1 in 64,global observer,60s10,B_M,randomPositionOffset,3056,0.9863,0.9653,0.9757
+1 in 64,global observer,60s10,B_M,randomSpeedOffset,3597,0.9675,0.9516,0.9595
+1 in 64,global observer,60s10,B_M,reversedHeading,2645,0.9988,0.9686,0.9835
+1 in 64,global observer,60s10,B_M,suddenConstantSpeed,323,0.8519,0.1424,0.244
+1 in 64,global observer,60s10,B_M,suddenStop,1341,0.9823,0.9538,0.9678
+1 in 64,global observer,60s10,B_M,timeDelayAttack,1874,0.0,0.0,0.0
+1 in 64,global observer,60s10,B_M,zeroSpeedReport,3063,0.9974,0.9971,0.9972
+1 in 64,global observer,60s10,B_M,trafficCongestionSybil,1591,0.3449,0.0685,0.1143
+1 in 64,global observer,60s10,P_M,genuine,65376,0.8586,0.9934,0.9211
+1 in 64,global observer,60s10,P_M,accelerationMultiplication,1272,0.6059,0.1934,0.2932
+1 in 64,global observer,60s10,P_M,constantPositionOffset,2404,0.0,0.0,0.0
+1 in 64,global observer,60s10,P_M,constantSpeedOffset,1975,0.9833,0.8066,0.8862
+1 in 64,global observer,60s10,P_M,dataReplay,2398,0.9086,0.8832,0.8957
+1 in 64,global observer,60s10,P_M,dosAttack,9861,0.9994,0.9914,0.9954
+1 in 64,global observer,60s10,P_M,feignedBraking,842,0.761,0.2268,0.3495
+1 in 64,global observer,60s10,P_M,positionMirroring,2777,0.8214,0.0414,0.0788
+1 in 64,global observer,60s10,P_M,randomPositionOffset,3056,0.9896,0.9647,0.977
+1 in 64,global observer,60s10,P_M,randomSpeedOffset,3597,0.963,0.9399,0.9513
+1 in 64,global observer,60s10,P_M,reversedHeading,2645,0.998,0.9554,0.9762
+1 in 64,global observer,60s10,P_M,suddenConstantSpeed,323,0.8992,0.3591,0.5133
+1 in 64,global observer,60s10,P_M,suddenStop,1341,0.9798,0.9418,0.9605
+1 in 64,global observer,60s10,P_M,timeDelayAttack,1874,0.0,0.0,0.0
+1 in 64,global observer,60s10,P_M,zeroSpeedReport,3063,0.9974,0.9967,0.9971
+1 in 64,global observer,60s10,P_M,trafficCongestionSybil,1591,0.5762,0.2068,0.3043
+1 in 64,global observer,mix,B_S,genuine,71673,0.871,0.9791,0.9219
+1 in 64,global observer,mix,B_S,accelerationMultiplication,1419,0.646,0.2495,0.3599
+1 in 64,global observer,mix,B_S,constantPositionOffset,2675,0.0,0.0,0.0
+1 in 64,global observer,mix,B_S,constantSpeedOffset,2173,0.9579,0.8472,0.8991
+1 in 64,global observer,mix,B_S,dataReplay,2617,0.9137,0.8338,0.8719
+1 in 64,global observer,mix,B_S,dosAttack,10794,1.0,0.992,0.996
+1 in 64,global observer,mix,B_S,feignedBraking,888,0.7656,0.2354,0.36
+1 in 64,global observer,mix,B_S,positionMirroring,2955,0.7163,0.0521,0.0972
+1 in 64,global observer,mix,B_S,randomPositionOffset,3386,0.9906,0.9625,0.9763
+1 in 64,global observer,mix,B_S,randomSpeedOffset,4005,0.9709,0.9496,0.9601
+1 in 64,global observer,mix,B_S,reversedHeading,3001,0.9973,0.969,0.9829
+1 in 64,global observer,mix,B_S,suddenConstantSpeed,359,0.9683,0.1699,0.2891
+1 in 64,global observer,mix,B_S,suddenStop,1538,0.985,0.9408,0.9624
+1 in 64,global observer,mix,B_S,timeDelayAttack,2085,0.0,0.0,0.0
+1 in 64,global observer,mix,B_S,zeroSpeedReport,3370,0.9991,0.9985,0.9988
+1 in 64,global observer,mix,B_S,trafficCongestionSybil,1591,0.3532,0.621,0.4503
+1 in 64,global observer,mix,B_M,genuine,71673,0.8592,0.9944,0.9219
+1 in 64,global observer,mix,B_M,accelerationMultiplication,1419,0.6495,0.2128,0.3206
+1 in 64,global observer,mix,B_M,constantPositionOffset,2675,0.0,0.0,0.0
+1 in 64,global observer,mix,B_M,constantSpeedOffset,2173,0.9678,0.8721,0.9175
+1 in 64,global observer,mix,B_M,dataReplay,2617,0.9074,0.8238,0.8636
+1 in 64,global observer,mix,B_M,dosAttack,10794,1.0,0.9919,0.996
+1 in 64,global observer,mix,B_M,feignedBraking,888,0.7429,0.2635,0.389
+1 in 64,global observer,mix,B_M,positionMirroring,2955,0.6532,0.0548,0.1012
+1 in 64,global observer,mix,B_M,randomPositionOffset,3386,0.9894,0.9663,0.9777
+1 in 64,global observer,mix,B_M,randomSpeedOffset,4005,0.9671,0.9541,0.9605
+1 in 64,global observer,mix,B_M,reversedHeading,3001,0.9976,0.9697,0.9834
+1 in 64,global observer,mix,B_M,suddenConstantSpeed,359,0.8904,0.1811,0.3009
+1 in 64,global observer,mix,B_M,suddenStop,1538,0.982,0.9584,0.9701
+1 in 64,global observer,mix,B_M,timeDelayAttack,2085,0.0,0.0,0.0
+1 in 64,global observer,mix,B_M,zeroSpeedReport,3370,0.9979,0.997,0.9975
+1 in 64,global observer,mix,B_M,trafficCongestionSybil,1591,0.3375,0.0685,0.1139
+1 in 64,global observer,mix,P_M,genuine,71673,0.8605,0.994,0.9224
+1 in 64,global observer,mix,P_M,accelerationMultiplication,1419,0.6373,0.1832,0.2846
+1 in 64,global observer,mix,P_M,constantPositionOffset,2675,0.0,0.0,0.0
+1 in 64,global observer,mix,P_M,constantSpeedOffset,2173,0.9868,0.8274,0.9001
+1 in 64,global observer,mix,P_M,dataReplay,2617,0.916,0.9045,0.9102
+1 in 64,global observer,mix,P_M,dosAttack,10794,0.9996,0.9925,0.996
+1 in 64,global observer,mix,P_M,feignedBraking,888,0.7649,0.2162,0.3371
+1 in 64,global observer,mix,P_M,positionMirroring,2955,0.7848,0.042,0.0797
+1 in 64,global observer,mix,P_M,randomPositionOffset,3386,0.9915,0.9666,0.9789
+1 in 64,global observer,mix,P_M,randomSpeedOffset,4005,0.9665,0.9501,0.9582
+1 in 64,global observer,mix,P_M,reversedHeading,3001,0.9979,0.9567,0.9769
+1 in 64,global observer,mix,P_M,suddenConstantSpeed,359,0.9012,0.4067,0.5605
+1 in 64,global observer,mix,P_M,suddenStop,1538,0.9804,0.9415,0.9605
+1 in 64,global observer,mix,P_M,timeDelayAttack,2085,0.0,0.0,0.0
+1 in 64,global observer,mix,P_M,zeroSpeedReport,3370,0.9985,0.9964,0.9975
+1 in 64,global observer,mix,P_M,trafficCongestionSybil,1591,0.6037,0.2068,0.3081
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_S,genuine,276496,0.8836,0.979,0.9288
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_S,accelerationMultiplication,4466,0.6259,0.281,0.3879
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_S,constantPositionOffset,8832,0.0,0.0,0.0
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_S,constantSpeedOffset,8720,0.9589,0.8545,0.9037
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_S,dataReplay,10878,0.935,0.8446,0.8875
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_S,dosAttack,41869,1.0,0.9911,0.9955
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_S,feignedBraking,3622,0.8284,0.2239,0.3525
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_S,positionMirroring,9511,0.6607,0.0508,0.0943
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_S,randomPositionOffset,12991,0.9869,0.9597,0.9732
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_S,randomSpeedOffset,16205,0.979,0.9474,0.9629
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_S,reversedHeading,14323,0.9983,0.9714,0.9847
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_S,suddenConstantSpeed,1351,0.9322,0.2339,0.374
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_S,suddenStop,5330,0.9727,0.9343,0.9531
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_S,timeDelayAttack,7598,0.0,0.0,0.0
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_S,zeroSpeedReport,13573,0.9992,0.9982,0.9987
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_S,trafficCongestionSybil,5741,0.3451,0.6488,0.4506
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_M,genuine,276496,0.8716,0.9945,0.929
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_M,accelerationMultiplication,4466,0.6258,0.2456,0.3528
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_M,constantPositionOffset,8832,0.0,0.0,0.0
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_M,constantSpeedOffset,8720,0.9657,0.8843,0.9232
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_M,dataReplay,10878,0.9298,0.8299,0.877
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_M,dosAttack,41869,1.0,0.9909,0.9954
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_M,feignedBraking,3622,0.7868,0.2465,0.3754
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_M,positionMirroring,9511,0.522,0.0561,0.1014
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_M,randomPositionOffset,12991,0.9869,0.9656,0.9761
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_M,randomSpeedOffset,16205,0.9769,0.9526,0.9646
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_M,reversedHeading,14323,0.9988,0.9719,0.9851
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_M,suddenConstantSpeed,1351,0.9265,0.168,0.2845
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_M,suddenStop,5330,0.9705,0.9428,0.9564
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_M,timeDelayAttack,7598,0.0,0.0,0.0
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_M,zeroSpeedReport,13573,0.9979,0.9982,0.9981
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_M,trafficCongestionSybil,5741,0.2549,0.0542,0.0894
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_Rx,genuine,276496,0.8692,0.9962,0.9284
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_Rx,accelerationMultiplication,4466,0.6726,0.2452,0.3594
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_Rx,constantPositionOffset,8832,0.0,0.0,0.0
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_Rx,constantSpeedOffset,8720,0.9849,0.8432,0.9086
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_Rx,dataReplay,10878,0.9239,0.8558,0.8885
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_Rx,dosAttack,41869,1.0,0.9909,0.9954
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_Rx,feignedBraking,3622,0.8699,0.3211,0.469
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_Rx,positionMirroring,9511,0.559,0.0548,0.0998
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_Rx,randomPositionOffset,12991,0.9902,0.9661,0.978
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_Rx,randomSpeedOffset,16205,0.9739,0.9528,0.9633
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_Rx,reversedHeading,14323,0.9996,0.9718,0.9855
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_Rx,suddenConstantSpeed,1351,0.7053,0.1488,0.2457
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_Rx,suddenStop,5330,0.9719,0.8711,0.9188
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_Rx,timeDelayAttack,7598,0.0,0.0,0.0
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_Rx,zeroSpeedReport,13573,0.9987,0.9948,0.9968
+1 in 64,"receiver logs, send time, extra loss 0%",none,B_Rx,trafficCongestionSybil,5741,0.4055,0.0258,0.0485
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_M,genuine,276496,0.8714,0.994,0.9287
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_M,accelerationMultiplication,4466,0.6112,0.2313,0.3356
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_M,constantPositionOffset,8832,0.0,0.0,0.0
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_M,constantSpeedOffset,8720,0.9799,0.8369,0.9028
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_M,dataReplay,10878,0.931,0.8388,0.8825
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_M,dosAttack,41869,0.9997,0.9908,0.9952
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_M,feignedBraking,3622,0.7841,0.2126,0.3345
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_M,positionMirroring,9511,0.7596,0.0438,0.0829
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_M,randomPositionOffset,12991,0.9872,0.9627,0.9748
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_M,randomSpeedOffset,16205,0.9774,0.9512,0.9641
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_M,reversedHeading,14323,0.9983,0.9664,0.9821
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_M,suddenConstantSpeed,1351,0.875,0.4301,0.5767
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_M,suddenStop,5330,0.969,0.9086,0.9378
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_M,timeDelayAttack,7598,0.0,0.0,0.0
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_M,zeroSpeedReport,13573,0.9982,0.9973,0.9978
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_M,trafficCongestionSybil,5741,0.5098,0.1909,0.2778
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_Rx,genuine,276496,0.8702,0.9954,0.9286
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_Rx,accelerationMultiplication,4466,0.693,0.236,0.3521
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_Rx,constantPositionOffset,8832,0.0,0.0,0.0
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_Rx,constantSpeedOffset,8720,0.972,0.8406,0.9015
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_Rx,dataReplay,10878,0.9245,0.873,0.898
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_Rx,dosAttack,41869,0.9997,0.9907,0.9951
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_Rx,feignedBraking,3622,0.8851,0.2893,0.4361
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_Rx,positionMirroring,9511,0.5183,0.0356,0.0667
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_Rx,randomPositionOffset,12991,0.99,0.9651,0.9774
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_Rx,randomSpeedOffset,16205,0.9745,0.9516,0.9629
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_Rx,reversedHeading,14323,0.9983,0.9631,0.9804
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_Rx,suddenConstantSpeed,1351,0.8555,0.3768,0.5231
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_Rx,suddenStop,5330,0.9725,0.8634,0.9147
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_Rx,timeDelayAttack,7598,0.0045,0.0001,0.0003
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_Rx,zeroSpeedReport,13573,0.999,0.9953,0.9972
+1 in 64,"receiver logs, send time, extra loss 0%",none,P_Rx,trafficCongestionSybil,5741,0.7823,0.1434,0.2423
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_S,genuine,276496,0.8916,0.8668,0.879
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_S,accelerationMultiplication,4466,0.6595,0.1935,0.2992
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_S,constantPositionOffset,8832,0.0,0.0,0.0
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_S,constantSpeedOffset,8720,0.977,0.8296,0.8973
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_S,dataReplay,10878,0.9512,0.5393,0.6884
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_S,dosAttack,41869,0.4702,0.9911,0.6378
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_S,feignedBraking,3622,0.8465,0.1386,0.2382
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_S,positionMirroring,9511,0.6465,0.0269,0.0517
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_S,randomPositionOffset,12991,0.9927,0.9427,0.9671
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_S,randomSpeedOffset,16205,0.9862,0.8965,0.9392
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_S,reversedHeading,14323,0.9984,0.9641,0.981
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_S,suddenConstantSpeed,1351,0.9191,0.1177,0.2087
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_S,suddenStop,5330,0.9739,0.6015,0.7437
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_S,timeDelayAttack,7598,0.0,0.0,0.0
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_S,zeroSpeedReport,13573,0.9993,0.9758,0.9874
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_S,trafficCongestionSybil,5741,0.3451,0.6488,0.4506
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_M,genuine,276496,0.8578,0.5645,0.6809
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_M,accelerationMultiplication,4466,0.6294,0.1198,0.2013
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_M,constantPositionOffset,8832,0.0,0.0,0.0
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_M,constantSpeedOffset,8720,0.9733,0.6071,0.7478
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_M,dataReplay,10878,0.9373,0.4161,0.5763
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_M,dosAttack,41869,0.2181,0.9909,0.3575
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_M,feignedBraking,3622,0.801,0.1278,0.2205
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_M,positionMirroring,9511,0.5128,0.0274,0.0521
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_M,randomPositionOffset,12991,0.9929,0.9386,0.965
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_M,randomSpeedOffset,16205,0.9862,0.8542,0.9154
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_M,reversedHeading,14323,0.9991,0.945,0.9713
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_M,suddenConstantSpeed,1351,0.9084,0.0881,0.1606
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_M,suddenStop,5330,0.9743,0.4771,0.6406
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_M,timeDelayAttack,7598,0.0,0.0,0.0
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_M,zeroSpeedReport,13573,0.9983,0.9668,0.9823
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_M,trafficCongestionSybil,5741,0.2549,0.0542,0.0894
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_Rx,genuine,276496,0.8523,0.5407,0.6616
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_Rx,accelerationMultiplication,4466,0.6608,0.1178,0.1999
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_Rx,constantPositionOffset,8832,0.0,0.0,0.0
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_Rx,constantSpeedOffset,8720,0.9894,0.5267,0.6875
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_Rx,dataReplay,10878,0.9309,0.4286,0.5869
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_Rx,dosAttack,41869,0.2037,0.9909,0.3379
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_Rx,feignedBraking,3622,0.883,0.1645,0.2774
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_Rx,positionMirroring,9511,0.5677,0.0251,0.0481
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_Rx,randomPositionOffset,12991,0.9948,0.8899,0.9394
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_Rx,randomSpeedOffset,16205,0.9774,0.5996,0.7432
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_Rx,reversedHeading,14323,0.9999,0.9229,0.9599
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_Rx,suddenConstantSpeed,1351,0.698,0.077,0.1387
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_Rx,suddenStop,5330,0.9778,0.4707,0.6355
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_Rx,timeDelayAttack,7598,0.0,0.0,0.0
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_Rx,zeroSpeedReport,13573,0.9988,0.9497,0.9736
+1 in 64,"receiver logs, receive time, extra loss 0%",none,B_Rx,trafficCongestionSybil,5741,0.4055,0.0258,0.0485
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_M,genuine,276496,0.8653,0.9949,0.9256
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_M,accelerationMultiplication,4466,0.6112,0.2313,0.3356
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_M,constantPositionOffset,8832,0.0,0.0,0.0
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_M,constantSpeedOffset,8720,0.9815,0.8323,0.9008
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_M,dataReplay,10878,0.9476,0.7021,0.8066
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_M,dosAttack,41869,0.9997,0.9908,0.9952
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_M,feignedBraking,3622,0.7841,0.2126,0.3345
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_M,positionMirroring,9511,0.6969,0.0259,0.0499
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_M,randomPositionOffset,12991,0.9864,0.9629,0.9745
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_M,randomSpeedOffset,16205,0.9836,0.9471,0.965
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_M,reversedHeading,14323,0.9983,0.9666,0.9822
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_M,suddenConstantSpeed,1351,0.8703,0.4071,0.5547
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_M,suddenStop,5330,0.9745,0.8741,0.9216
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_M,timeDelayAttack,7598,0.0,0.0,0.0
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_M,zeroSpeedReport,13573,0.9984,0.9972,0.9978
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_M,trafficCongestionSybil,5741,0.4925,0.1782,0.2617
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_Rx,genuine,276496,0.8648,0.996,0.9258
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_Rx,accelerationMultiplication,4466,0.6902,0.236,0.3517
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_Rx,constantPositionOffset,8832,0.0,0.0,0.0
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_Rx,constantSpeedOffset,8720,0.9738,0.8401,0.9021
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_Rx,dataReplay,10878,0.9373,0.7417,0.8281
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_Rx,dosAttack,41869,0.9961,0.9907,0.9934
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_Rx,feignedBraking,3622,0.8832,0.2902,0.4368
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_Rx,positionMirroring,9511,0.4488,0.024,0.0455
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_Rx,randomPositionOffset,12991,0.9896,0.9647,0.977
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_Rx,randomSpeedOffset,16205,0.9825,0.9471,0.9645
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_Rx,reversedHeading,14323,0.9983,0.9634,0.9806
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_Rx,suddenConstantSpeed,1351,0.8516,0.3568,0.5029
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_Rx,suddenStop,5330,0.9806,0.8338,0.9012
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_Rx,timeDelayAttack,7598,0.0044,0.0001,0.0003
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_Rx,zeroSpeedReport,13573,0.9988,0.995,0.9969
+1 in 64,"receiver logs, receive time, extra loss 0%",none,P_Rx,trafficCongestionSybil,5741,0.7685,0.1324,0.2259
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_S,genuine,255008,0.8784,0.9672,0.9206
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_S,accelerationMultiplication,4199,0.627,0.2663,0.3738
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_S,constantPositionOffset,8309,0.0,0.0,0.0
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_S,constantSpeedOffset,7918,0.9439,0.8271,0.8817
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_S,dataReplay,10168,0.9257,0.7716,0.8417
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_S,dosAttack,39418,1.0,0.9862,0.9931
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_S,feignedBraking,3223,0.8019,0.2073,0.3294
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_S,positionMirroring,8606,0.5605,0.0501,0.0919
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_S,randomPositionOffset,12247,0.9862,0.9386,0.9618
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_S,randomSpeedOffset,15251,0.9797,0.9223,0.9501
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_S,reversedHeading,13522,0.9971,0.952,0.974
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_S,suddenConstantSpeed,1305,0.9769,0.0973,0.177
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_S,suddenStop,4806,0.9711,0.9147,0.942
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_S,timeDelayAttack,7045,0.0,0.0,0.0
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_S,zeroSpeedReport,12787,0.999,0.9984,0.9987
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_S,trafficCongestionSybil,5741,0.257,0.6488,0.3682
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_M,genuine,255008,0.8641,0.9928,0.924
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_M,accelerationMultiplication,4199,0.6327,0.2293,0.3367
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_M,constantPositionOffset,8309,0.0,0.0,0.0
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_M,constantSpeedOffset,7918,0.9599,0.8577,0.9059
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_M,dataReplay,10168,0.9138,0.7576,0.8284
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_M,dosAttack,39418,1.0,0.986,0.9929
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_M,feignedBraking,3223,0.758,0.2361,0.3601
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_M,positionMirroring,8606,0.4719,0.0479,0.0869
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_M,randomPositionOffset,12247,0.9853,0.9467,0.9656
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_M,randomSpeedOffset,15251,0.9778,0.9308,0.9537
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_M,reversedHeading,13522,0.9976,0.9526,0.9746
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_M,suddenConstantSpeed,1305,0.927,0.1264,0.2225
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_M,suddenStop,4806,0.9676,0.9436,0.9554
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_M,timeDelayAttack,7045,0.0,0.0,0.0
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_M,zeroSpeedReport,12787,0.9977,0.9981,0.9979
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_M,trafficCongestionSybil,5741,0.1801,0.0542,0.0833
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_Rx,genuine,255008,0.8616,0.9956,0.9238
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_Rx,accelerationMultiplication,4199,0.6902,0.2377,0.3536
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_Rx,constantPositionOffset,8309,0.0,0.0,0.0
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_Rx,constantSpeedOffset,7918,0.9768,0.8226,0.893
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_Rx,dataReplay,10168,0.9128,0.7861,0.8447
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_Rx,dosAttack,39418,1.0,0.986,0.9929
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_Rx,feignedBraking,3223,0.8686,0.3096,0.4565
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_Rx,positionMirroring,8606,0.5207,0.0467,0.0857
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_Rx,randomPositionOffset,12247,0.9883,0.948,0.9677
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_Rx,randomSpeedOffset,15251,0.9748,0.931,0.9524
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_Rx,reversedHeading,13522,0.9986,0.9525,0.975
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_Rx,suddenConstantSpeed,1305,0.6836,0.1341,0.2242
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_Rx,suddenStop,4806,0.9671,0.8635,0.9124
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_Rx,timeDelayAttack,7045,0.0,0.0,0.0
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_Rx,zeroSpeedReport,12787,0.9983,0.9943,0.9963
+1 in 64,"receiver logs, send time, extra loss 0%",mix,B_Rx,trafficCongestionSybil,5741,0.2954,0.0258,0.0474
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_M,genuine,255008,0.8648,0.9923,0.9242
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_M,accelerationMultiplication,4199,0.6237,0.2065,0.3103
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_M,constantPositionOffset,8309,0.0,0.0,0.0
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_M,constantSpeedOffset,7918,0.9766,0.8127,0.8872
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_M,dataReplay,10168,0.9184,0.797,0.8534
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_M,dosAttack,39418,0.9992,0.9869,0.993
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_M,feignedBraking,3223,0.7593,0.1967,0.3125
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_M,positionMirroring,8606,0.7716,0.0404,0.0768
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_M,randomPositionOffset,12247,0.9862,0.9449,0.9651
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_M,randomSpeedOffset,15251,0.9798,0.9321,0.9554
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_M,reversedHeading,13522,0.9974,0.9436,0.9697
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_M,suddenConstantSpeed,1305,0.8912,0.4268,0.5772
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_M,suddenStop,4806,0.965,0.9003,0.9315
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_M,timeDelayAttack,7045,0.0,0.0,0.0
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_M,zeroSpeedReport,12787,0.9982,0.9977,0.998
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_M,trafficCongestionSybil,5741,0.4212,0.1909,0.2627
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_Rx,genuine,255008,0.8634,0.9951,0.9246
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_Rx,accelerationMultiplication,4199,0.7062,0.2284,0.3452
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_Rx,constantPositionOffset,8309,0.0,0.0,0.0
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_Rx,constantSpeedOffset,7918,0.9682,0.82,0.888
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_Rx,dataReplay,10168,0.9119,0.8247,0.8661
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_Rx,dosAttack,39418,0.9992,0.9868,0.993
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_Rx,feignedBraking,3223,0.8808,0.2774,0.4219
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_Rx,positionMirroring,8606,0.5136,0.0329,0.0618
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_Rx,randomPositionOffset,12247,0.9895,0.9482,0.9684
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_Rx,randomSpeedOffset,15251,0.9763,0.9334,0.9544
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_Rx,reversedHeading,13522,0.9974,0.9343,0.9648
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_Rx,suddenConstantSpeed,1305,0.851,0.3502,0.4962
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_Rx,suddenStop,4806,0.9708,0.8496,0.9061
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_Rx,timeDelayAttack,7045,0.0054,0.0001,0.0003
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_Rx,zeroSpeedReport,12787,0.9987,0.9941,0.9964
+1 in 64,"receiver logs, send time, extra loss 0%",mix,P_Rx,trafficCongestionSybil,5741,0.7314,0.1437,0.2402
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_S,genuine,229580,0.8746,0.9638,0.917
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_S,accelerationMultiplication,3769,0.6222,0.2688,0.3754
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_S,constantPositionOffset,7500,0.0,0.0,0.0
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_S,constantSpeedOffset,7110,0.9402,0.8183,0.875
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_S,dataReplay,9134,0.9304,0.7553,0.8338
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_S,dosAttack,35469,1.0,0.9681,0.9838
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_S,feignedBraking,2886,0.7895,0.1923,0.3093
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_S,positionMirroring,7773,0.4521,0.0328,0.0612
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_S,randomPositionOffset,11001,0.9818,0.9301,0.9552
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_S,randomSpeedOffset,13720,0.9751,0.9151,0.9441
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_S,reversedHeading,12120,0.9966,0.9465,0.9709
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_S,suddenConstantSpeed,1158,0.963,0.0674,0.1259
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_S,suddenStop,4282,0.9735,0.9101,0.9407
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_S,timeDelayAttack,6352,0.0,0.0,0.0
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_S,zeroSpeedReport,11517,0.9986,0.9979,0.9983
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_S,trafficCongestionSybil,5178,0.2377,0.6477,0.3478
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_M,genuine,229580,0.8598,0.9925,0.9214
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_M,accelerationMultiplication,3769,0.6221,0.2245,0.3299
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_M,constantPositionOffset,7500,0.0,0.0,0.0
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_M,constantSpeedOffset,7110,0.9602,0.8421,0.8973
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_M,dataReplay,9134,0.9256,0.7422,0.8238
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_M,dosAttack,35469,1.0,0.968,0.9838
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_M,feignedBraking,2886,0.7435,0.219,0.3383
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_M,positionMirroring,7773,0.4243,0.0332,0.0616
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_M,randomPositionOffset,11001,0.98,0.9402,0.9597
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_M,randomSpeedOffset,13720,0.9717,0.9238,0.9471
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_M,reversedHeading,12120,0.9971,0.9472,0.9715
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_M,suddenConstantSpeed,1158,0.9317,0.1295,0.2274
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_M,suddenStop,4282,0.9695,0.9416,0.9553
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_M,timeDelayAttack,6352,0.0,0.0,0.0
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_M,zeroSpeedReport,11517,0.9977,0.9973,0.9975
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_M,trafficCongestionSybil,5178,0.1633,0.0539,0.081
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_Rx,genuine,229580,0.8579,0.9954,0.9216
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_Rx,accelerationMultiplication,3769,0.6597,0.2335,0.3449
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_Rx,constantPositionOffset,7500,0.0,0.0,0.0
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_Rx,constantSpeedOffset,7110,0.9766,0.8059,0.8831
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_Rx,dataReplay,9134,0.9164,0.7688,0.8361
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_Rx,dosAttack,35469,1.0,0.9679,0.9837
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_Rx,feignedBraking,2886,0.86,0.2831,0.426
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_Rx,positionMirroring,7773,0.4853,0.0425,0.0781
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_Rx,randomPositionOffset,11001,0.9821,0.9418,0.9615
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_Rx,randomSpeedOffset,13720,0.9663,0.9246,0.9449
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_Rx,reversedHeading,12120,0.9978,0.947,0.9718
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_Rx,suddenConstantSpeed,1158,0.695,0.12,0.2047
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_Rx,suddenStop,4282,0.9675,0.8683,0.9152
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_Rx,timeDelayAttack,6352,0.0,0.0,0.0
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_Rx,zeroSpeedReport,11517,0.9983,0.9938,0.996
+1 in 64,"receiver logs, send time, extra loss 10%",mix,B_Rx,trafficCongestionSybil,5178,0.275,0.0255,0.0467
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_M,genuine,229580,0.86,0.9902,0.9205
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_M,accelerationMultiplication,3769,0.6219,0.2064,0.31
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_M,constantPositionOffset,7500,0.0,0.0,0.0
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_M,constantSpeedOffset,7110,0.9747,0.7972,0.8771
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_M,dataReplay,9134,0.8699,0.7806,0.8229
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_M,dosAttack,35469,0.999,0.9682,0.9834
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_M,feignedBraking,2886,0.7342,0.1847,0.2951
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_M,positionMirroring,7773,0.6867,0.0265,0.051
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_M,randomPositionOffset,11001,0.9817,0.938,0.9594
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_M,randomSpeedOffset,13720,0.9756,0.9225,0.9483
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_M,reversedHeading,12120,0.9963,0.9316,0.9629
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_M,suddenConstantSpeed,1158,0.9168,0.3618,0.5189
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_M,suddenStop,4282,0.9667,0.8954,0.9297
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_M,timeDelayAttack,6352,0.0,0.0,0.0
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_M,zeroSpeedReport,11517,0.9977,0.9976,0.9977
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_M,trafficCongestionSybil,5178,0.3828,0.181,0.2457
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_Rx,genuine,229580,0.8592,0.992,0.9208
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_Rx,accelerationMultiplication,3769,0.678,0.2279,0.3411
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_Rx,constantPositionOffset,7500,0.0,0.0,0.0
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_Rx,constantSpeedOffset,7110,0.9671,0.8031,0.8775
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_Rx,dataReplay,9134,0.8428,0.8048,0.8234
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_Rx,dosAttack,35469,0.999,0.9686,0.9836
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_Rx,feignedBraking,2886,0.8727,0.2588,0.3993
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_Rx,positionMirroring,7773,0.4254,0.025,0.0472
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_Rx,randomPositionOffset,11001,0.9858,0.9411,0.9629
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_Rx,randomSpeedOffset,13720,0.9699,0.9238,0.9463
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_Rx,reversedHeading,12120,0.9966,0.9291,0.9617
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_Rx,suddenConstantSpeed,1158,0.8451,0.3299,0.4745
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_Rx,suddenStop,4282,0.9695,0.8533,0.9077
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_Rx,timeDelayAttack,6352,0.0065,0.0002,0.0003
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_Rx,zeroSpeedReport,11517,0.9982,0.9934,0.9958
+1 in 64,"receiver logs, send time, extra loss 10%",mix,P_Rx,trafficCongestionSybil,5178,0.6525,0.136,0.225
+1 in 8,global observer,none,B_S,genuine,77591,0.8803,0.9882,0.9312
+1 in 8,global observer,none,B_S,accelerationMultiplication,1512,0.607,0.1951,0.2953
+1 in 8,global observer,none,B_S,constantPositionOffset,2827,0.0,0.0,0.0
+1 in 8,global observer,none,B_S,constantSpeedOffset,2384,0.9807,0.875,0.9249
+1 in 8,global observer,none,B_S,dataReplay,2793,0.9226,0.9137,0.9182
+1 in 8,global observer,none,B_S,dosAttack,11427,1.0,0.9972,0.9986
+1 in 8,global observer,none,B_S,feignedBraking,1011,0.7832,0.1751,0.2862
+1 in 8,global observer,none,B_S,positionMirroring,3263,0.7393,0.0634,0.1169
+1 in 8,global observer,none,B_S,randomPositionOffset,3636,0.9923,0.9873,0.9898
+1 in 8,global observer,none,B_S,randomSpeedOffset,4271,0.9773,0.9756,0.9764
+1 in 8,global observer,none,B_S,reversedHeading,3148,0.999,0.9895,0.9943
+1 in 8,global observer,none,B_S,suddenConstantSpeed,377,0.9286,0.2414,0.3832
+1 in 8,global observer,none,B_S,suddenStop,1668,0.9839,0.9532,0.9683
+1 in 8,global observer,none,B_S,timeDelayAttack,2235,0.0,0.0,0.0
+1 in 8,global observer,none,B_S,zeroSpeedReport,3598,0.9989,0.9958,0.9974
+1 in 8,global observer,none,B_S,trafficCongestionSybil,12801,0.9279,0.9998,0.9625
+1 in 8,global observer,none,B_M,genuine,77591,0.8794,0.9881,0.9306
+1 in 8,global observer,none,B_M,accelerationMultiplication,1512,0.6247,0.1739,0.2721
+1 in 8,global observer,none,B_M,constantPositionOffset,2827,0.0,0.0,0.0
+1 in 8,global observer,none,B_M,constantSpeedOffset,2384,0.9616,0.9027,0.9312
+1 in 8,global observer,none,B_M,dataReplay,2793,0.9258,0.9119,0.9188
+1 in 8,global observer,none,B_M,dosAttack,11427,1.0,0.9971,0.9986
+1 in 8,global observer,none,B_M,feignedBraking,1011,0.7574,0.1761,0.2857
+1 in 8,global observer,none,B_M,positionMirroring,3263,0.7011,0.0582,0.1075
+1 in 8,global observer,none,B_M,randomPositionOffset,3636,0.9923,0.989,0.9906
+1 in 8,global observer,none,B_M,randomSpeedOffset,4271,0.9685,0.9792,0.9738
+1 in 8,global observer,none,B_M,reversedHeading,3148,0.9994,0.9892,0.9943
+1 in 8,global observer,none,B_M,suddenConstantSpeed,377,0.85,0.1353,0.2334
+1 in 8,global observer,none,B_M,suddenStop,1668,0.982,0.9478,0.9646
+1 in 8,global observer,none,B_M,timeDelayAttack,2235,0.0,0.0,0.0
+1 in 8,global observer,none,B_M,zeroSpeedReport,3598,0.9981,0.9972,0.9976
+1 in 8,global observer,none,B_M,trafficCongestionSybil,12801,0.9292,0.9909,0.9591
+1 in 8,global observer,none,P_M,genuine,77591,0.8786,0.9884,0.9303
+1 in 8,global observer,none,P_M,accelerationMultiplication,1512,0.7039,0.1918,0.3015
+1 in 8,global observer,none,P_M,constantPositionOffset,2827,0.0,0.0,0.0
+1 in 8,global observer,none,P_M,constantSpeedOffset,2384,0.9922,0.857,0.9196
+1 in 8,global observer,none,P_M,dataReplay,2793,0.9374,0.9434,0.9404
+1 in 8,global observer,none,P_M,dosAttack,11427,0.9998,0.997,0.9984
+1 in 8,global observer,none,P_M,feignedBraking,1011,0.7824,0.2631,0.3938
+1 in 8,global observer,none,P_M,positionMirroring,3263,0.7439,0.0374,0.0712
+1 in 8,global observer,none,P_M,randomPositionOffset,3636,0.9942,0.9887,0.9915
+1 in 8,global observer,none,P_M,randomSpeedOffset,4271,0.9701,0.9733,0.9717
+1 in 8,global observer,none,P_M,reversedHeading,3148,0.9994,0.9851,0.9922
+1 in 8,global observer,none,P_M,suddenConstantSpeed,377,0.9305,0.4615,0.617
+1 in 8,global observer,none,P_M,suddenStop,1668,0.9834,0.961,0.9721
+1 in 8,global observer,none,P_M,timeDelayAttack,2235,0.0,0.0,0.0
+1 in 8,global observer,none,P_M,zeroSpeedReport,3598,0.9989,0.9956,0.9972
+1 in 8,global observer,none,P_M,trafficCongestionSybil,12801,0.9317,0.9889,0.9595
+1 in 8,global observer,60,B_S,genuine,77591,0.8783,0.9703,0.922
+1 in 8,global observer,60,B_S,accelerationMultiplication,1512,0.6,0.1885,0.2869
+1 in 8,global observer,60,B_S,constantPositionOffset,2827,0.0,0.0,0.0
+1 in 8,global observer,60,B_S,constantSpeedOffset,2384,0.9595,0.8536,0.9034
+1 in 8,global observer,60,B_S,dataReplay,2793,0.9172,0.845,0.8796
+1 in 8,global observer,60,B_S,dosAttack,11427,1.0,0.9922,0.9961
+1 in 8,global observer,60,B_S,feignedBraking,1011,0.7748,0.1701,0.279
+1 in 8,global observer,60,B_S,positionMirroring,3263,0.7015,0.0576,0.1065
+1 in 8,global observer,60,B_S,randomPositionOffset,3636,0.9904,0.9648,0.9774
+1 in 8,global observer,60,B_S,randomSpeedOffset,4271,0.9734,0.9504,0.9617
+1 in 8,global observer,60,B_S,reversedHeading,3148,0.9984,0.9698,0.9839
+1 in 8,global observer,60,B_S,suddenConstantSpeed,377,0.9412,0.0849,0.1557
+1 in 8,global observer,60,B_S,suddenStop,1668,0.9822,0.9281,0.9544
+1 in 8,global observer,60,B_S,timeDelayAttack,2235,0.0,0.0,0.0
+1 in 8,global observer,60,B_S,zeroSpeedReport,3598,0.9989,0.9942,0.9965
+1 in 8,global observer,60,B_S,trafficCongestionSybil,12801,0.8098,0.9998,0.8948
+1 in 8,global observer,60,B_M,genuine,77591,0.8783,0.9705,0.9221
+1 in 8,global observer,60,B_M,accelerationMultiplication,1512,0.6232,0.1706,0.2679
+1 in 8,global observer,60,B_M,constantPositionOffset,2827,0.0,0.0,0.0
+1 in 8,global observer,60,B_M,constantSpeedOffset,2384,0.957,0.8867,0.9205
+1 in 8,global observer,60,B_M,dataReplay,2793,0.9201,0.8453,0.8811
+1 in 8,global observer,60,B_M,dosAttack,11427,1.0,0.9922,0.9961
+1 in 8,global observer,60,B_M,feignedBraking,1011,0.7585,0.1771,0.2871
+1 in 8,global observer,60,B_M,positionMirroring,3263,0.6822,0.0539,0.1
+1 in 8,global observer,60,B_M,randomPositionOffset,3636,0.9899,0.9681,0.9789
+1 in 8,global observer,60,B_M,randomSpeedOffset,4271,0.9653,0.9588,0.9621
+1 in 8,global observer,60,B_M,reversedHeading,3148,0.9987,0.9701,0.9842
+1 in 8,global observer,60,B_M,suddenConstantSpeed,377,0.8571,0.1273,0.2217
+1 in 8,global observer,60,B_M,suddenStop,1668,0.9807,0.9436,0.9618
+1 in 8,global observer,60,B_M,timeDelayAttack,2235,0.0,0.0,0.0
+1 in 8,global observer,60,B_M,zeroSpeedReport,3598,0.9981,0.9972,0.9976
+1 in 8,global observer,60,B_M,trafficCongestionSybil,12801,0.8133,0.9909,0.8933
+1 in 8,global observer,60,P_M,genuine,77591,0.877,0.9839,0.9274
+1 in 8,global observer,60,P_M,accelerationMultiplication,1512,0.6276,0.1806,0.2804
+1 in 8,global observer,60,P_M,constantPositionOffset,2827,0.0588,0.0004,0.0007
+1 in 8,global observer,60,P_M,constantSpeedOffset,2384,0.9908,0.8628,0.9224
+1 in 8,global observer,60,P_M,dataReplay,2793,0.9298,0.9388,0.9343
+1 in 8,global observer,60,P_M,dosAttack,11427,0.9997,0.994,0.9968
+1 in 8,global observer,60,P_M,feignedBraking,1011,0.7626,0.1494,0.2498
+1 in 8,global observer,60,P_M,positionMirroring,3263,0.625,0.0306,0.0584
+1 in 8,global observer,60,P_M,randomPositionOffset,3636,0.9941,0.9689,0.9813
+1 in 8,global observer,60,P_M,randomSpeedOffset,4271,0.9735,0.9649,0.9692
+1 in 8,global observer,60,P_M,reversedHeading,3148,0.999,0.9686,0.9835
+1 in 8,global observer,60,P_M,suddenConstantSpeed,377,0.9149,0.4562,0.6088
+1 in 8,global observer,60,P_M,suddenStop,1668,0.9846,0.9598,0.9721
+1 in 8,global observer,60,P_M,timeDelayAttack,2235,0.0,0.0,0.0
+1 in 8,global observer,60,P_M,zeroSpeedReport,3598,0.9992,0.9956,0.9974
+1 in 8,global observer,60,P_M,trafficCongestionSybil,12801,0.9069,0.9889,0.9461
+1 in 8,global observer,60s10,B_S,genuine,65376,0.8772,0.9671,0.9199
+1 in 8,global observer,60s10,B_S,accelerationMultiplication,1272,0.5873,0.1824,0.2783
+1 in 8,global observer,60s10,B_S,constantPositionOffset,2404,0.0,0.0,0.0
+1 in 8,global observer,60s10,B_S,constantSpeedOffset,1975,0.9488,0.8446,0.8937
+1 in 8,global observer,60s10,B_S,dataReplay,2398,0.9119,0.829,0.8685
+1 in 8,global observer,60s10,B_S,dosAttack,9861,1.0,0.9916,0.9958
+1 in 8,global observer,60s10,B_S,feignedBraking,842,0.7688,0.158,0.2621
+1 in 8,global observer,60s10,B_S,positionMirroring,2777,0.7117,0.0569,0.1054
+1 in 8,global observer,60s10,B_S,randomPositionOffset,3056,0.9889,0.9624,0.9755
+1 in 8,global observer,60s10,B_S,randomSpeedOffset,3597,0.9734,0.9447,0.9588
+1 in 8,global observer,60s10,B_S,reversedHeading,2645,0.9984,0.9682,0.9831
+1 in 8,global observer,60s10,B_S,suddenConstantSpeed,323,0.8947,0.0526,0.0994
+1 in 8,global observer,60s10,B_S,suddenStop,1341,0.9848,0.9172,0.9498
+1 in 8,global observer,60s10,B_S,timeDelayAttack,1874,0.0,0.0,0.0
+1 in 8,global observer,60s10,B_S,zeroSpeedReport,3063,0.9987,0.9951,0.9969
+1 in 8,global observer,60s10,B_S,trafficCongestionSybil,12801,0.8197,0.9998,0.9009
+1 in 8,global observer,60s10,B_M,genuine,65376,0.8766,0.9672,0.9197
+1 in 8,global observer,60s10,B_M,accelerationMultiplication,1272,0.61,0.1635,0.2579
+1 in 8,global observer,60s10,B_M,constantPositionOffset,2404,0.0,0.0,0.0
+1 in 8,global observer,60s10,B_M,constantSpeedOffset,1975,0.9518,0.8795,0.9142
+1 in 8,global observer,60s10,B_M,dataReplay,2398,0.9155,0.8269,0.869
+1 in 8,global observer,60s10,B_M,dosAttack,9861,1.0,0.9916,0.9958
+1 in 8,global observer,60s10,B_M,feignedBraking,842,0.7407,0.1663,0.2716
+1 in 8,global observer,60s10,B_M,positionMirroring,2777,0.7014,0.0558,0.1034
+1 in 8,global observer,60s10,B_M,randomPositionOffset,3056,0.9879,0.9656,0.9767
+1 in 8,global observer,60s10,B_M,randomSpeedOffset,3597,0.9665,0.9533,0.9598
+1 in 8,global observer,60s10,B_M,reversedHeading,2645,0.9988,0.9682,0.9833
+1 in 8,global observer,60s10,B_M,suddenConstantSpeed,323,0.7667,0.0712,0.1303
+1 in 8,global observer,60s10,B_M,suddenStop,1341,0.982,0.9336,0.9572
+1 in 8,global observer,60s10,B_M,timeDelayAttack,1874,0.0,0.0,0.0
+1 in 8,global observer,60s10,B_M,zeroSpeedReport,3063,0.9974,0.9971,0.9972
+1 in 8,global observer,60s10,B_M,trafficCongestionSybil,12801,0.8226,0.9909,0.8989
+1 in 8,global observer,60s10,P_M,genuine,65376,0.8752,0.968,0.9192
+1 in 8,global observer,60s10,P_M,accelerationMultiplication,1272,0.6746,0.1777,0.2813
+1 in 8,global observer,60s10,P_M,constantPositionOffset,2404,0.0526,0.0004,0.0008
+1 in 8,global observer,60s10,P_M,constantSpeedOffset,1975,0.9823,0.8172,0.8922
+1 in 8,global observer,60s10,P_M,dataReplay,2398,0.9255,0.8807,0.9026
+1 in 8,global observer,60s10,P_M,dosAttack,9861,0.9997,0.9914,0.9955
+1 in 8,global observer,60s10,P_M,feignedBraking,842,0.7645,0.2506,0.3775
+1 in 8,global observer,60s10,P_M,positionMirroring,2777,0.7279,0.0356,0.068
+1 in 8,global observer,60s10,P_M,randomPositionOffset,3056,0.9919,0.965,0.9783
+1 in 8,global observer,60s10,P_M,randomSpeedOffset,3597,0.9672,0.9358,0.9513
+1 in 8,global observer,60s10,P_M,reversedHeading,2645,0.9992,0.9645,0.9815
+1 in 8,global observer,60s10,P_M,suddenConstantSpeed,323,0.9318,0.3808,0.5407
+1 in 8,global observer,60s10,P_M,suddenStop,1341,0.9816,0.9567,0.969
+1 in 8,global observer,60s10,P_M,timeDelayAttack,1874,0.0,0.0,0.0
+1 in 8,global observer,60s10,P_M,zeroSpeedReport,3063,0.9974,0.9954,0.9964
+1 in 8,global observer,60s10,P_M,trafficCongestionSybil,12801,0.8284,0.989,0.9016
+1 in 8,global observer,mix,B_S,genuine,71673,0.8774,0.9689,0.9209
+1 in 8,global observer,mix,B_S,accelerationMultiplication,1419,0.6128,0.1896,0.2896
+1 in 8,global observer,mix,B_S,constantPositionOffset,2675,0.0,0.0,0.0
+1 in 8,global observer,mix,B_S,constantSpeedOffset,2173,0.9569,0.8481,0.8992
+1 in 8,global observer,mix,B_S,dataReplay,2617,0.9145,0.8334,0.8721
+1 in 8,global observer,mix,B_S,dosAttack,10794,1.0,0.9919,0.996
+1 in 8,global observer,mix,B_S,feignedBraking,888,0.7391,0.1532,0.2537
+1 in 8,global observer,mix,B_S,positionMirroring,2955,0.6855,0.0575,0.1062
+1 in 8,global observer,mix,B_S,randomPositionOffset,3386,0.9906,0.9619,0.976
+1 in 8,global observer,mix,B_S,randomSpeedOffset,4005,0.9735,0.9463,0.9597
+1 in 8,global observer,mix,B_S,reversedHeading,3001,0.9973,0.9687,0.9828
+1 in 8,global observer,mix,B_S,suddenConstantSpeed,359,0.9355,0.0808,0.1487
+1 in 8,global observer,mix,B_S,suddenStop,1538,0.9834,0.9233,0.9524
+1 in 8,global observer,mix,B_S,timeDelayAttack,2085,0.0,0.0,0.0
+1 in 8,global observer,mix,B_S,zeroSpeedReport,3370,0.9988,0.9944,0.9966
+1 in 8,global observer,mix,B_S,trafficCongestionSybil,12801,0.8144,0.9998,0.8976
+1 in 8,global observer,mix,B_M,genuine,71673,0.8771,0.9691,0.9208
+1 in 8,global observer,mix,B_M,accelerationMultiplication,1419,0.6328,0.1712,0.2696
+1 in 8,global observer,mix,B_M,constantPositionOffset,2675,0.0,0.0,0.0
+1 in 8,global observer,mix,B_M,constantSpeedOffset,2173,0.952,0.8757,0.9123
+1 in 8,global observer,mix,B_M,dataReplay,2617,0.9155,0.8319,0.8717
+1 in 8,global observer,mix,B_M,dosAttack,10794,1.0,0.9919,0.996
+1 in 8,global observer,mix,B_M,feignedBraking,888,0.7114,0.161,0.2626
+1 in 8,global observer,mix,B_M,positionMirroring,2955,0.668,0.0545,0.1008
+1 in 8,global observer,mix,B_M,randomPositionOffset,3386,0.9903,0.9663,0.9782
+1 in 8,global observer,mix,B_M,randomSpeedOffset,4005,0.9657,0.9553,0.9605
+1 in 8,global observer,mix,B_M,reversedHeading,3001,0.9979,0.969,0.9833
+1 in 8,global observer,mix,B_M,suddenConstantSpeed,359,0.8205,0.0891,0.1608
+1 in 8,global observer,mix,B_M,suddenStop,1538,0.9817,0.9395,0.9601
+1 in 8,global observer,mix,B_M,timeDelayAttack,2085,0.0,0.0,0.0
+1 in 8,global observer,mix,B_M,zeroSpeedReport,3370,0.9976,0.9973,0.9975
+1 in 8,global observer,mix,B_M,trafficCongestionSybil,12801,0.818,0.9909,0.8961
+1 in 8,global observer,mix,P_M,genuine,71673,0.8757,0.9737,0.9221
+1 in 8,global observer,mix,P_M,accelerationMultiplication,1419,0.6979,0.1677,0.2705
+1 in 8,global observer,mix,P_M,constantPositionOffset,2675,0.0556,0.0004,0.0007
+1 in 8,global observer,mix,P_M,constantSpeedOffset,2173,0.9853,0.8353,0.9041
+1 in 8,global observer,mix,P_M,dataReplay,2617,0.9279,0.8999,0.9137
+1 in 8,global observer,mix,P_M,dosAttack,10794,0.9998,0.9924,0.9961
+1 in 8,global observer,mix,P_M,feignedBraking,888,0.7923,0.232,0.3589
+1 in 8,global observer,mix,P_M,positionMirroring,2955,0.7647,0.0352,0.0673
+1 in 8,global observer,mix,P_M,randomPositionOffset,3386,0.9927,0.9669,0.9797
+1 in 8,global observer,mix,P_M,randomSpeedOffset,4005,0.9701,0.9466,0.9582
+1 in 8,global observer,mix,P_M,reversedHeading,3001,0.999,0.9653,0.9819
+1 in 8,global observer,mix,P_M,suddenConstantSpeed,359,0.9172,0.4318,0.5871
+1 in 8,global observer,mix,P_M,suddenStop,1538,0.9814,0.9584,0.9697
+1 in 8,global observer,mix,P_M,timeDelayAttack,2085,0.0,0.0,0.0
+1 in 8,global observer,mix,P_M,zeroSpeedReport,3370,0.9985,0.995,0.9967
+1 in 8,global observer,mix,P_M,trafficCongestionSybil,12801,0.8429,0.9889,0.9101
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_S,genuine,276496,0.8896,0.9667,0.9266
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_S,accelerationMultiplication,4466,0.6,0.2035,0.304
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_S,constantPositionOffset,8832,0.0,0.0,0.0
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_S,constantSpeedOffset,8720,0.9588,0.8541,0.9034
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_S,dataReplay,10878,0.9326,0.8413,0.8846
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_S,dosAttack,41869,1.0,0.9909,0.9955
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_S,feignedBraking,3622,0.8015,0.1449,0.2455
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_S,positionMirroring,9511,0.5626,0.0563,0.1023
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_S,randomPositionOffset,12991,0.9879,0.959,0.9733
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_S,randomSpeedOffset,16205,0.9817,0.9457,0.9634
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_S,reversedHeading,14323,0.9984,0.9713,0.9847
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_S,suddenConstantSpeed,1351,0.8926,0.0799,0.1467
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_S,suddenStop,5330,0.971,0.9158,0.9426
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_S,timeDelayAttack,7598,0.0,0.0,0.0
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_S,zeroSpeedReport,13573,0.999,0.993,0.996
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_S,trafficCongestionSybil,46171,0.7915,0.9998,0.8835
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_M,genuine,276496,0.889,0.9667,0.9262
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_M,accelerationMultiplication,4466,0.6092,0.1829,0.2814
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_M,constantPositionOffset,8832,0.0,0.0,0.0
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_M,constantSpeedOffset,8720,0.9576,0.8849,0.9198
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_M,dataReplay,10878,0.9351,0.8388,0.8844
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_M,dosAttack,41869,1.0,0.9909,0.9955
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_M,feignedBraking,3622,0.7869,0.156,0.2604
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_M,positionMirroring,9511,0.5361,0.0531,0.0966
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_M,randomPositionOffset,12991,0.9879,0.9657,0.9766
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_M,randomSpeedOffset,16205,0.9748,0.9524,0.9634
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_M,reversedHeading,14323,0.9989,0.9715,0.985
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_M,suddenConstantSpeed,1351,0.8986,0.0918,0.1666
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_M,suddenStop,5330,0.968,0.9206,0.9437
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_M,timeDelayAttack,7598,0.0,0.0,0.0
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_M,zeroSpeedReport,13573,0.9967,0.9979,0.9973
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_M,trafficCongestionSybil,46171,0.7948,0.99,0.8817
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_Rx,genuine,276496,0.878,0.9681,0.9208
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_Rx,accelerationMultiplication,4466,0.6684,0.172,0.2736
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_Rx,constantPositionOffset,8832,0.0,0.0,0.0
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_Rx,constantSpeedOffset,8720,0.9866,0.8435,0.9094
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_Rx,dataReplay,10878,0.9335,0.8477,0.8885
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_Rx,dosAttack,41869,1.0,0.9909,0.9954
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_Rx,feignedBraking,3622,0.8959,0.209,0.3389
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_Rx,positionMirroring,9511,0.5114,0.0496,0.0905
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_Rx,randomPositionOffset,12991,0.9897,0.9657,0.9776
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_Rx,randomSpeedOffset,16205,0.9756,0.9511,0.9632
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_Rx,reversedHeading,14323,0.9987,0.9708,0.9846
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_Rx,suddenConstantSpeed,1351,0.6981,0.0274,0.0527
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_Rx,suddenStop,5330,0.9805,0.7439,0.846
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_Rx,timeDelayAttack,7598,0.0,0.0,0.0
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_Rx,zeroSpeedReport,13573,0.9974,0.9961,0.9968
+1 in 8,"receiver logs, send time, extra loss 0%",none,B_Rx,trafficCongestionSybil,46171,0.7953,0.9493,0.8655
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_M,genuine,276496,0.888,0.9673,0.9259
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_M,accelerationMultiplication,4466,0.6809,0.2035,0.3134
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_M,constantPositionOffset,8832,0.0,0.0,0.0
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_M,constantSpeedOffset,8720,0.9773,0.8454,0.9066
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_M,dataReplay,10878,0.9446,0.8445,0.8918
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_M,dosAttack,41869,0.9998,0.9909,0.9953
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_M,feignedBraking,3622,0.8023,0.2264,0.3531
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_M,positionMirroring,9511,0.7099,0.0368,0.07
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_M,randomPositionOffset,12991,0.9882,0.9633,0.9756
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_M,randomSpeedOffset,16205,0.981,0.9501,0.9653
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_M,reversedHeading,14323,0.9991,0.9692,0.9839
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_M,suddenConstantSpeed,1351,0.949,0.4412,0.6023
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_M,suddenStop,5330,0.9701,0.9302,0.9497
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_M,timeDelayAttack,7598,0.0,0.0,0.0
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_M,zeroSpeedReport,13573,0.9981,0.9962,0.9971
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_M,trafficCongestionSybil,46171,0.7964,0.9899,0.8826
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_Rx,genuine,276496,0.88,0.9699,0.9227
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_Rx,accelerationMultiplication,4466,0.7229,0.215,0.3314
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_Rx,constantPositionOffset,8832,0.0,0.0,0.0
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_Rx,constantSpeedOffset,8720,0.9864,0.83,0.9015
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_Rx,dataReplay,10878,0.9268,0.8721,0.8986
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_Rx,dosAttack,41869,0.9997,0.9909,0.9952
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_Rx,feignedBraking,3622,0.876,0.2634,0.405
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_Rx,positionMirroring,9511,0.4719,0.0344,0.0641
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_Rx,randomPositionOffset,12991,0.9893,0.9645,0.9768
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_Rx,randomSpeedOffset,16205,0.9767,0.9493,0.9628
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_Rx,reversedHeading,14323,0.9988,0.9643,0.9812
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_Rx,suddenConstantSpeed,1351,0.9494,0.4996,0.6547
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_Rx,suddenStop,5330,0.9721,0.8621,0.9138
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_Rx,timeDelayAttack,7598,0.0,0.0,0.0
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_Rx,zeroSpeedReport,13573,0.9984,0.9961,0.9972
+1 in 8,"receiver logs, send time, extra loss 0%",none,P_Rx,trafficCongestionSybil,46171,0.8104,0.9384,0.8697
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_S,genuine,276496,0.8949,0.624,0.7353
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_S,accelerationMultiplication,4466,0.5932,0.097,0.1667
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_S,constantPositionOffset,8832,0.0,0.0,0.0
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_S,constantSpeedOffset,8720,0.9689,0.5508,0.7023
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_S,dataReplay,10878,0.9379,0.4209,0.5811
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_S,dosAttack,41869,0.2451,0.9909,0.393
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_S,feignedBraking,3622,0.8195,0.0765,0.1399
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_S,positionMirroring,9511,0.5531,0.0268,0.0511
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_S,randomPositionOffset,12991,0.9929,0.8866,0.9368
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_S,randomSpeedOffset,16205,0.9846,0.6023,0.7474
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_S,reversedHeading,14323,0.9984,0.8976,0.9454
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_S,suddenConstantSpeed,1351,0.8657,0.0429,0.0818
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_S,suddenStop,5330,0.9779,0.5645,0.7158
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_S,timeDelayAttack,7598,0.0,0.0,0.0
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_S,zeroSpeedReport,13573,0.999,0.9218,0.9589
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_S,trafficCongestionSybil,46171,0.7915,0.9998,0.8835
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_M,genuine,276496,0.8941,0.6335,0.7416
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_M,accelerationMultiplication,4466,0.6076,0.086,0.1506
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_M,constantPositionOffset,8832,0.0,0.0,0.0
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_M,constantSpeedOffset,8720,0.9691,0.6193,0.7557
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_M,dataReplay,10878,0.9414,0.4193,0.5802
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_M,dosAttack,41869,0.2569,0.9909,0.408
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_M,feignedBraking,3622,0.7642,0.0779,0.1413
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_M,positionMirroring,9511,0.5122,0.0243,0.0464
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_M,randomPositionOffset,12991,0.9935,0.9395,0.9657
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_M,randomSpeedOffset,16205,0.9844,0.8155,0.892
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_M,reversedHeading,14323,0.9992,0.9434,0.9705
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_M,suddenConstantSpeed,1351,0.8846,0.0511,0.0966
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_M,suddenStop,5330,0.9701,0.4634,0.6272
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_M,timeDelayAttack,7598,0.0,0.0,0.0
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_M,zeroSpeedReport,13573,0.9967,0.9685,0.9824
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_M,trafficCongestionSybil,46171,0.7948,0.99,0.8817
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_Rx,genuine,276496,0.8848,0.6748,0.7657
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_Rx,accelerationMultiplication,4466,0.6722,0.0817,0.1457
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_Rx,constantPositionOffset,8832,0.0,0.0,0.0
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_Rx,constantSpeedOffset,8720,0.9902,0.5696,0.7232
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_Rx,dataReplay,10878,0.9398,0.4248,0.5851
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_Rx,dosAttack,41869,0.2637,0.9909,0.4165
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_Rx,feignedBraking,3622,0.8849,0.1019,0.1827
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_Rx,positionMirroring,9511,0.5186,0.0249,0.0476
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_Rx,randomPositionOffset,12991,0.9939,0.8461,0.9141
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_Rx,randomSpeedOffset,16205,0.9756,0.4679,0.6324
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_Rx,reversedHeading,14323,0.9992,0.924,0.9601
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_Rx,suddenConstantSpeed,1351,0.6774,0.0155,0.0304
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_Rx,suddenStop,5330,0.9811,0.379,0.5468
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_Rx,timeDelayAttack,7598,0.0,0.0,0.0
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_Rx,zeroSpeedReport,13573,0.9973,0.9558,0.9761
+1 in 8,"receiver logs, receive time, extra loss 0%",none,B_Rx,trafficCongestionSybil,46171,0.7953,0.9493,0.8655
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_M,genuine,276496,0.8856,0.9677,0.9248
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_M,accelerationMultiplication,4466,0.6816,0.2042,0.3143
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_M,constantPositionOffset,8832,0.0,0.0,0.0
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_M,constantSpeedOffset,8720,0.978,0.8478,0.9083
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_M,dataReplay,10878,0.9624,0.8088,0.8789
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_M,dosAttack,41869,0.9998,0.9909,0.9953
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_M,feignedBraking,3622,0.8069,0.2272,0.3546
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_M,positionMirroring,9511,0.7178,0.031,0.0595
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_M,randomPositionOffset,12991,0.988,0.9639,0.9758
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_M,randomSpeedOffset,16205,0.9852,0.9492,0.9669
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_M,reversedHeading,14323,0.9991,0.9689,0.9838
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_M,suddenConstantSpeed,1351,0.9492,0.4426,0.6037
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_M,suddenStop,5330,0.976,0.8916,0.9319
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_M,timeDelayAttack,7598,0.0,0.0,0.0
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_M,zeroSpeedReport,13573,0.9981,0.9962,0.9971
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_M,trafficCongestionSybil,46171,0.7964,0.9897,0.8825
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_Rx,genuine,276496,0.8739,0.9706,0.9197
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_Rx,accelerationMultiplication,4466,0.7257,0.2138,0.3303
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_Rx,constantPositionOffset,8832,0.0,0.0,0.0
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_Rx,constantSpeedOffset,8720,0.9881,0.8008,0.8847
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_Rx,dataReplay,10878,0.9483,0.7523,0.839
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_Rx,dosAttack,41869,0.9992,0.9909,0.995
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_Rx,feignedBraking,3622,0.8773,0.2626,0.4042
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_Rx,positionMirroring,9511,0.3766,0.022,0.0415
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_Rx,randomPositionOffset,12991,0.9891,0.9646,0.9767
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_Rx,randomSpeedOffset,16205,0.979,0.9464,0.9624
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_Rx,reversedHeading,14323,0.9987,0.9644,0.9812
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_Rx,suddenConstantSpeed,1351,0.9454,0.4611,0.6199
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_Rx,suddenStop,5330,0.9757,0.8503,0.9087
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_Rx,timeDelayAttack,7598,0.0,0.0,0.0
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_Rx,zeroSpeedReport,13573,0.9984,0.9961,0.9972
+1 in 8,"receiver logs, receive time, extra loss 0%",none,P_Rx,trafficCongestionSybil,46171,0.8095,0.9352,0.8678
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_S,genuine,255008,0.8868,0.9487,0.9167
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_S,accelerationMultiplication,4199,0.5943,0.1936,0.2921
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_S,constantPositionOffset,8309,0.0,0.0,0.0
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_S,constantSpeedOffset,7918,0.943,0.8281,0.8819
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_S,dataReplay,10168,0.923,0.7709,0.8401
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_S,dosAttack,39418,1.0,0.986,0.993
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_S,feignedBraking,3223,0.7652,0.1285,0.22
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_S,positionMirroring,8606,0.5238,0.0524,0.0953
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_S,randomPositionOffset,12247,0.9869,0.9378,0.9617
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_S,randomSpeedOffset,15251,0.9816,0.92,0.9498
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_S,reversedHeading,13522,0.9972,0.9517,0.9739
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_S,suddenConstantSpeed,1305,0.9231,0.0276,0.0536
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_S,suddenStop,4806,0.969,0.8914,0.9286
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_S,timeDelayAttack,7045,0.0,0.0,0.0
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_S,zeroSpeedReport,12787,0.9989,0.9915,0.9952
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_S,trafficCongestionSybil,46171,0.7219,0.9998,0.8384
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_M,genuine,255008,0.8863,0.9489,0.9165
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_M,accelerationMultiplication,4199,0.6084,0.1765,0.2736
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_M,constantPositionOffset,8309,0.0,0.0,0.0
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_M,constantSpeedOffset,7918,0.9504,0.8587,0.9022
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_M,dataReplay,10168,0.9215,0.7686,0.8381
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_M,dosAttack,39418,1.0,0.986,0.993
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_M,feignedBraking,3223,0.7432,0.1437,0.2408
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_M,positionMirroring,8606,0.5054,0.0493,0.0898
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_M,randomPositionOffset,12247,0.9865,0.9464,0.966
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_M,randomSpeedOffset,15251,0.976,0.9305,0.9527
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_M,reversedHeading,13522,0.9979,0.9519,0.9744
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_M,suddenConstantSpeed,1305,0.881,0.0567,0.1066
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_M,suddenStop,4806,0.9665,0.9184,0.9419
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_M,timeDelayAttack,7045,0.0,0.0,0.0
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_M,zeroSpeedReport,12787,0.9963,0.998,0.9971
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_M,trafficCongestionSybil,46171,0.7262,0.99,0.8378
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_Rx,genuine,255008,0.8746,0.951,0.9112
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_Rx,accelerationMultiplication,4199,0.6905,0.1658,0.2673
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_Rx,constantPositionOffset,8309,0.0,0.0,0.0
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_Rx,constantSpeedOffset,7918,0.9772,0.8219,0.8929
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_Rx,dataReplay,10168,0.9264,0.7788,0.8462
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_Rx,dosAttack,39418,1.0,0.986,0.9929
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_Rx,feignedBraking,3223,0.874,0.198,0.3228
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_Rx,positionMirroring,8606,0.4532,0.0433,0.0791
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_Rx,randomPositionOffset,12247,0.9878,0.9473,0.9671
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_Rx,randomSpeedOffset,15251,0.9774,0.9291,0.9526
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_Rx,reversedHeading,13522,0.9978,0.9513,0.974
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_Rx,suddenConstantSpeed,1305,0.6863,0.0268,0.0516
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_Rx,suddenStop,4806,0.9831,0.7397,0.8442
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_Rx,timeDelayAttack,7045,0.0,0.0,0.0
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_Rx,zeroSpeedReport,12787,0.9971,0.9955,0.9963
+1 in 8,"receiver logs, send time, extra loss 0%",mix,B_Rx,trafficCongestionSybil,46171,0.7263,0.9493,0.823
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_M,genuine,255008,0.8853,0.9538,0.9183
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_M,accelerationMultiplication,4199,0.681,0.181,0.286
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_M,constantPositionOffset,8309,0.0779,0.0007,0.0014
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_M,constantSpeedOffset,7918,0.9713,0.8217,0.8903
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_M,dataReplay,10168,0.9321,0.8002,0.8611
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_M,dosAttack,39418,0.9997,0.9867,0.9932
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_M,feignedBraking,3223,0.7842,0.2097,0.331
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_M,positionMirroring,8606,0.6951,0.036,0.0685
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_M,randomPositionOffset,12247,0.9866,0.9453,0.9655
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_M,randomSpeedOffset,15251,0.9841,0.9305,0.9565
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_M,reversedHeading,13522,0.9984,0.9484,0.9727
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_M,suddenConstantSpeed,1305,0.9505,0.4268,0.5891
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_M,suddenStop,4806,0.9666,0.9218,0.9437
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_M,timeDelayAttack,7045,0.0,0.0,0.0
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_M,zeroSpeedReport,12787,0.998,0.9954,0.9967
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_M,trafficCongestionSybil,46171,0.7445,0.9899,0.8499
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_Rx,genuine,255008,0.8762,0.9582,0.9154
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_Rx,accelerationMultiplication,4199,0.7273,0.2046,0.3193
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_Rx,constantPositionOffset,8309,0.0,0.0,0.0
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_Rx,constantSpeedOffset,7918,0.9808,0.8046,0.884
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_Rx,dataReplay,10168,0.9156,0.8203,0.8653
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_Rx,dosAttack,39418,0.9992,0.987,0.9931
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_Rx,feignedBraking,3223,0.8804,0.2513,0.391
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_Rx,positionMirroring,8606,0.519,0.0302,0.0571
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_Rx,randomPositionOffset,12247,0.9884,0.9474,0.9675
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_Rx,randomSpeedOffset,15251,0.9774,0.9306,0.9534
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_Rx,reversedHeading,13522,0.9978,0.9405,0.9683
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_Rx,suddenConstantSpeed,1305,0.9503,0.4835,0.6409
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_Rx,suddenStop,4806,0.9695,0.8529,0.9075
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_Rx,timeDelayAttack,7045,0.0,0.0,0.0
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_Rx,zeroSpeedReport,12787,0.9981,0.9952,0.9967
+1 in 8,"receiver logs, send time, extra loss 0%",mix,P_Rx,trafficCongestionSybil,46171,0.7594,0.9384,0.8395
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_S,genuine,229580,0.8834,0.9435,0.9125
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_S,accelerationMultiplication,3769,0.6023,0.1945,0.294
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_S,constantPositionOffset,7500,0.0,0.0,0.0
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_S,constantSpeedOffset,7110,0.94,0.8195,0.8756
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_S,dataReplay,9134,0.9301,0.7575,0.835
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_S,dosAttack,35469,1.0,0.968,0.9837
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_S,feignedBraking,2886,0.7618,0.123,0.2118
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_S,positionMirroring,7773,0.4639,0.0347,0.0646
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_S,randomPositionOffset,11001,0.9824,0.9292,0.9551
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_S,randomSpeedOffset,13720,0.9771,0.9125,0.9437
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_S,reversedHeading,12120,0.9966,0.9464,0.9708
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_S,suddenConstantSpeed,1158,0.9,0.0155,0.0306
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_S,suddenStop,4282,0.9708,0.8842,0.9254
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_S,timeDelayAttack,6352,0.0,0.0,0.0
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_S,zeroSpeedReport,11517,0.9985,0.99,0.9942
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_S,trafficCongestionSybil,41575,0.701,0.9999,0.8242
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_M,genuine,229580,0.8826,0.9437,0.9121
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_M,accelerationMultiplication,3769,0.6078,0.1727,0.269
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_M,constantPositionOffset,7500,0.0,0.0,0.0
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_M,constantSpeedOffset,7110,0.9506,0.8442,0.8942
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_M,dataReplay,9134,0.9296,0.7531,0.8321
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_M,dosAttack,35469,1.0,0.9681,0.9838
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_M,feignedBraking,2886,0.7356,0.1331,0.2254
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_M,positionMirroring,7773,0.3907,0.028,0.0523
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_M,randomPositionOffset,11001,0.981,0.9395,0.9598
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_M,randomSpeedOffset,13720,0.9698,0.9233,0.946
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_M,reversedHeading,12120,0.9971,0.9468,0.9713
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_M,suddenConstantSpeed,1158,0.8889,0.0553,0.1041
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_M,suddenStop,4282,0.9681,0.9157,0.9412
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_M,timeDelayAttack,6352,0.0,0.0,0.0
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_M,zeroSpeedReport,11517,0.9964,0.9973,0.9968
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_M,trafficCongestionSybil,41575,0.7054,0.9899,0.8238
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_Rx,genuine,229580,0.8715,0.9462,0.9073
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_Rx,accelerationMultiplication,3769,0.6855,0.1672,0.2688
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_Rx,constantPositionOffset,7500,0.0,0.0,0.0
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_Rx,constantSpeedOffset,7110,0.9764,0.8075,0.8839
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_Rx,dataReplay,9134,0.9288,0.7617,0.837
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_Rx,dosAttack,35469,1.0,0.9679,0.9837
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_Rx,feignedBraking,2886,0.8721,0.1701,0.2847
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_Rx,positionMirroring,7773,0.3984,0.0325,0.0602
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_Rx,randomPositionOffset,11001,0.9809,0.9406,0.9603
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_Rx,randomSpeedOffset,13720,0.9716,0.9214,0.9458
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_Rx,reversedHeading,12120,0.9974,0.9457,0.9709
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_Rx,suddenConstantSpeed,1158,0.6591,0.025,0.0483
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_Rx,suddenStop,4282,0.9846,0.7454,0.8485
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_Rx,timeDelayAttack,6352,0.0,0.0,0.0
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_Rx,zeroSpeedReport,11517,0.9968,0.9949,0.9958
+1 in 8,"receiver logs, send time, extra loss 10%",mix,B_Rx,trafficCongestionSybil,41575,0.7057,0.9489,0.8094
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_M,genuine,229580,0.8817,0.9466,0.913
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_M,accelerationMultiplication,3769,0.6667,0.1825,0.2866
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_M,constantPositionOffset,7500,0.0645,0.0005,0.0011
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_M,constantSpeedOffset,7110,0.968,0.8079,0.8807
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_M,dataReplay,9134,0.8837,0.7794,0.8283
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_M,dosAttack,35469,0.9997,0.9688,0.984
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_M,feignedBraking,2886,0.7845,0.1968,0.3147
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_M,positionMirroring,7773,0.6036,0.0262,0.0503
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_M,randomPositionOffset,11001,0.9825,0.9389,0.9602
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_M,randomSpeedOffset,13720,0.9754,0.918,0.9459
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_M,reversedHeading,12120,0.9978,0.9361,0.9659
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_M,suddenConstantSpeed,1158,0.9442,0.3946,0.5566
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_M,suddenStop,4282,0.9693,0.9157,0.9418
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_M,timeDelayAttack,6352,0.0,0.0,0.0
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_M,zeroSpeedReport,11517,0.9975,0.9942,0.9958
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_M,trafficCongestionSybil,41575,0.7211,0.9894,0.8342
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_Rx,genuine,229580,0.8716,0.9506,0.9094
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_Rx,accelerationMultiplication,3769,0.7068,0.1977,0.3089
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_Rx,constantPositionOffset,7500,0.0,0.0,0.0
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_Rx,constantSpeedOffset,7110,0.98,0.7768,0.8666
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_Rx,dataReplay,9134,0.8592,0.799,0.828
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_Rx,dosAttack,35469,0.999,0.9692,0.9839
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_Rx,feignedBraking,2886,0.8671,0.2283,0.3615
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_Rx,positionMirroring,7773,0.3783,0.0224,0.0423
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_Rx,randomPositionOffset,11001,0.9839,0.9409,0.9619
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_Rx,randomSpeedOffset,13720,0.9679,0.9194,0.943
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_Rx,reversedHeading,12120,0.9973,0.9337,0.9645
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_Rx,suddenConstantSpeed,1158,0.9373,0.4387,0.5976
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_Rx,suddenStop,4282,0.9695,0.8536,0.9078
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_Rx,timeDelayAttack,6352,0.0,0.0,0.0
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_Rx,zeroSpeedReport,11517,0.9976,0.9943,0.9959
+1 in 8,"receiver logs, send time, extra loss 10%",mix,P_Rx,trafficCongestionSybil,41575,0.7342,0.9334,0.8219

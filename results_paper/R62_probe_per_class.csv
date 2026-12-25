@@ -1,0 +1,385 @@
+condition,model,class,class_name,f1
+global none,XGB_S,0,Genuine,0.98501
+global none,XGB_S,1,Constant position,0.99162
+global none,XGB_S,2,Constant position offset,0.92568
+global none,XGB_S,3,Random position,0.99105
+global none,XGB_S,4,Random position offset,0.99258
+global none,XGB_S,5,Constant speed,0.99475
+global none,XGB_S,6,Constant speed offset,0.99791
+global none,XGB_S,7,Random speed,0.99512
+global none,XGB_S,8,Random speed offset,0.9976
+global none,XGB_S,9,Eventual stop,0.89791
+global none,XGB_S,10,Disruptive,0.83569
+global none,XGB_S,11,Data replay,0.84582
+global none,XGB_S,12,Delayed messages,0.80991
+global none,XGB_S,13,DoS,0.98411
+global none,XGB_S,14,DoS random,0.94352
+global none,XGB_S,15,DoS disruptive,0.92377
+global none,XGB_S,16,Grid Sybil,0.90319
+global none,XGB_S,17,Data replay Sybil,0.62359
+global none,XGB_S,18,DoS random Sybil,0.93679
+global none,XGB_S,19,DoS disruptive Sybil,0.82316
+global none,IDT_S,0,Genuine,0.86061
+global none,IDT_S,1,Constant position,0.0
+global none,IDT_S,2,Constant position offset,0.0
+global none,IDT_S,3,Random position,0.0
+global none,IDT_S,4,Random position offset,0.0
+global none,IDT_S,5,Constant speed,0.0
+global none,IDT_S,6,Constant speed offset,0.0
+global none,IDT_S,7,Random speed,0.0
+global none,IDT_S,8,Random speed offset,0.0
+global none,IDT_S,9,Eventual stop,0.0
+global none,IDT_S,10,Disruptive,0.0
+global none,IDT_S,11,Data replay,0.0
+global none,IDT_S,12,Delayed messages,0.0
+global none,IDT_S,13,DoS,0.41229
+global none,IDT_S,14,DoS random,0.13126
+global none,IDT_S,15,DoS disruptive,0.34299
+global none,IDT_S,16,Grid Sybil,0.66331
+global none,IDT_S,17,Data replay Sybil,0.07328
+global none,IDT_S,18,DoS random Sybil,0.54569
+global none,IDT_S,19,DoS disruptive Sybil,0.15513
+global none,GRU_S,0,Genuine,0.96452
+global none,GRU_S,1,Constant position,0.87577
+global none,GRU_S,2,Constant position offset,0.0
+global none,GRU_S,3,Random position,0.98033
+global none,GRU_S,4,Random position offset,0.93803
+global none,GRU_S,5,Constant speed,0.91554
+global none,GRU_S,6,Constant speed offset,0.95241
+global none,GRU_S,7,Random speed,0.94927
+global none,GRU_S,8,Random speed offset,0.96817
+global none,GRU_S,9,Eventual stop,0.75329
+global none,GRU_S,10,Disruptive,0.7567
+global none,GRU_S,11,Data replay,0.71828
+global none,GRU_S,12,Delayed messages,0.76113
+global none,GRU_S,13,DoS,0.96683
+global none,GRU_S,14,DoS random,0.98369
+global none,GRU_S,15,DoS disruptive,0.95336
+global none,GRU_S,16,Grid Sybil,0.80192
+global none,GRU_S,17,Data replay Sybil,0.55022
+global none,GRU_S,18,DoS random Sybil,0.95175
+global none,GRU_S,19,DoS disruptive Sybil,0.77436
+global none,CHK_S,0,Genuine,0.97224
+global none,CHK_S,1,Constant position,0.95697
+global none,CHK_S,2,Constant position offset,0.8766
+global none,CHK_S,3,Random position,0.96537
+global none,CHK_S,4,Random position offset,0.94739
+global none,CHK_S,5,Constant speed,0.88469
+global none,CHK_S,6,Constant speed offset,0.80005
+global none,CHK_S,7,Random speed,0.8741
+global none,CHK_S,8,Random speed offset,0.83293
+global none,CHK_S,9,Eventual stop,0.88264
+global none,CHK_S,10,Disruptive,0.70149
+global none,CHK_S,11,Data replay,0.6044
+global none,CHK_S,12,Delayed messages,0.75112
+global none,CHK_S,13,DoS,0.97364
+global none,CHK_S,14,DoS random,0.91351
+global none,CHK_S,15,DoS disruptive,0.86934
+global none,CHK_S,16,Grid Sybil,0.77728
+global none,CHK_S,17,Data replay Sybil,0.43189
+global none,CHK_S,18,DoS random Sybil,0.91932
+global none,CHK_S,19,DoS disruptive Sybil,0.78345
+global 60,XGB_S,0,Genuine,0.94093
+global 60,XGB_S,1,Constant position,0.97073
+global 60,XGB_S,2,Constant position offset,0.89737
+global 60,XGB_S,3,Random position,0.98017
+global 60,XGB_S,4,Random position offset,0.95861
+global 60,XGB_S,5,Constant speed,0.95529
+global 60,XGB_S,6,Constant speed offset,0.96733
+global 60,XGB_S,7,Random speed,0.97066
+global 60,XGB_S,8,Random speed offset,0.96831
+global 60,XGB_S,9,Eventual stop,0.8464
+global 60,XGB_S,10,Disruptive,0.79954
+global 60,XGB_S,11,Data replay,0.74901
+global 60,XGB_S,12,Delayed messages,0.73601
+global 60,XGB_S,13,DoS,0.97683
+global 60,XGB_S,14,DoS random,0.94007
+global 60,XGB_S,15,DoS disruptive,0.91497
+global 60,XGB_S,16,Grid Sybil,0.88608
+global 60,XGB_S,17,Data replay Sybil,0.1752
+global 60,XGB_S,18,DoS random Sybil,0.91983
+global 60,XGB_S,19,DoS disruptive Sybil,0.62492
+global 60,IDT_S,0,Genuine,0.85333
+global 60,IDT_S,1,Constant position,0.0
+global 60,IDT_S,2,Constant position offset,0.0
+global 60,IDT_S,3,Random position,0.0
+global 60,IDT_S,4,Random position offset,0.0
+global 60,IDT_S,5,Constant speed,0.0
+global 60,IDT_S,6,Constant speed offset,0.0
+global 60,IDT_S,7,Random speed,0.0
+global 60,IDT_S,8,Random speed offset,0.0
+global 60,IDT_S,9,Eventual stop,0.0
+global 60,IDT_S,10,Disruptive,0.0
+global 60,IDT_S,11,Data replay,0.0
+global 60,IDT_S,12,Delayed messages,0.0
+global 60,IDT_S,13,DoS,0.37686
+global 60,IDT_S,14,DoS random,0.24902
+global 60,IDT_S,15,DoS disruptive,0.34139
+global 60,IDT_S,16,Grid Sybil,0.62549
+global 60,IDT_S,17,Data replay Sybil,0.0
+global 60,IDT_S,18,DoS random Sybil,0.49356
+global 60,IDT_S,19,DoS disruptive Sybil,0.0
+global 60,GRU_S,0,Genuine,0.90739
+global 60,GRU_S,1,Constant position,0.82019
+global 60,GRU_S,2,Constant position offset,0.0
+global 60,GRU_S,3,Random position,0.95571
+global 60,GRU_S,4,Random position offset,0.8824
+global 60,GRU_S,5,Constant speed,0.86417
+global 60,GRU_S,6,Constant speed offset,0.89716
+global 60,GRU_S,7,Random speed,0.91276
+global 60,GRU_S,8,Random speed offset,0.93311
+global 60,GRU_S,9,Eventual stop,0.67422
+global 60,GRU_S,10,Disruptive,0.71629
+global 60,GRU_S,11,Data replay,0.67151
+global 60,GRU_S,12,Delayed messages,0.75589
+global 60,GRU_S,13,DoS,0.94854
+global 60,GRU_S,14,DoS random,0.9786
+global 60,GRU_S,15,DoS disruptive,0.93717
+global 60,GRU_S,16,Grid Sybil,0.76417
+global 60,GRU_S,17,Data replay Sybil,0.15382
+global 60,GRU_S,18,DoS random Sybil,0.90474
+global 60,GRU_S,19,DoS disruptive Sybil,0.54103
+global 60,CHK_S,0,Genuine,0.95635
+global 60,CHK_S,1,Constant position,0.94417
+global 60,CHK_S,2,Constant position offset,0.86168
+global 60,CHK_S,3,Random position,0.95355
+global 60,CHK_S,4,Random position offset,0.9333
+global 60,CHK_S,5,Constant speed,0.87291
+global 60,CHK_S,6,Constant speed offset,0.78852
+global 60,CHK_S,7,Random speed,0.86073
+global 60,CHK_S,8,Random speed offset,0.82162
+global 60,CHK_S,9,Eventual stop,0.86637
+global 60,CHK_S,10,Disruptive,0.69333
+global 60,CHK_S,11,Data replay,0.58548
+global 60,CHK_S,12,Delayed messages,0.74553
+global 60,CHK_S,13,DoS,0.96825
+global 60,CHK_S,14,DoS random,0.91108
+global 60,CHK_S,15,DoS disruptive,0.86377
+global 60,CHK_S,16,Grid Sybil,0.76553
+global 60,CHK_S,17,Data replay Sybil,0.25167
+global 60,CHK_S,18,DoS random Sybil,0.89881
+global 60,CHK_S,19,DoS disruptive Sybil,0.61805
+global 60s10,XGB_S,0,Genuine,0.93628
+global 60s10,XGB_S,1,Constant position,0.96496
+global 60s10,XGB_S,2,Constant position offset,0.89345
+global 60s10,XGB_S,3,Random position,0.97844
+global 60s10,XGB_S,4,Random position offset,0.95745
+global 60s10,XGB_S,5,Constant speed,0.94881
+global 60s10,XGB_S,6,Constant speed offset,0.96346
+global 60s10,XGB_S,7,Random speed,0.96669
+global 60s10,XGB_S,8,Random speed offset,0.96343
+global 60s10,XGB_S,9,Eventual stop,0.8342
+global 60s10,XGB_S,10,Disruptive,0.79552
+global 60s10,XGB_S,11,Data replay,0.73096
+global 60s10,XGB_S,12,Delayed messages,0.72124
+global 60s10,XGB_S,13,DoS,0.97553
+global 60s10,XGB_S,14,DoS random,0.94076
+global 60s10,XGB_S,15,DoS disruptive,0.91388
+global 60s10,XGB_S,16,Grid Sybil,0.8814
+global 60s10,XGB_S,17,Data replay Sybil,0.18124
+global 60s10,XGB_S,18,DoS random Sybil,0.91927
+global 60s10,XGB_S,19,DoS disruptive Sybil,0.61917
+global 60s10,IDT_S,0,Genuine,0.8514
+global 60s10,IDT_S,1,Constant position,0.0
+global 60s10,IDT_S,2,Constant position offset,0.0
+global 60s10,IDT_S,3,Random position,0.0
+global 60s10,IDT_S,4,Random position offset,0.0
+global 60s10,IDT_S,5,Constant speed,0.0
+global 60s10,IDT_S,6,Constant speed offset,0.0
+global 60s10,IDT_S,7,Random speed,0.0
+global 60s10,IDT_S,8,Random speed offset,0.0
+global 60s10,IDT_S,9,Eventual stop,0.0
+global 60s10,IDT_S,10,Disruptive,0.0
+global 60s10,IDT_S,11,Data replay,0.0
+global 60s10,IDT_S,12,Delayed messages,0.0
+global 60s10,IDT_S,13,DoS,0.36698
+global 60s10,IDT_S,14,DoS random,0.26117
+global 60s10,IDT_S,15,DoS disruptive,0.34267
+global 60s10,IDT_S,16,Grid Sybil,0.61898
+global 60s10,IDT_S,17,Data replay Sybil,0.0
+global 60s10,IDT_S,18,DoS random Sybil,0.48651
+global 60s10,IDT_S,19,DoS disruptive Sybil,0.0
+global 60s10,GRU_S,0,Genuine,0.9014
+global 60s10,GRU_S,1,Constant position,0.80826
+global 60s10,GRU_S,2,Constant position offset,0.0
+global 60s10,GRU_S,3,Random position,0.95241
+global 60s10,GRU_S,4,Random position offset,0.87927
+global 60s10,GRU_S,5,Constant speed,0.84818
+global 60s10,GRU_S,6,Constant speed offset,0.88792
+global 60s10,GRU_S,7,Random speed,0.90708
+global 60s10,GRU_S,8,Random speed offset,0.9284
+global 60s10,GRU_S,9,Eventual stop,0.65852
+global 60s10,GRU_S,10,Disruptive,0.71098
+global 60s10,GRU_S,11,Data replay,0.66398
+global 60s10,GRU_S,12,Delayed messages,0.75973
+global 60s10,GRU_S,13,DoS,0.9488
+global 60s10,GRU_S,14,DoS random,0.97784
+global 60s10,GRU_S,15,DoS disruptive,0.93418
+global 60s10,GRU_S,16,Grid Sybil,0.7532
+global 60s10,GRU_S,17,Data replay Sybil,0.16137
+global 60s10,GRU_S,18,DoS random Sybil,0.90273
+global 60s10,GRU_S,19,DoS disruptive Sybil,0.52586
+global 60s10,CHK_S,0,Genuine,0.95435
+global 60s10,CHK_S,1,Constant position,0.93981
+global 60s10,CHK_S,2,Constant position offset,0.86035
+global 60s10,CHK_S,3,Random position,0.95112
+global 60s10,CHK_S,4,Random position offset,0.93157
+global 60s10,CHK_S,5,Constant speed,0.8693
+global 60s10,CHK_S,6,Constant speed offset,0.7878
+global 60s10,CHK_S,7,Random speed,0.85739
+global 60s10,CHK_S,8,Random speed offset,0.81852
+global 60s10,CHK_S,9,Eventual stop,0.85708
+global 60s10,CHK_S,10,Disruptive,0.68987
+global 60s10,CHK_S,11,Data replay,0.57722
+global 60s10,CHK_S,12,Delayed messages,0.74897
+global 60s10,CHK_S,13,DoS,0.96863
+global 60s10,CHK_S,14,DoS random,0.91349
+global 60s10,CHK_S,15,DoS disruptive,0.86451
+global 60s10,CHK_S,16,Grid Sybil,0.76171
+global 60s10,CHK_S,17,Data replay Sybil,0.25898
+global 60s10,CHK_S,18,DoS random Sybil,0.89873
+global 60s10,CHK_S,19,DoS disruptive Sybil,0.61099
+global mix,XGB_S,0,Genuine,0.93877
+global mix,XGB_S,1,Constant position,0.96746
+global mix,XGB_S,2,Constant position offset,0.89365
+global mix,XGB_S,3,Random position,0.9786
+global mix,XGB_S,4,Random position offset,0.95955
+global mix,XGB_S,5,Constant speed,0.95143
+global mix,XGB_S,6,Constant speed offset,0.96763
+global mix,XGB_S,7,Random speed,0.9692
+global mix,XGB_S,8,Random speed offset,0.96325
+global mix,XGB_S,9,Eventual stop,0.84226
+global mix,XGB_S,10,Disruptive,0.80068
+global mix,XGB_S,11,Data replay,0.74492
+global mix,XGB_S,12,Delayed messages,0.7281
+global mix,XGB_S,13,DoS,0.97744
+global mix,XGB_S,14,DoS random,0.94031
+global mix,XGB_S,15,DoS disruptive,0.91469
+global mix,XGB_S,16,Grid Sybil,0.88492
+global mix,XGB_S,17,Data replay Sybil,0.17651
+global mix,XGB_S,18,DoS random Sybil,0.91981
+global mix,XGB_S,19,DoS disruptive Sybil,0.62309
+global mix,IDT_S,0,Genuine,0.85297
+global mix,IDT_S,1,Constant position,0.0
+global mix,IDT_S,2,Constant position offset,0.0
+global mix,IDT_S,3,Random position,0.0
+global mix,IDT_S,4,Random position offset,0.0
+global mix,IDT_S,5,Constant speed,0.0
+global mix,IDT_S,6,Constant speed offset,0.0
+global mix,IDT_S,7,Random speed,0.0
+global mix,IDT_S,8,Random speed offset,0.0
+global mix,IDT_S,9,Eventual stop,0.0
+global mix,IDT_S,10,Disruptive,0.0
+global mix,IDT_S,11,Data replay,0.0
+global mix,IDT_S,12,Delayed messages,0.0
+global mix,IDT_S,13,DoS,0.37304
+global mix,IDT_S,14,DoS random,0.25598
+global mix,IDT_S,15,DoS disruptive,0.33767
+global mix,IDT_S,16,Grid Sybil,0.632
+global mix,IDT_S,17,Data replay Sybil,0.0
+global mix,IDT_S,18,DoS random Sybil,0.4911
+global mix,IDT_S,19,DoS disruptive Sybil,0.0
+global mix,GRU_S,0,Genuine,0.90481
+global mix,GRU_S,1,Constant position,0.81465
+global mix,GRU_S,2,Constant position offset,0.0
+global mix,GRU_S,3,Random position,0.95292
+global mix,GRU_S,4,Random position offset,0.88083
+global mix,GRU_S,5,Constant speed,0.85704
+global mix,GRU_S,6,Constant speed offset,0.89504
+global mix,GRU_S,7,Random speed,0.91094
+global mix,GRU_S,8,Random speed offset,0.92812
+global mix,GRU_S,9,Eventual stop,0.66792
+global mix,GRU_S,10,Disruptive,0.71737
+global mix,GRU_S,11,Data replay,0.67145
+global mix,GRU_S,12,Delayed messages,0.75719
+global mix,GRU_S,13,DoS,0.95044
+global mix,GRU_S,14,DoS random,0.978
+global mix,GRU_S,15,DoS disruptive,0.93554
+global mix,GRU_S,16,Grid Sybil,0.76051
+global mix,GRU_S,17,Data replay Sybil,0.15619
+global mix,GRU_S,18,DoS random Sybil,0.9037
+global mix,GRU_S,19,DoS disruptive Sybil,0.53374
+global mix,CHK_S,0,Genuine,0.95551
+global mix,CHK_S,1,Constant position,0.94186
+global mix,CHK_S,2,Constant position offset,0.8592
+global mix,CHK_S,3,Random position,0.95222
+global mix,CHK_S,4,Random position offset,0.93291
+global mix,CHK_S,5,Constant speed,0.86948
+global mix,CHK_S,6,Constant speed offset,0.78679
+global mix,CHK_S,7,Random speed,0.86071
+global mix,CHK_S,8,Random speed offset,0.81979
+global mix,CHK_S,9,Eventual stop,0.86456
+global mix,CHK_S,10,Disruptive,0.69255
+global mix,CHK_S,11,Data replay,0.57893
+global mix,CHK_S,12,Delayed messages,0.74664
+global mix,CHK_S,13,DoS,0.96954
+global mix,CHK_S,14,DoS random,0.91222
+global mix,CHK_S,15,DoS disruptive,0.86287
+global mix,CHK_S,16,Grid Sybil,0.76598
+global mix,CHK_S,17,Data replay Sybil,0.25373
+global mix,CHK_S,18,DoS random Sybil,0.89886
+global mix,CHK_S,19,DoS disruptive Sybil,0.61503
+"receiver R=300 m, loss 10%",XGB_S,0,Genuine,0.39093
+"receiver R=300 m, loss 10%",XGB_S,5,Constant speed,0.87038
+"receiver R=300 m, loss 10%",XGB_S,6,Constant speed offset,0.82825
+"receiver R=300 m, loss 10%",XGB_S,7,Random speed,0.87446
+"receiver R=300 m, loss 10%",XGB_S,8,Random speed offset,0.73507
+"receiver R=300 m, loss 10%",XGB_S,9,Eventual stop,0.64296
+"receiver R=300 m, loss 10%",XGB_S,10,Disruptive,0.11962
+"receiver R=300 m, loss 10%",XGB_S,11,Data replay,0.1521
+"receiver R=300 m, loss 10%",XGB_S,12,Delayed messages,0.17593
+"receiver R=300 m, loss 10%",XGB_S,13,DoS,0.82269
+"receiver R=300 m, loss 10%",XGB_S,14,DoS random,0.15517
+"receiver R=300 m, loss 10%",XGB_S,15,DoS disruptive,0.6567
+"receiver R=300 m, loss 10%",XGB_S,16,Grid Sybil,0.21979
+"receiver R=300 m, loss 10%",XGB_S,17,Data replay Sybil,0.14355
+"receiver R=300 m, loss 10%",XGB_S,18,DoS random Sybil,0.85633
+"receiver R=300 m, loss 10%",XGB_S,19,DoS disruptive Sybil,0.42958
+"receiver R=300 m, loss 10%",IDT_S,0,Genuine,0.45389
+"receiver R=300 m, loss 10%",IDT_S,5,Constant speed,0.0
+"receiver R=300 m, loss 10%",IDT_S,6,Constant speed offset,0.0
+"receiver R=300 m, loss 10%",IDT_S,7,Random speed,0.0
+"receiver R=300 m, loss 10%",IDT_S,8,Random speed offset,0.0
+"receiver R=300 m, loss 10%",IDT_S,9,Eventual stop,0.0
+"receiver R=300 m, loss 10%",IDT_S,10,Disruptive,0.0
+"receiver R=300 m, loss 10%",IDT_S,11,Data replay,0.0
+"receiver R=300 m, loss 10%",IDT_S,12,Delayed messages,0.0
+"receiver R=300 m, loss 10%",IDT_S,13,DoS,0.12174
+"receiver R=300 m, loss 10%",IDT_S,14,DoS random,0.0125
+"receiver R=300 m, loss 10%",IDT_S,15,DoS disruptive,0.18921
+"receiver R=300 m, loss 10%",IDT_S,16,Grid Sybil,0.1598
+"receiver R=300 m, loss 10%",IDT_S,17,Data replay Sybil,0.0
+"receiver R=300 m, loss 10%",IDT_S,18,DoS random Sybil,0.29395
+"receiver R=300 m, loss 10%",IDT_S,19,DoS disruptive Sybil,0.0
+"receiver R=300 m, loss 10%",GRU_S,0,Genuine,0.67034
+"receiver R=300 m, loss 10%",GRU_S,5,Constant speed,0.78879
+"receiver R=300 m, loss 10%",GRU_S,6,Constant speed offset,0.77601
+"receiver R=300 m, loss 10%",GRU_S,7,Random speed,0.83077
+"receiver R=300 m, loss 10%",GRU_S,8,Random speed offset,0.7248
+"receiver R=300 m, loss 10%",GRU_S,9,Eventual stop,0.40673
+"receiver R=300 m, loss 10%",GRU_S,10,Disruptive,0.27556
+"receiver R=300 m, loss 10%",GRU_S,11,Data replay,0.49029
+"receiver R=300 m, loss 10%",GRU_S,12,Delayed messages,0.20354
+"receiver R=300 m, loss 10%",GRU_S,13,DoS,0.86874
+"receiver R=300 m, loss 10%",GRU_S,14,DoS random,0.52655
+"receiver R=300 m, loss 10%",GRU_S,15,DoS disruptive,0.62878
+"receiver R=300 m, loss 10%",GRU_S,16,Grid Sybil,0.40269
+"receiver R=300 m, loss 10%",GRU_S,17,Data replay Sybil,0.11211
+"receiver R=300 m, loss 10%",GRU_S,18,DoS random Sybil,0.76042
+"receiver R=300 m, loss 10%",GRU_S,19,DoS disruptive Sybil,0.36746
+"receiver R=300 m, loss 10%",CHK_S,0,Genuine,0.83753
+"receiver R=300 m, loss 10%",CHK_S,5,Constant speed,0.83438
+"receiver R=300 m, loss 10%",CHK_S,6,Constant speed offset,0.73736
+"receiver R=300 m, loss 10%",CHK_S,7,Random speed,0.79786
+"receiver R=300 m, loss 10%",CHK_S,8,Random speed offset,0.75749
+"receiver R=300 m, loss 10%",CHK_S,9,Eventual stop,0.80156
+"receiver R=300 m, loss 10%",CHK_S,10,Disruptive,0.15766
+"receiver R=300 m, loss 10%",CHK_S,11,Data replay,0.37052
+"receiver R=300 m, loss 10%",CHK_S,12,Delayed messages,0.17295
+"receiver R=300 m, loss 10%",CHK_S,13,DoS,0.86884
+"receiver R=300 m, loss 10%",CHK_S,14,DoS random,0.33588
+"receiver R=300 m, loss 10%",CHK_S,15,DoS disruptive,0.68262
+"receiver R=300 m, loss 10%",CHK_S,16,Grid Sybil,0.42874
+"receiver R=300 m, loss 10%",CHK_S,17,Data replay Sybil,0.21821
+"receiver R=300 m, loss 10%",CHK_S,18,DoS random Sybil,0.71196
+"receiver R=300 m, loss 10%",CHK_S,19,DoS disruptive Sybil,0.42041

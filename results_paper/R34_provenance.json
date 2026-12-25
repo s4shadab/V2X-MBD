@@ -1,0 +1,814 @@
+{
+  "csv": "data/mixalldata_clean.csv",
+  "csv_sha256": "884e4567c39c1ee2560e09c48b7c6319baffab5a8ba5ff6149b071f8bfad9f1d",
+  "csv_bytes": 1213467430,
+  "messages": 3194808,
+  "vehicles": 24663,
+  "pseudonyms": 118909,
+  "columns_used": [
+    "sendTime",
+    "sender",
+    "senderPseudo",
+    "messageID",
+    "class",
+    "posx",
+    "posy",
+    "posx_n",
+    "posy_n",
+    "spdx",
+    "spdy",
+    "spdx_n",
+    "spdy_n",
+    "aclx",
+    "acly",
+    "aclx_n",
+    "acly_n",
+    "hedx",
+    "hedy",
+    "hedx_n",
+    "hedy_n"
+  ],
+  "split_file_sha256": "bf69ba00004ccc81f282f736b2a14a2d75af857e3af2ebc9e6cb59fd5e322599",
+  "split_counts_vehicles": {
+    "train": 17261,
+    "test": 3710,
+    "val": 3692
+  },
+  "split_counts_messages": {
+    "train": 2235009,
+    "val": 481613,
+    "test": 478186
+  },
+  "seed": 42,
+  "bootstrap_resamples": 1000,
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 167 Stepping 1, GenuineIntel",
+    "cpu_count": 16,
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "sklearn": "1.10.0",
+    "xgboost": "3.5.0",
+    "matplotlib": "3.11.2",
+    "torch": "2.16.0+cpu"
+  },
+  "linker_defaults": {
+    "gate_base": 8.0,
+    "gate_rate": 4.0,
+    "spd_tol": 4.0,
+    "spd_rate": 3.0,
+    "min_silence": 0.5,
+    "max_gap": 3.0,
+    "cell": 50.0
+  },
+  "tuning_grid": [
+    {
+      "eta": 0.1,
+      "max_depth": 6
+    },
+    {
+      "eta": 0.1,
+      "max_depth": 8
+    }
+  ],
+  "published_xgb": {
+    "objective": "multi:softprob",
+    "num_class": 20,
+    "eta": 0.1,
+    "max_depth": 6,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "min_child_weight": 5,
+    "tree_method": "hist",
+    "max_bin": 256,
+    "eval_metric": "mlogloss",
+    "seed": 42,
+    "nthread": -1
+  },
+  "max_rounds": 2000,
+  "early_stopping_patience": 50,
+  "configs": {
+    "R00_config_main.json": {
+      "args": {
+        "csv": "data/mixalldata_clean.csv",
+        "out": "results",
+        "split": "splits/vehicle_split.csv",
+        "seed": 42,
+        "boot": 1000,
+        "max_rounds": 2000,
+        "quick": false,
+        "main": "P_M",
+        "models": "B_S_pub,B_R,B_M,P_S,P_R,P_M,noCross_M,X_M,X_Mclean",
+        "settings": "none,300,120,60,30,60s3,60s5,60s10,mix"
+      },
+      "tuning": {
+        "B": {
+          "eta": 0.1,
+          "max_depth": 8
+        },
+        "X": {
+          "eta": 0.1,
+          "max_depth": 8
+        }
+      },
+      "accumulation": {
+        "pseudo": 20,
+        "track": 20
+      },
+      "environment": {
+        "python": "3.12.10",
+        "platform": "Windows-11-10.0.26300-SP0",
+        "machine": "AMD64",
+        "processor": "Intel64 Family 6 Model 167 Stepping 1, GenuineIntel",
+        "cpu_count": 16,
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "scipy": "1.18.1",
+        "sklearn": "1.10.0",
+        "xgboost": "3.5.0",
+        "matplotlib": "3.11.2",
+        "torch": "2.16.0+cpu"
+      },
+      "linker": {
+        "gate_base": 8.0,
+        "gate_rate": 4.0,
+        "spd_tol": 4.0,
+        "spd_rate": 3.0,
+        "min_silence": 0.5,
+        "max_gap": 3.0,
+        "cell": 50.0
+      }
+    },
+    "R02_tuning_selection.json": {
+      "B": 1,
+      "X": 1
+    },
+    "R03_accumulation_selection.json": {
+      "pseudo": 20,
+      "track": 20
+    },
+    "model_B_M_t0_history.json": {
+      "best_iteration": 144,
+      "rounds": 200,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 6,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 42,
+        "nthread": -1
+      },
+      "n_features": 41,
+      "train_minutes": 9.668501671155294
+    },
+    "model_B_M_t1_history.json": {
+      "best_iteration": 78,
+      "rounds": 150,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 8,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 42,
+        "nthread": -1
+      },
+      "n_features": 41,
+      "train_minutes": 8.204761290550232
+    },
+    "model_B_R_history.json": {
+      "best_iteration": 77,
+      "rounds": 150,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 8,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 42,
+        "nthread": -1
+      },
+      "n_features": 41,
+      "train_minutes": 9.953606438636779
+    },
+    "model_B_Rx_history.json": {
+      "best_iteration": 94,
+      "rounds": 150,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 8,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 42,
+        "nthread": -1
+      },
+      "n_features": 41,
+      "train_minutes": 4.85244707663854
+    },
+    "model_B_S_ids_history.json": {
+      "best_iteration": 89,
+      "rounds": 150,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 6,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 42,
+        "nthread": -1
+      },
+      "n_features": 43,
+      "train_minutes": 7.342786355813344
+    },
+    "model_B_S_msgsplit_history.json": {
+      "best_iteration": 1499,
+      "rounds": 1500,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 6,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 42,
+        "nthread": -1
+      },
+      "n_features": 41,
+      "train_minutes": 67.63492857615152
+    },
+    "model_B_S_pub_history.json": {
+      "best_iteration": 130,
+      "rounds": 200,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 6,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 42,
+        "nthread": -1
+      },
+      "n_features": 41,
+      "train_minutes": 10.935905953248342
+    },
+    "model_cause0_B_S_history.json": {
+      "best_iteration": 125,
+      "rounds": 200,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 6,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 42,
+        "nthread": -1
+      },
+      "n_features": 41,
+      "train_minutes": 10.535800496737162
+    },
+    "model_cause1_B_S_history.json": {
+      "best_iteration": 104,
+      "rounds": 150,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 6,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 42,
+        "nthread": -1
+      },
+      "n_features": 41,
+      "train_minutes": 5.654905494054159
+    },
+    "model_cause2_B_S_history.json": {
+      "best_iteration": 151,
+      "rounds": 200,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 6,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 42,
+        "nthread": -1
+      },
+      "n_features": 41,
+      "train_minutes": 7.675841971238454
+    },
+    "model_cause3_B_S_history.json": {
+      "best_iteration": 174,
+      "rounds": 250,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 6,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 42,
+        "nthread": -1
+      },
+      "n_features": 41,
+      "train_minutes": 7.614572930335998
+    },
+    "model_crossOnly_M_history.json": {
+      "best_iteration": 109,
+      "rounds": 200,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 8,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 42,
+        "nthread": -1
+      },
+      "n_features": 44,
+      "train_minutes": 11.395247368017833
+    },
+    "model_IDT_S_history.json": {
+      "best_iteration": 138,
+      "rounds": 200,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 6,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 42,
+        "nthread": -1
+      },
+      "n_features": 3,
+      "train_minutes": 6.31354527870814
+    },
+    "model_K_M_history.json": {
+      "best_iteration": 95,
+      "rounds": 150,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 8,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 42,
+        "nthread": -1
+      },
+      "n_features": 47,
+      "train_minutes": 8.49758015871048
+    },
+    "model_noCross_M_history.json": {
+      "best_iteration": 105,
+      "rounds": 200,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 8,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 42,
+        "nthread": -1
+      },
+      "n_features": 44,
+      "train_minutes": 22.817900085449217
+    },
+    "model_P_M_cache600_distinct_history.json": {
+      "best_iteration": 116,
+      "rounds": 200,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 8,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 42,
+        "nthread": -1
+      },
+      "n_features": 47,
+      "train_minutes": 10.876795073350271
+    },
+    "model_P_M_history.json": {
+      "best_iteration": 113,
+      "rounds": 200,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 8,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 42,
+        "nthread": -1
+      },
+      "n_features": 47,
+      "train_minutes": 12.531475472450257
+    },
+    "model_P_M_period0_history.json": {
+      "best_iteration": 75,
+      "rounds": 150,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 8,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 42,
+        "nthread": -1
+      },
+      "n_features": 47,
+      "train_minutes": 3.062035127480825
+    },
+    "model_P_M_period1_history.json": {
+      "best_iteration": 77,
+      "rounds": 150,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 8,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 42,
+        "nthread": -1
+      },
+      "n_features": 47,
+      "train_minutes": 5.0195462266604105
+    },
+    "model_P_M_seed7_history.json": {
+      "best_iteration": 107,
+      "rounds": 200,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 8,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 7,
+        "nthread": -1
+      },
+      "n_features": 47,
+      "train_minutes": 11.812095828851064
+    },
+    "model_P_R_history.json": {
+      "best_iteration": 96,
+      "rounds": 150,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 8,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 42,
+        "nthread": -1
+      },
+      "n_features": 47,
+      "train_minutes": 9.539015054702759
+    },
+    "model_P_Rx_history.json": {
+      "best_iteration": 103,
+      "rounds": 200,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 8,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 42,
+        "nthread": -1
+      },
+      "n_features": 47,
+      "train_minutes": 6.953284724553426
+    },
+    "model_P_S_history.json": {
+      "best_iteration": 96,
+      "rounds": 150,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 8,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 42,
+        "nthread": -1
+      },
+      "n_features": 47,
+      "train_minutes": 9.956019326051075
+    },
+    "model_PnoRoad_M_history.json": {
+      "best_iteration": 119,
+      "rounds": 200,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 8,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 42,
+        "nthread": -1
+      },
+      "n_features": 46,
+      "train_minutes": 8.100367522239685
+    },
+    "model_rep1_B_M_history.json": {
+      "best_iteration": 90,
+      "rounds": 150,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 8,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 1,
+        "nthread": -1
+      },
+      "n_features": 41,
+      "train_minutes": 7.351606039206187
+    },
+    "model_rep1_P_M_history.json": {
+      "best_iteration": 85,
+      "rounds": 150,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 8,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 1,
+        "nthread": -1
+      },
+      "n_features": 47,
+      "train_minutes": 8.528481801350912
+    },
+    "model_rep2_B_M_history.json": {
+      "best_iteration": 85,
+      "rounds": 150,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 8,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 2,
+        "nthread": -1
+      },
+      "n_features": 41,
+      "train_minutes": 6.881433808803559
+    },
+    "model_rep2_P_M_history.json": {
+      "best_iteration": 104,
+      "rounds": 200,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 8,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 2,
+        "nthread": -1
+      },
+      "n_features": 47,
+      "train_minutes": 10.405361119906107
+    },
+    "model_rep3_B_M_history.json": {
+      "best_iteration": 80,
+      "rounds": 150,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 8,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 3,
+        "nthread": -1
+      },
+      "n_features": 41,
+      "train_minutes": 6.807608564694722
+    },
+    "model_rep3_P_M_history.json": {
+      "best_iteration": 92,
+      "rounds": 150,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 8,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 3,
+        "nthread": -1
+      },
+      "n_features": 47,
+      "train_minutes": 7.533148741722107
+    },
+    "model_X_M_t0_history.json": {
+      "best_iteration": 145,
+      "rounds": 200,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 6,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 42,
+        "nthread": -1
+      },
+      "n_features": 55,
+      "train_minutes": 11.61394772529602
+    },
+    "model_X_M_t1_history.json": {
+      "best_iteration": 113,
+      "rounds": 200,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 8,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 42,
+        "nthread": -1
+      },
+      "n_features": 55,
+      "train_minutes": 13.203793406486511
+    },
+    "model_X_Mclean_history.json": {
+      "best_iteration": 100,
+      "rounds": 200,
+      "params": {
+        "objective": "multi:softprob",
+        "num_class": 20,
+        "eta": 0.1,
+        "max_depth": 8,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 5,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "eval_metric": "mlogloss",
+        "seed": 42,
+        "nthread": -1
+      },
+      "n_features": 55,
+      "train_minutes": 13.254774649937948
+    }
+  }
+}

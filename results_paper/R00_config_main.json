@@ -1,0 +1,51 @@
+{
+  "args": {
+    "csv": "data/mixalldata_clean.csv",
+    "out": "results",
+    "split": "splits/vehicle_split.csv",
+    "seed": 42,
+    "boot": 1000,
+    "max_rounds": 2000,
+    "quick": false,
+    "main": "P_M",
+    "models": "B_S_pub,B_R,B_M,P_S,P_R,P_M,noCross_M,X_M,X_Mclean",
+    "settings": "none,300,120,60,30,60s3,60s5,60s10,mix"
+  },
+  "tuning": {
+    "B": {
+      "eta": 0.1,
+      "max_depth": 8
+    },
+    "X": {
+      "eta": 0.1,
+      "max_depth": 8
+    }
+  },
+  "accumulation": {
+    "pseudo": 20,
+    "track": 20
+  },
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 167 Stepping 1, GenuineIntel",
+    "cpu_count": 16,
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "sklearn": "1.10.0",
+    "xgboost": "3.5.0",
+    "matplotlib": "3.11.2",
+    "torch": "2.16.0+cpu"
+  },
+  "linker": {
+    "gate_base": 8.0,
+    "gate_rate": 4.0,
+    "spd_tol": 4.0,
+    "spd_rate": 3.0,
+    "min_silence": 0.5,
+    "max_gap": 3.0,
+    "cell": 50.0
+  }
+}

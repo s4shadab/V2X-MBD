@@ -1,0 +1,17 @@
+policy,variant,track_status,messages,genuine_messages,genuine_false_alarm_pct,attack_messages,attack_recall_pct
+60,raw,correctly linked,254390,209161,0.0153,45229,87.5014
+60,raw,first pseudonym of the vehicle,105751,70200,0.0256,35551,94.0508
+60,raw,linked to another vehicle,17756,6590,0.7284,11166,97.3401
+60,raw,unlinked new pseudonym,100289,2054,0.1461,98235,99.605
+60,acc,correctly linked,254390,209161,0.0086,45229,88.1669
+60,acc,first pseudonym of the vehicle,105751,70200,0.0028,35551,93.4263
+60,acc,linked to another vehicle,17756,6590,1.4416,11166,95.1191
+60,acc,unlinked new pseudonym,100289,2054,0.2921,98235,99.6213
+mix,raw,correctly linked,70200,51185,0.0117,19015,91.1228
+mix,raw,first pseudonym of the vehicle,105896,70157,0.02,35739,94.0177
+mix,raw,linked to another vehicle,40829,27622,0.7313,13207,93.0189
+mix,raw,unlinked new pseudonym,227873,118345,0.0279,109528,96.096
+mix,acc,correctly linked,70200,51185,0.0098,19015,91.7381
+mix,acc,first pseudonym of the vehicle,105896,70157,0.0029,35739,93.4357
+mix,acc,linked to another vehicle,40829,27622,1.0607,13207,91.4439
+mix,acc,unlinked new pseudonym,227873,118345,0.0296,109528,96.453

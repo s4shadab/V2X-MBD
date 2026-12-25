@@ -1,0 +1,9 @@
+item,value
+road-map cells (5 m),6437.0
+genuine training vehicles used,12085.0
+genuine training messages used,1325279.0
+validation or test messages used,0.0
+genuine test messages: share within 5 m of the map (%),100.0
+genuine test messages: median distance (m),1.9963
+attack test messages: share within 5 m of the map (%),67.4189
+attack test messages: median distance (m),2.4568

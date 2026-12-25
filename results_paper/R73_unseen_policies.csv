@@ -1,0 +1,7 @@
+policy,model,messages,macro_f1,genuine_false_alarm_pct,sybil_mean_f1,mcc,accuracy
+"rotation period 20-120 s per pseudonym, silent period 0/3/5/10 s",Proposed-M,2956586,0.92161,0.1121,0.84796,0.9411,0.96328
+"rotation period 20-120 s per pseudonym, silent period 0/3/5/10 s",Baseline-M,2956586,0.87337,1.84562,0.66788,0.89813,0.93635
+"rotation period 20-120 s per pseudonym, silent period 0/3/5/10 s",Baseline-S (published pipeline),2956586,0.85514,9.70213,0.64899,0.82789,0.88544
+"synchronized change every 60 s, 5 s silent period",Proposed-M,2942946,0.92141,0.08508,0.84889,0.94127,0.96339
+"synchronized change every 60 s, 5 s silent period",Baseline-M,2942946,0.87417,1.72323,0.66923,0.90008,0.93761
+"synchronized change every 60 s, 5 s silent period",Baseline-S (published pipeline),2942946,0.85569,9.10999,0.65028,0.83258,0.88913

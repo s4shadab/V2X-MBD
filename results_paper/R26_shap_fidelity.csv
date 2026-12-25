@@ -1,0 +1,9 @@
+intervention,mean_prob_drop,decisions_changed_pct
+top group (largest positive signed attribution),0.52983,50.33333
+lowest group (most negative signed attribution),0.07066,5.13333
+random group (average over groups),0.21189,19.76944
+top-5 features,0.65558,68.91667
+random 5 features (5 draws),0.12132,10.85667
+additivity check: max |sum(phi)+bias - margin|,1e-05,
+features needed for 80% of |attribution| (median),10.0,
+groups needed for 80% of |net group attribution| (median),2.0,

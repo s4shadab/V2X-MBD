@@ -1,0 +1,81 @@
+comparison,class,group_rank_spearman,top10_feature_jaccard
+seed 42 vs seed 7,Genuine,0.9429,0.8182
+seed 42 vs seed 7,Constant position,0.8286,1.0
+seed 42 vs seed 7,Constant position offset,0.9429,0.8182
+seed 42 vs seed 7,Random position,1.0,1.0
+seed 42 vs seed 7,Random position offset,1.0,1.0
+seed 42 vs seed 7,Constant speed,1.0,0.8182
+seed 42 vs seed 7,Constant speed offset,1.0,0.8182
+seed 42 vs seed 7,Random speed,0.9429,0.6667
+seed 42 vs seed 7,Random speed offset,1.0,0.8182
+seed 42 vs seed 7,Eventual stop,1.0,0.4286
+seed 42 vs seed 7,Disruptive,1.0,0.6667
+seed 42 vs seed 7,Data replay,1.0,0.8182
+seed 42 vs seed 7,Delayed messages,0.8857,1.0
+seed 42 vs seed 7,DoS,1.0,0.8182
+seed 42 vs seed 7,DoS random,1.0,1.0
+seed 42 vs seed 7,DoS disruptive,1.0,0.8182
+seed 42 vs seed 7,Grid Sybil,1.0,0.6667
+seed 42 vs seed 7,Data replay Sybil,0.9429,0.8182
+seed 42 vs seed 7,DoS random Sybil,0.9429,0.8182
+seed 42 vs seed 7,DoS disruptive Sybil,1.0,0.8182
+mixed policies vs as released,Genuine,0.9429,
+mixed policies vs as released,Constant position,1.0,
+mixed policies vs as released,Constant position offset,0.8286,
+mixed policies vs as released,Random position,1.0,
+mixed policies vs as released,Random position offset,1.0,
+mixed policies vs as released,Constant speed,1.0,
+mixed policies vs as released,Constant speed offset,1.0,
+mixed policies vs as released,Random speed,1.0,
+mixed policies vs as released,Random speed offset,1.0,
+mixed policies vs as released,Eventual stop,0.9429,
+mixed policies vs as released,Disruptive,0.8286,
+mixed policies vs as released,Data replay,1.0,
+mixed policies vs as released,Delayed messages,0.9429,
+mixed policies vs as released,DoS,0.9429,
+mixed policies vs as released,DoS random,1.0,
+mixed policies vs as released,DoS disruptive,0.9429,
+mixed policies vs as released,Grid Sybil,0.9429,
+mixed policies vs as released,Data replay Sybil,0.9429,
+mixed policies vs as released,DoS random Sybil,0.9429,
+mixed policies vs as released,DoS disruptive Sybil,0.8857,
+mixed policies vs 60 s,Genuine,0.9429,
+mixed policies vs 60 s,Constant position,0.9429,
+mixed policies vs 60 s,Constant position offset,1.0,
+mixed policies vs 60 s,Random position,1.0,
+mixed policies vs 60 s,Random position offset,1.0,
+mixed policies vs 60 s,Constant speed,1.0,
+mixed policies vs 60 s,Constant speed offset,0.9429,
+mixed policies vs 60 s,Random speed,1.0,
+mixed policies vs 60 s,Random speed offset,0.9429,
+mixed policies vs 60 s,Eventual stop,0.9429,
+mixed policies vs 60 s,Disruptive,1.0,
+mixed policies vs 60 s,Data replay,1.0,
+mixed policies vs 60 s,Delayed messages,0.8286,
+mixed policies vs 60 s,DoS,1.0,
+mixed policies vs 60 s,DoS random,1.0,
+mixed policies vs 60 s,DoS disruptive,0.9429,
+mixed policies vs 60 s,Grid Sybil,0.9429,
+mixed policies vs 60 s,Data replay Sybil,0.9429,
+mixed policies vs 60 s,DoS random Sybil,1.0,
+mixed policies vs 60 s,DoS disruptive Sybil,1.0,
+mixed policies vs 60 s + 10 s silent,Genuine,1.0,
+mixed policies vs 60 s + 10 s silent,Constant position,0.9429,
+mixed policies vs 60 s + 10 s silent,Constant position offset,0.7714,
+mixed policies vs 60 s + 10 s silent,Random position,1.0,
+mixed policies vs 60 s + 10 s silent,Random position offset,1.0,
+mixed policies vs 60 s + 10 s silent,Constant speed,1.0,
+mixed policies vs 60 s + 10 s silent,Constant speed offset,1.0,
+mixed policies vs 60 s + 10 s silent,Random speed,1.0,
+mixed policies vs 60 s + 10 s silent,Random speed offset,1.0,
+mixed policies vs 60 s + 10 s silent,Eventual stop,1.0,
+mixed policies vs 60 s + 10 s silent,Disruptive,1.0,
+mixed policies vs 60 s + 10 s silent,Data replay,1.0,
+mixed policies vs 60 s + 10 s silent,Delayed messages,0.9429,
+mixed policies vs 60 s + 10 s silent,DoS,0.9429,
+mixed policies vs 60 s + 10 s silent,DoS random,1.0,
+mixed policies vs 60 s + 10 s silent,DoS disruptive,1.0,
+mixed policies vs 60 s + 10 s silent,Grid Sybil,0.9429,
+mixed policies vs 60 s + 10 s silent,Data replay Sybil,1.0,
+mixed policies vs 60 s + 10 s silent,DoS random Sybil,1.0,
+mixed policies vs 60 s + 10 s silent,DoS disruptive Sybil,0.8286,

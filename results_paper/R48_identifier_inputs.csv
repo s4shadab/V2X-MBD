@@ -1,0 +1,7 @@
+model,test_policy,accuracy,macro_f1,balanced_acc,binary_f1,sybil_mean_f1,genuine_false_alarm_pct
+Baseline-S (41 features),none,0.9609,0.91994,0.89987,0.97642,0.82168,0.01424
+Baseline-S + pseudonym and send time (43 features),none,0.95949,0.91842,0.89878,0.97686,0.8252,0.00556
+Baseline-S (41 features),60,0.89409,0.85891,0.85018,0.91665,0.65151,8.5686
+Baseline-S + pseudonym and send time (43 features),60,0.30091,0.63217,0.60791,0.57557,0.53015,97.17401
+Baseline-S (41 features),30,0.83118,0.82425,0.80913,0.8647,0.60274,17.06116
+Baseline-S + pseudonym and send time (43 features),30,0.26588,0.5412,0.50338,0.57467,0.5126,97.449

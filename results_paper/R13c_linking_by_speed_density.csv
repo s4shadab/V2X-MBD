@@ -1,0 +1,15 @@
+policy,by,bin,honest_changes,linked_to_true_vehicle_pct,linked_to_other_vehicle_pct
+60,speed (m/s),"(0, 5]",1189,83.431,15.728
+60,speed (m/s),"(5, 15]",3323,98.887,0.211
+60,speed (m/s),"(15, 25]",410,97.805,0.0
+60,identity density,"(-1.0, 2.0]",3808,95.772,3.335
+60,identity density,"(2.0, 5.0]",908,92.181,6.498
+60,identity density,"(5.0, 10.0]",208,88.942,9.615
+60,identity density,"(10.0, 1000000000.0]",15,100.0,0.0
+mix,speed (m/s),"(0, 5]",1155,22.165,40.433
+mix,speed (m/s),"(5, 15]",3171,24.787,7.159
+mix,speed (m/s),"(15, 25]",397,23.678,4.534
+mix,identity density,"(-1.0, 2.0]",4065,22.46,10.947
+mix,identity density,"(2.0, 5.0]",551,35.209,37.931
+mix,identity density,"(5.0, 10.0]",116,23.276,57.759
+mix,identity density,"(10.0, 1000000000.0]",9,44.444,55.556

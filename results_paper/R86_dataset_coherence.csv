@@ -1,0 +1,24 @@
+check,value
+messages,3194808.0
+vehicles,24663.0
+first send time (s),240.6
+last send time (s),86400.0
+shortest time span of a class (h),22.82
+longest time span of a class (h),23.93
+hours with messages,24.0
+classes present in the least covered hour,15.0
+vehicles with more than one class,0.0
+duplicate message identifiers,0.0
+pseudonyms used by more than one genuine vehicle,0.0
+genuine vehicles with more than one pseudonym,0.0
+kinematic contents broadcast by two or more genuine vehicles,0.0
+"occupied (second, 1 m cell) bins of genuine vehicles",1900532.0
+bins holding two or more genuine vehicles,7.0
+genuine vehicles,17264.0
+genuine vehicles sharing a 5 m cell with the same genuine vehicle for 20 s or more,570.0
+vehicles with two messages at one send time,0.0
+vehicles that reappear after more than 60 s,0.0
+share of messages sent 07-09 h and 14-16 h (%),23.1
+median presence of one vehicle (s),108.0
+median messages per second,33.0
+maximum messages per second,123.0

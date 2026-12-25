@@ -1,0 +1,21 @@
+class_id,class,vehicles,messages,pct_vehicles_with_>1_pseudonym,median_pseudonyms_per_vehicle,pseudonym_changes_per_100_msgs,pct_msgs_first_of_their_pseudonym,median_pseudonym_lifetime_s,median_msgs_per_pseudonym
+0,Genuine,17264,1900539,0.0,1.0,0.0,0.91,108.0,109.0
+1,Constant position,390,43653,0.0,1.0,0.0,0.89,109.5,110.5
+2,Constant position offset,390,43567,0.0,1.0,0.0,0.9,110.0,111.0
+3,Random position,390,43857,0.0,1.0,0.0,0.89,111.0,112.0
+4,Random position offset,389,42575,0.0,1.0,0.0,0.91,103.0,104.0
+5,Constant speed,390,41925,0.0,1.0,0.0,0.93,100.5,101.5
+6,Constant speed offset,389,44359,0.0,1.0,0.0,0.88,115.0,116.0
+7,Random speed,389,42258,0.0,1.0,0.0,0.92,106.0,107.0
+8,Random speed offset,389,42583,0.0,1.0,0.0,0.91,105.0,106.0
+9,Eventual stop,389,42790,0.0,1.0,0.0,0.91,111.0,112.0
+10,Disruptive,390,43264,0.0,1.0,0.0,0.9,108.0,109.0
+11,Data replay,389,44337,0.0,1.0,0.0,0.88,110.0,111.0
+12,Delayed messages,390,43118,0.0,1.0,0.0,0.9,104.0,105.0
+13,DoS,390,131305,0.0,1.0,0.0,0.3,106.75,302.0
+14,DoS random,389,126724,0.0,1.0,0.0,0.31,103.0,291.0
+15,DoS disruptive,389,129270,0.0,1.0,0.0,0.3,112.75,292.0
+16,Grid Sybil,389,175391,99.49,6.0,89.69,0.89,105.0,83.0
+17,Data replay Sybil,389,44310,98.46,57.0,52.88,50.23,0.0,1.0
+18,DoS random Sybil,390,86883,100.0,100.0,99.55,41.56,50.0,2.0
+19,DoS disruptive Sybil,389,82100,99.49,100.0,98.68,43.7,50.0,2.0

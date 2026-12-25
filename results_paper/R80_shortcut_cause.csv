@@ -1,0 +1,17 @@
+training_classes,policy,genuine_false_alarm_pct,fa_first_message_of_pseudonym_pct,fa_later_messages_pct,macro_f1_on_trained_classes
+all 19 attack classes,none,0.0163,0.0772,0.0158,0.9194
+without Sybil classes (16-19),none,0.0125,0.0,0.0126,0.9451
+without flooding classes (13-15),none,0.0274,0.1545,0.0263,0.9149
+without Sybil and flooding classes,none,0.0219,0.0386,0.0217,0.9453
+all 19 attack classes,60,8.4766,64.7483,7.0029,0.8589
+without Sybil classes (16-19),60,1.6837,41.0884,0.6517,0.9052
+without flooding classes (13-15),60,8.9398,64.8027,7.4768,0.8428
+without Sybil and flooding classes,60,3.5117,51.4014,2.2576,0.8801
+all 19 attack classes,60s10,9.2315,62.5561,7.6669,0.8543
+without Sybil classes (16-19),60s10,1.8265,40.1216,0.7029,0.8996
+without flooding classes (13-15),60s10,9.7485,62.585,8.1982,0.8371
+without Sybil and flooding classes,60s10,3.771,49.4717,2.4301,0.8736
+all 19 attack classes,mix,8.8242,63.7991,7.3136,0.8571
+without Sybil classes (16-19),mix,1.7732,41.3065,0.6869,0.9028
+without flooding classes (13-15),mix,9.3143,63.8271,7.8163,0.8405
+without Sybil and flooding classes,mix,3.6505,50.8323,2.3539,0.8774

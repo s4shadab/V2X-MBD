@@ -1,0 +1,9 @@
+model,policy,macro_f1,genuine_false_alarm_pct,sybil_mean_f1,mcc,f1_delayed_messages,f1_grid_sybil,f1_data_replay
+as computed in the experiments,none,0.9334,0.0139,0.8717,0.9512,0.7754,0.9048,0.8447
+"cache 600 s and distinct count, retrained",none,0.9336,0.0125,0.8721,0.9513,0.7763,0.9049,0.8473
+as computed in the experiments,60,0.9307,0.0351,0.8611,0.9486,0.8328,0.898,0.8353
+"cache 600 s and distinct count, retrained",60,0.9308,0.0319,0.8615,0.9487,0.8338,0.8985,0.835
+as computed in the experiments,60s10,0.9174,0.1225,0.8369,0.9369,0.7729,0.8898,0.8093
+"cache 600 s and distinct count, retrained",60s10,0.9175,0.1225,0.8369,0.937,0.7731,0.8903,0.8117
+as computed in the experiments,mix,0.9227,0.0954,0.8493,0.9421,0.7781,0.8945,0.8219
+"cache 600 s and distinct count, retrained",mix,0.9226,0.092,0.8491,0.9421,0.7777,0.8947,0.8227

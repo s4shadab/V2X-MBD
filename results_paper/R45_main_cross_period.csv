@@ -1,0 +1,5 @@
+train_period,test_period,kind,split_rule,test_messages,macro_f1,macro_f1_ci_low,macro_f1_ci_high,genuine_false_alarm_pct,genuine_false_alarm_pct_ci_low,genuine_false_alarm_pct_ci_high,sybil_mean_f1,sybil_mean_f1_ci_low,sybil_mean_f1_ci_high
+0,0,within,departure before / after 12:00,167420,0.91666,0.90713,0.92442,0.11174,0.0783,0.14984,0.84353,0.82236,0.86205
+0,1,cross,departure before / after 12:00,277378,0.91503,0.90818,0.92079,0.1895,0.15021,0.23293,0.83975,0.82491,0.8514
+1,0,cross,departure before / after 12:00,167420,0.9187,0.9092,0.927,0.09142,0.06343,0.12743,0.84327,0.82245,0.86209
+1,1,within,departure before / after 12:00,277378,0.91821,0.91134,0.92411,0.1291,0.10085,0.16046,0.84566,0.83108,0.85756

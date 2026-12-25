@@ -1,0 +1,61 @@
+condition,model,message_type,genuine_messages,false_alarm_pct,share_of_false_alarms_pct
+global none,XGB_S,first message of a pseudonym,2589,0.07725,4.87805
+global none,XGB_S,irregular interval,0,,0.0
+global none,XGB_S,steady,285416,0.01366,95.12195
+global none,IDT_S,first message of a pseudonym,2589,100.0,100.0
+global none,IDT_S,irregular interval,0,,0.0
+global none,IDT_S,steady,285416,0.0,0.0
+global none,GRU_S,first message of a pseudonym,2589,39.28158,43.96887
+global none,GRU_S,irregular interval,0,,0.0
+global none,GRU_S,steady,285416,0.45407,56.03113
+global none,CHK_S,first message of a pseudonym,2589,23.6771,30.66533
+global none,CHK_S,irregular interval,0,,0.0
+global none,CHK_S,steady,285416,0.48561,69.33467
+global 60,XGB_S,first message of a pseudonym,7350,64.72109,19.27628
+global 60,XGB_S,irregular interval,0,,0.0
+global 60,XGB_S,steady,280655,7.09804,80.72372
+global 60,IDT_S,first message of a pseudonym,7350,100.0,100.0
+global 60,IDT_S,irregular interval,0,,0.0
+global 60,IDT_S,steady,280655,0.0,0.0
+global 60,GRU_S,first message of a pseudonym,7350,78.51701,16.52209
+global 60,GRU_S,irregular interval,0,,0.0
+global 60,GRU_S,steady,280655,10.38927,83.47791
+global 60,CHK_S,first message of a pseudonym,7350,72.73469,47.73214
+global 60,CHK_S,irregular interval,0,,0.0
+global 60,CHK_S,steady,280655,2.08583,52.26786
+global 60s10,XGB_S,first message of a pseudonym,6909,62.55609,19.03294
+global 60s10,XGB_S,irregular interval,0,,0.0
+global 60s10,XGB_S,steady,235467,7.80831,80.96706
+global 60s10,IDT_S,first message of a pseudonym,6909,100.0,100.0
+global 60s10,IDT_S,irregular interval,0,,0.0
+global 60s10,IDT_S,steady,235467,0.0,0.0
+global 60s10,GRU_S,first message of a pseudonym,6909,77.16023,16.69747
+global 60s10,GRU_S,irregular interval,0,,0.0
+global 60s10,GRU_S,steady,235467,11.295,83.30253
+global 60s10,CHK_S,first message of a pseudonym,6909,71.05225,48.30742
+global 60s10,CHK_S,irregular interval,0,,0.0
+global 60s10,CHK_S,steady,235467,2.23089,51.69258
+global mix,XGB_S,first message of a pseudonym,7149,63.78514,19.11068
+global mix,XGB_S,irregular interval,0,,0.0
+global mix,XGB_S,steady,260160,7.4189,80.88932
+global mix,IDT_S,first message of a pseudonym,7149,100.0,100.0
+global mix,IDT_S,irregular interval,0,,0.0
+global mix,IDT_S,steady,260160,0.0,0.0
+global mix,GRU_S,first message of a pseudonym,7149,77.94097,16.56755
+global mix,GRU_S,irregular interval,0,,0.0
+global mix,GRU_S,steady,260160,10.78567,83.43245
+global mix,CHK_S,first message of a pseudonym,7149,71.88418,47.92949
+global mix,CHK_S,irregular interval,0,,0.0
+global mix,CHK_S,steady,260160,2.14599,52.07051
+"receiver R=300 m, loss 10%",XGB_S,first message of a pseudonym,1519,89.40092,7.22725
+"receiver R=300 m, loss 10%",XGB_S,irregular interval,3804,97.10831,19.65939
+"receiver R=300 m, loss 10%",XGB_S,steady,19597,70.10257,73.11336
+"receiver R=300 m, loss 10%",IDT_S,first message of a pseudonym,1519,100.0,9.00415
+"receiver R=300 m, loss 10%",IDT_S,irregular interval,3804,100.0,22.5489
+"receiver R=300 m, loss 10%",IDT_S,steady,19597,58.92228,68.44695
+"receiver R=300 m, loss 10%",GRU_S,first message of a pseudonym,1519,93.87755,11.92108
+"receiver R=300 m, loss 10%",GRU_S,irregular interval,3804,82.57098,26.25815
+"receiver R=300 m, loss 10%",GRU_S,steady,19597,37.73537,61.82077
+"receiver R=300 m, loss 10%",CHK_S,first message of a pseudonym,1519,91.5734,23.02218
+"receiver R=300 m, loss 10%",CHK_S,irregular interval,3804,100.0,62.95929
+"receiver R=300 m, loss 10%",CHK_S,steady,19597,4.32209,14.01854

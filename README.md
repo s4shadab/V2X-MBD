@@ -50,6 +50,7 @@ python scripts/exp25_nextgen_audit.py --nextgen synthetic_nextgen --out results_
 | `scripts/` | `core.py` (shared code), `nn_models.py` (sequence and plausibility-check detectors), `nextgen.py` (VeReMi NextGen reader), `unit_tests.py` and the experiments `exp01` … `exp25` |
 | `summary/` | `make_tables.py` and `make_figures.py` |
 | `splits/` | `vehicle_split.csv`, the vehicle-disjoint 70/15/15 split (seed 42) |
+| `results_paper/` | Result files of the complete run behind the paper; a new run writes to `results/`, which it creates |
 | `data/` | Place the data set here (see `data/README.md`); `exp17` also reads the original VeReMi archive and `exp25` the VeReMi NextGen archives |
 
 Seeds are fixed and the split file is included. Trained models depend on the package versions: with other

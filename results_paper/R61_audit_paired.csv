@@ -1,0 +1,91 @@
+condition,family,comparison,metric,difference,ci_low,ci_high,p_value,p_percentile,p_percentile_at_resolution_limit,boot_sd,p_holm
+global none,Gradient-boosted trees (published features),M - S,macro_f1,0.013444,0.008794,0.018418,0.0,0.001,True,0.002451,0.0
+global none,Gradient-boosted trees (published features),M - S,genuine_false_alarm_pct,-0.000347,-0.008409,0.007934,0.93456,0.988,False,0.004229,0.968226
+global none,Gradient-boosted trees (published features),M - S,sybil_mean_f1,0.050022,0.034695,0.066542,0.0,0.001,True,0.008063,0.0
+global none,Gradient-boosted trees (published features),Rx - S,macro_f1,-0.276127,-0.283586,-0.267993,0.0,0.001,True,0.003957,0.0
+global none,Gradient-boosted trees (published features),Rx - S,genuine_false_alarm_pct,0.05868,0.027114,0.0962,0.000956,0.001,True,0.017764,0.006294
+global none,Gradient-boosted trees (published features),Rx - S,sybil_mean_f1,-0.052494,-0.071747,-0.031862,0.0,0.001,True,0.009961,1e-06
+global none,Recurrent sequence model,M - S,macro_f1,0.027483,0.023076,0.032645,0.0,0.001,True,0.002437,0.0
+global none,Recurrent sequence model,M - S,genuine_false_alarm_pct,0.781236,0.61324,0.973514,0.0,0.001,True,0.093847,0.0
+global none,Recurrent sequence model,M - S,sybil_mean_f1,0.056099,0.04535,0.067909,0.0,0.001,True,0.005846,0.0
+global none,Recurrent sequence model,Rx - S,macro_f1,-0.194299,-0.200731,-0.186899,0.0,0.001,True,0.00357,0.0
+global none,Recurrent sequence model,Rx - S,genuine_false_alarm_pct,0.110762,0.022524,0.202407,0.012883,0.004,False,0.044537,0.051534
+global none,Recurrent sequence model,Rx - S,sybil_mean_f1,-0.00511,-0.018588,0.00973,0.484113,0.502,False,0.007303,0.968226
+global none,Plausibility checks + MLP,M - S,macro_f1,0.033279,0.027648,0.038851,0.0,0.001,True,0.002864,0.0
+global none,Plausibility checks + MLP,M - S,genuine_false_alarm_pct,0.534366,0.433532,0.650078,0.0,0.001,True,0.053328,0.0
+global none,Plausibility checks + MLP,M - S,sybil_mean_f1,0.089702,0.074951,0.105201,0.0,0.001,True,0.007691,0.0
+global none,Plausibility checks + MLP,Rx - S,macro_f1,-0.206354,-0.212855,-0.199797,0.0,0.001,True,0.003372,0.0
+global none,Plausibility checks + MLP,Rx - S,genuine_false_alarm_pct,0.666655,0.558663,0.782284,0.0,0.001,True,0.058365,0.0
+global none,Plausibility checks + MLP,Rx - S,sybil_mean_f1,0.01346,-0.002758,0.029747,0.107727,0.112,False,0.008368,0.323181
+global 60,Gradient-boosted trees (published features),M - S,macro_f1,0.071779,0.066815,0.076883,0.0,0.001,True,0.002631,0.0
+global 60,Gradient-boosted trees (published features),M - S,genuine_false_alarm_pct,-8.533532,-8.638078,-8.434653,0.0,0.001,True,0.051889,0.0
+global 60,Gradient-boosted trees (published features),M - S,sybil_mean_f1,0.209622,0.195846,0.22413,0.0,0.001,True,0.00742,0.0
+global 60,Gradient-boosted trees (published features),Rx - S,macro_f1,-0.194019,-0.200168,-0.187595,0.0,0.001,True,0.003274,0.0
+global 60,Gradient-boosted trees (published features),Rx - S,genuine_false_alarm_pct,-8.491519,-8.599729,-8.38954,0.0,0.001,True,0.054124,0.0
+global 60,Gradient-boosted trees (published features),Rx - S,sybil_mean_f1,0.166948,0.152612,0.180571,0.0,0.001,True,0.007192,0.0
+global 60,Recurrent sequence model,M - S,macro_f1,0.083906,0.079207,0.089376,0.0,0.001,True,0.002661,0.0
+global 60,Recurrent sequence model,M - S,genuine_false_alarm_pct,-10.806757,-10.9723,-10.628313,0.0,0.001,True,0.08639,0.0
+global 60,Recurrent sequence model,M - S,sybil_mean_f1,0.215147,0.2023,0.229076,0.0,0.001,True,0.006882,0.0
+global 60,Recurrent sequence model,Rx - S,macro_f1,-0.124778,-0.13104,-0.118297,0.0,0.001,True,0.003377,0.0
+global 60,Recurrent sequence model,Rx - S,genuine_false_alarm_pct,-10.496346,-10.631416,-10.364797,0.0,0.001,True,0.070953,0.0
+global 60,Recurrent sequence model,Rx - S,sybil_mean_f1,0.174399,0.162046,0.187554,0.0,0.001,True,0.006392,0.0
+global 60,Plausibility checks + MLP,M - S,macro_f1,0.054149,0.048662,0.059443,0.0,0.001,True,0.002764,0.0
+global 60,Plausibility checks + MLP,M - S,genuine_false_alarm_pct,-2.488846,-2.57667,-2.39987,0.0,0.001,True,0.046511,0.0
+global 60,Plausibility checks + MLP,M - S,sybil_mean_f1,0.156842,0.144839,0.169179,0.0,0.001,True,0.006349,0.0
+global 60,Plausibility checks + MLP,Rx - S,macro_f1,-0.176573,-0.182441,-0.170585,0.0,0.001,True,0.003195,0.0
+global 60,Plausibility checks + MLP,Rx - S,genuine_false_alarm_pct,-2.335029,-2.434952,-2.226315,0.0,0.001,True,0.054661,0.0
+global 60,Plausibility checks + MLP,Rx - S,sybil_mean_f1,0.111603,0.098018,0.124826,0.0,0.001,True,0.006807,0.0
+global 60s10,Gradient-boosted trees (published features),M - S,macro_f1,0.06309,0.05826,0.068078,0.0,0.001,True,0.002492,0.0
+global 60s10,Gradient-boosted trees (published features),M - S,genuine_false_alarm_pct,-9.246378,-9.3772,-9.116645,0.0,0.001,True,0.067339,0.0
+global 60s10,Gradient-boosted trees (published features),M - S,sybil_mean_f1,0.186594,0.172814,0.200552,0.0,0.001,True,0.007033,0.0
+global 60s10,Gradient-boosted trees (published features),Rx - S,macro_f1,-0.199133,-0.205865,-0.192808,0.0,0.001,True,0.003352,0.0
+global 60s10,Gradient-boosted trees (published features),Rx - S,genuine_false_alarm_pct,-9.229874,-9.362983,-9.101316,0.0,0.001,True,0.067644,0.0
+global 60s10,Gradient-boosted trees (published features),Rx - S,sybil_mean_f1,0.136475,0.122192,0.15,0.0,0.001,True,0.00714,0.0
+global 60s10,Recurrent sequence model,M - S,macro_f1,0.070684,0.066003,0.076252,0.0,0.001,True,0.002575,0.0
+global 60s10,Recurrent sequence model,M - S,genuine_false_alarm_pct,-9.58552,-9.815671,-9.350002,0.0,0.001,True,0.120105,0.0
+global 60s10,Recurrent sequence model,M - S,sybil_mean_f1,0.163851,0.152838,0.175568,0.0,0.001,True,0.005886,0.0
+global 60s10,Recurrent sequence model,Rx - S,macro_f1,-0.129796,-0.136491,-0.122944,0.0,0.001,True,0.003497,0.0
+global 60s10,Recurrent sequence model,Rx - S,genuine_false_alarm_pct,-10.21347,-10.366658,-10.050718,0.0,0.001,True,0.081549,0.0
+global 60s10,Recurrent sequence model,Rx - S,sybil_mean_f1,0.154616,0.142376,0.167111,0.0,0.001,True,0.006368,0.0
+global 60s10,Plausibility checks + MLP,M - S,macro_f1,0.038633,0.033128,0.043573,0.0,0.001,True,0.002721,0.0
+global 60s10,Plausibility checks + MLP,M - S,genuine_false_alarm_pct,-1.908192,-2.009539,-1.808414,0.0,0.001,True,0.052645,0.0
+global 60s10,Plausibility checks + MLP,M - S,sybil_mean_f1,0.1218,0.110927,0.133829,0.0,0.001,True,0.005881,0.0
+global 60s10,Plausibility checks + MLP,Rx - S,macro_f1,-0.184165,-0.190085,-0.178503,0.0,0.001,True,0.003086,0.0
+global 60s10,Plausibility checks + MLP,Rx - S,genuine_false_alarm_pct,-1.902829,-2.019096,-1.786763,0.0,0.001,True,0.060837,0.0
+global 60s10,Plausibility checks + MLP,Rx - S,sybil_mean_f1,0.095399,0.083005,0.108528,0.0,0.001,True,0.006606,0.0
+global mix,Gradient-boosted trees (published features),M - S,macro_f1,0.065594,0.060672,0.070567,0.0,0.001,True,0.002516,0.0
+global mix,Gradient-boosted trees (published features),M - S,genuine_false_alarm_pct,-8.830978,-8.955048,-8.7212,0.0,0.001,True,0.05895,0.0
+global mix,Gradient-boosted trees (published features),M - S,sybil_mean_f1,0.198182,0.184408,0.212997,0.0,0.001,True,0.007364,0.0
+global mix,Gradient-boosted trees (published features),Rx - S,macro_f1,-0.197157,-0.203701,-0.190754,0.0,0.001,True,0.003318,0.0
+global mix,Gradient-boosted trees (published features),Rx - S,genuine_false_alarm_pct,-8.799554,-8.926599,-8.693462,0.0,0.001,True,0.059444,0.0
+global mix,Gradient-boosted trees (published features),Rx - S,sybil_mean_f1,0.15156,0.136524,0.165431,0.0,0.001,True,0.007371,0.0
+global mix,Recurrent sequence model,M - S,macro_f1,0.073022,0.068448,0.078437,0.0,0.001,True,0.002569,0.0
+global mix,Recurrent sequence model,M - S,genuine_false_alarm_pct,-9.573191,-9.78334,-9.348999,0.0,0.001,True,0.1111,0.0
+global mix,Recurrent sequence model,M - S,sybil_mean_f1,0.176843,0.164692,0.189215,0.0,0.001,True,0.006239,0.0
+global mix,Recurrent sequence model,Rx - S,macro_f1,-0.128432,-0.134906,-0.121964,0.0,0.001,True,0.003366,0.0
+global mix,Recurrent sequence model,Rx - S,genuine_false_alarm_pct,-10.059145,-10.210852,-9.923108,0.0,0.001,True,0.073828,0.0
+global mix,Recurrent sequence model,Rx - S,sybil_mean_f1,0.163233,0.151121,0.175852,0.0,0.001,True,0.006456,0.0
+global mix,Plausibility checks + MLP,M - S,macro_f1,0.043849,0.038559,0.04899,0.0,0.001,True,0.002756,0.0
+global mix,Plausibility checks + MLP,M - S,genuine_false_alarm_pct,-1.88284,-1.982066,-1.775972,0.0,0.001,True,0.053601,0.0
+global mix,Plausibility checks + MLP,M - S,sybil_mean_f1,0.134245,0.122922,0.146498,0.0,0.001,True,0.006161,0.0
+global mix,Plausibility checks + MLP,Rx - S,macro_f1,-0.180449,-0.186551,-0.174577,0.0,0.001,True,0.003153,0.0
+global mix,Plausibility checks + MLP,Rx - S,genuine_false_alarm_pct,-1.859271,-1.97295,-1.746684,0.0,0.001,True,0.059604,0.0
+global mix,Plausibility checks + MLP,Rx - S,sybil_mean_f1,0.103267,0.090018,0.116489,0.0,0.001,True,0.006855,0.0
+"receiver R=300 m, loss 10%",Gradient-boosted trees (published features),M - S,macro_f1,0.097666,0.083746,0.109872,0.0,0.001,True,0.006678,0.0
+"receiver R=300 m, loss 10%",Gradient-boosted trees (published features),M - S,genuine_false_alarm_pct,-19.658909,-20.779518,-18.57516,0.0,0.001,True,0.571815,0.0
+"receiver R=300 m, loss 10%",Gradient-boosted trees (published features),M - S,sybil_mean_f1,0.099626,0.075972,0.121881,0.0,0.001,True,0.011848,0.0
+"receiver R=300 m, loss 10%",Gradient-boosted trees (published features),Rx - S,macro_f1,0.29922,0.283036,0.316456,0.0,0.001,True,0.008312,0.0
+"receiver R=300 m, loss 10%",Gradient-boosted trees (published features),Rx - S,genuine_false_alarm_pct,-75.116372,-76.51342,-73.772279,0.0,0.001,True,0.727961,0.0
+"receiver R=300 m, loss 10%",Gradient-boosted trees (published features),Rx - S,sybil_mean_f1,0.317663,0.287706,0.34558,0.0,0.001,True,0.014838,0.0
+"receiver R=300 m, loss 10%",Recurrent sequence model,M - S,macro_f1,0.043048,0.030664,0.05792,0.0,0.001,True,0.006951,0.0
+"receiver R=300 m, loss 10%",Recurrent sequence model,M - S,genuine_false_alarm_pct,-14.5626,-16.309483,-12.91386,0.0,0.001,True,0.865018,0.0
+"receiver R=300 m, loss 10%",Recurrent sequence model,M - S,sybil_mean_f1,0.084875,0.060969,0.108679,0.0,0.001,True,0.012084,0.0
+"receiver R=300 m, loss 10%",Recurrent sequence model,Rx - S,macro_f1,0.183477,0.167986,0.203207,0.0,0.001,True,0.00895,0.0
+"receiver R=300 m, loss 10%",Recurrent sequence model,Rx - S,genuine_false_alarm_pct,-41.127608,-42.861276,-39.384009,0.0,0.001,True,0.886805,0.0
+"receiver R=300 m, loss 10%",Recurrent sequence model,Rx - S,sybil_mean_f1,0.242045,0.213823,0.268576,0.0,0.001,True,0.014016,0.0
+"receiver R=300 m, loss 10%",Plausibility checks + MLP,M - S,macro_f1,0.019369,0.007947,0.030135,0.000899,0.001,True,0.005833,0.006294
+"receiver R=300 m, loss 10%",Plausibility checks + MLP,M - S,genuine_false_alarm_pct,-5.32504,-5.881941,-4.761826,0.0,0.001,True,0.286833,0.0
+"receiver R=300 m, loss 10%",Plausibility checks + MLP,M - S,sybil_mean_f1,0.045669,0.020027,0.07312,0.001059,0.001,True,0.013948,0.006294
+"receiver R=300 m, loss 10%",Plausibility checks + MLP,Rx - S,macro_f1,0.130866,0.116832,0.143601,0.0,0.001,True,0.006798,0.0
+"receiver R=300 m, loss 10%",Plausibility checks + MLP,Rx - S,genuine_false_alarm_pct,-20.064205,-21.12223,-18.988179,0.0,0.001,True,0.545144,0.0
+"receiver R=300 m, loss 10%",Plausibility checks + MLP,Rx - S,sybil_mean_f1,0.206056,0.178118,0.236745,0.0,0.001,True,0.015071,0.0

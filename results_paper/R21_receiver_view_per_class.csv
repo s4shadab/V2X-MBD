@@ -1,0 +1,961 @@
+range_m,loss_pct,model,variant,view,class,support,f1
+300.0,0.0,B_M,raw,local,Genuine,27645,0.81439
+300.0,0.0,B_M,raw,local,Constant speed,877,0.96231
+300.0,0.0,B_M,raw,local,Constant speed offset,1084,0.88956
+300.0,0.0,B_M,raw,local,Random speed,726,0.94579
+300.0,0.0,B_M,raw,local,Random speed offset,801,0.87509
+300.0,0.0,B_M,raw,local,Eventual stop,503,0.81879
+300.0,0.0,B_M,raw,local,Disruptive,400,0.08233
+300.0,0.0,B_M,raw,local,Data replay,845,0.26012
+300.0,0.0,B_M,raw,local,Delayed messages,434,0.20492
+300.0,0.0,B_M,raw,local,DoS,1177,0.92822
+300.0,0.0,B_M,raw,local,DoS random,731,0.08115
+300.0,0.0,B_M,raw,local,DoS disruptive,1439,0.70682
+300.0,0.0,B_M,raw,local,Grid Sybil,2988,0.35345
+300.0,0.0,B_M,raw,local,Data replay Sybil,949,0.2038
+300.0,0.0,B_M,raw,local,DoS random Sybil,853,0.87428
+300.0,0.0,B_M,raw,local,DoS disruptive Sybil,1202,0.45763
+300.0,0.0,B_M,acc,local,Genuine,27645,0.78867
+300.0,0.0,B_M,acc,local,Constant speed,877,0.9574
+300.0,0.0,B_M,acc,local,Constant speed offset,1084,0.92247
+300.0,0.0,B_M,acc,local,Random speed,726,0.94954
+300.0,0.0,B_M,acc,local,Random speed offset,801,0.89669
+300.0,0.0,B_M,acc,local,Eventual stop,503,0.79636
+300.0,0.0,B_M,acc,local,Disruptive,400,0.11888
+300.0,0.0,B_M,acc,local,Data replay,845,0.19287
+300.0,0.0,B_M,acc,local,Delayed messages,434,0.22086
+300.0,0.0,B_M,acc,local,DoS,1177,0.91911
+300.0,0.0,B_M,acc,local,DoS random,731,0.15711
+300.0,0.0,B_M,acc,local,DoS disruptive,1439,0.75892
+300.0,0.0,B_M,acc,local,Grid Sybil,2988,0.34059
+300.0,0.0,B_M,acc,local,Data replay Sybil,949,0.18083
+300.0,0.0,B_M,acc,local,DoS random Sybil,853,0.86338
+300.0,0.0,B_M,acc,local,DoS disruptive Sybil,1202,0.45089
+300.0,0.0,P_M,raw,local,Genuine,27645,0.84955
+300.0,0.0,P_M,raw,local,Constant speed,877,0.96774
+300.0,0.0,P_M,raw,local,Constant speed offset,1084,0.95525
+300.0,0.0,P_M,raw,local,Random speed,726,0.95344
+300.0,0.0,P_M,raw,local,Random speed offset,801,0.95287
+300.0,0.0,P_M,raw,local,Eventual stop,503,0.83915
+300.0,0.0,P_M,raw,local,Disruptive,400,0.22023
+300.0,0.0,P_M,raw,local,Data replay,845,0.39267
+300.0,0.0,P_M,raw,local,Delayed messages,434,0.20859
+300.0,0.0,P_M,raw,local,DoS,1177,0.93506
+300.0,0.0,P_M,raw,local,DoS random,731,0.13215
+300.0,0.0,P_M,raw,local,DoS disruptive,1439,0.65836
+300.0,0.0,P_M,raw,local,Grid Sybil,2988,0.42486
+300.0,0.0,P_M,raw,local,Data replay Sybil,949,0.51282
+300.0,0.0,P_M,raw,local,DoS random Sybil,853,0.8868
+300.0,0.0,P_M,raw,local,DoS disruptive Sybil,1202,0.52359
+300.0,0.0,P_M,acc,local,Genuine,27645,0.85437
+300.0,0.0,P_M,acc,local,Constant speed,877,0.96711
+300.0,0.0,P_M,acc,local,Constant speed offset,1084,0.96777
+300.0,0.0,P_M,acc,local,Random speed,726,0.95862
+300.0,0.0,P_M,acc,local,Random speed offset,801,0.93544
+300.0,0.0,P_M,acc,local,Eventual stop,503,0.78211
+300.0,0.0,P_M,acc,local,Disruptive,400,0.26151
+300.0,0.0,P_M,acc,local,Data replay,845,0.38179
+300.0,0.0,P_M,acc,local,Delayed messages,434,0.22041
+300.0,0.0,P_M,acc,local,DoS,1177,0.91836
+300.0,0.0,P_M,acc,local,DoS random,731,0.11297
+300.0,0.0,P_M,acc,local,DoS disruptive,1439,0.6921
+300.0,0.0,P_M,acc,local,Grid Sybil,2988,0.44559
+300.0,0.0,P_M,acc,local,Data replay Sybil,949,0.4782
+300.0,0.0,P_M,acc,local,DoS random Sybil,853,0.84002
+300.0,0.0,P_M,acc,local,DoS disruptive Sybil,1202,0.49461
+300.0,0.0,B_Rx,raw,local,Genuine,27645,0.94751
+300.0,0.0,B_Rx,raw,local,Constant speed,877,0.9642
+300.0,0.0,B_Rx,raw,local,Constant speed offset,1084,0.96558
+300.0,0.0,B_Rx,raw,local,Random speed,726,0.96276
+300.0,0.0,B_Rx,raw,local,Random speed offset,801,0.96679
+300.0,0.0,B_Rx,raw,local,Eventual stop,503,0.83007
+300.0,0.0,B_Rx,raw,local,Disruptive,400,0.62054
+300.0,0.0,B_Rx,raw,local,Data replay,845,0.7447
+300.0,0.0,B_Rx,raw,local,Delayed messages,434,0.21721
+300.0,0.0,B_Rx,raw,local,DoS,1177,0.97337
+300.0,0.0,B_Rx,raw,local,DoS random,731,0.89163
+300.0,0.0,B_Rx,raw,local,DoS disruptive,1439,0.89811
+300.0,0.0,B_Rx,raw,local,Grid Sybil,2988,0.8616
+300.0,0.0,B_Rx,raw,local,Data replay Sybil,949,0.22486
+300.0,0.0,B_Rx,raw,local,DoS random Sybil,853,0.87117
+300.0,0.0,B_Rx,raw,local,DoS disruptive Sybil,1202,0.20677
+300.0,0.0,B_Rx,acc,local,Genuine,27645,0.94601
+300.0,0.0,B_Rx,acc,local,Constant speed,877,0.9606
+300.0,0.0,B_Rx,acc,local,Constant speed offset,1084,0.96702
+300.0,0.0,B_Rx,acc,local,Random speed,726,0.96332
+300.0,0.0,B_Rx,acc,local,Random speed offset,801,0.97249
+300.0,0.0,B_Rx,acc,local,Eventual stop,503,0.80667
+300.0,0.0,B_Rx,acc,local,Disruptive,400,0.64994
+300.0,0.0,B_Rx,acc,local,Data replay,845,0.70299
+300.0,0.0,B_Rx,acc,local,Delayed messages,434,0.22086
+300.0,0.0,B_Rx,acc,local,DoS,1177,0.96718
+300.0,0.0,B_Rx,acc,local,DoS random,731,0.91701
+300.0,0.0,B_Rx,acc,local,DoS disruptive,1439,0.93397
+300.0,0.0,B_Rx,acc,local,Grid Sybil,2988,0.86592
+300.0,0.0,B_Rx,acc,local,Data replay Sybil,949,0.21166
+300.0,0.0,B_Rx,acc,local,DoS random Sybil,853,0.87163
+300.0,0.0,B_Rx,acc,local,DoS disruptive Sybil,1202,0.20652
+300.0,0.0,P_Rx,raw,local,Genuine,27645,0.96535
+300.0,0.0,P_Rx,raw,local,Constant speed,877,0.96476
+300.0,0.0,P_Rx,raw,local,Constant speed offset,1084,0.96801
+300.0,0.0,P_Rx,raw,local,Random speed,726,0.96266
+300.0,0.0,P_Rx,raw,local,Random speed offset,801,0.97004
+300.0,0.0,P_Rx,raw,local,Eventual stop,503,0.84071
+300.0,0.0,P_Rx,raw,local,Disruptive,400,0.58962
+300.0,0.0,P_Rx,raw,local,Data replay,845,0.76794
+300.0,0.0,P_Rx,raw,local,Delayed messages,434,0.19917
+300.0,0.0,P_Rx,raw,local,DoS,1177,0.96034
+300.0,0.0,P_Rx,raw,local,DoS random,731,0.90809
+300.0,0.0,P_Rx,raw,local,DoS disruptive,1439,0.88872
+300.0,0.0,P_Rx,raw,local,Grid Sybil,2988,0.87058
+300.0,0.0,P_Rx,raw,local,Data replay Sybil,949,0.67376
+300.0,0.0,P_Rx,raw,local,DoS random Sybil,853,0.89847
+300.0,0.0,P_Rx,raw,local,DoS disruptive Sybil,1202,0.56857
+300.0,0.0,P_Rx,acc,local,Genuine,27645,0.96001
+300.0,0.0,P_Rx,acc,local,Constant speed,877,0.95935
+300.0,0.0,P_Rx,acc,local,Constant speed offset,1084,0.96765
+300.0,0.0,P_Rx,acc,local,Random speed,726,0.96399
+300.0,0.0,P_Rx,acc,local,Random speed offset,801,0.94187
+300.0,0.0,P_Rx,acc,local,Eventual stop,503,0.78596
+300.0,0.0,P_Rx,acc,local,Disruptive,400,0.62143
+300.0,0.0,P_Rx,acc,local,Data replay,845,0.75586
+300.0,0.0,P_Rx,acc,local,Delayed messages,434,0.22041
+300.0,0.0,P_Rx,acc,local,DoS,1177,0.94892
+300.0,0.0,P_Rx,acc,local,DoS random,731,0.93644
+300.0,0.0,P_Rx,acc,local,DoS disruptive,1439,0.91738
+300.0,0.0,P_Rx,acc,local,Grid Sybil,2988,0.8615
+300.0,0.0,P_Rx,acc,local,Data replay Sybil,949,0.63118
+300.0,0.0,P_Rx,acc,local,DoS random Sybil,853,0.89651
+300.0,0.0,P_Rx,acc,local,DoS disruptive Sybil,1202,0.52157
+300.0,0.0,B_M,raw,global,Genuine,27645,0.9679
+300.0,0.0,B_M,raw,global,Constant speed,877,0.98733
+300.0,0.0,B_M,raw,global,Constant speed offset,1084,0.98745
+300.0,0.0,B_M,raw,global,Random speed,726,0.98194
+300.0,0.0,B_M,raw,global,Random speed offset,801,0.98232
+300.0,0.0,B_M,raw,global,Eventual stop,503,0.83871
+300.0,0.0,B_M,raw,global,Disruptive,400,0.79241
+300.0,0.0,B_M,raw,global,Data replay,845,0.86604
+300.0,0.0,B_M,raw,global,Delayed messages,434,0.33206
+300.0,0.0,B_M,raw,global,DoS,1177,0.99617
+300.0,0.0,B_M,raw,global,DoS random,731,0.93247
+300.0,0.0,B_M,raw,global,DoS disruptive,1439,0.96115
+300.0,0.0,B_M,raw,global,Grid Sybil,2988,0.90488
+300.0,0.0,B_M,raw,global,Data replay Sybil,949,0.22543
+300.0,0.0,B_M,raw,global,DoS random Sybil,853,0.92333
+300.0,0.0,B_M,raw,global,DoS disruptive Sybil,1202,0.62424
+300.0,0.0,B_M,acc,global,Genuine,27645,0.96788
+300.0,0.0,B_M,acc,global,Constant speed,877,0.98674
+300.0,0.0,B_M,acc,global,Constant speed offset,1084,0.98698
+300.0,0.0,B_M,acc,global,Random speed,726,0.98265
+300.0,0.0,B_M,acc,global,Random speed offset,801,0.98479
+300.0,0.0,B_M,acc,global,Eventual stop,503,0.80138
+300.0,0.0,B_M,acc,global,Disruptive,400,0.83356
+300.0,0.0,B_M,acc,global,Data replay,845,0.86473
+300.0,0.0,B_M,acc,global,Delayed messages,434,0.51027
+300.0,0.0,B_M,acc,global,DoS,1177,0.99573
+300.0,0.0,B_M,acc,global,DoS random,731,0.97308
+300.0,0.0,B_M,acc,global,DoS disruptive,1439,0.98412
+300.0,0.0,B_M,acc,global,Grid Sybil,2988,0.90396
+300.0,0.0,B_M,acc,global,Data replay Sybil,949,0.21317
+300.0,0.0,B_M,acc,global,DoS random Sybil,853,0.92642
+300.0,0.0,B_M,acc,global,DoS disruptive Sybil,1202,0.62637
+300.0,0.0,P_M,raw,global,Genuine,27645,0.98172
+300.0,0.0,P_M,raw,global,Constant speed,877,0.9874
+300.0,0.0,P_M,raw,global,Constant speed offset,1084,0.99165
+300.0,0.0,P_M,raw,global,Random speed,726,0.98066
+300.0,0.0,P_M,raw,global,Random speed offset,801,0.98616
+300.0,0.0,P_M,raw,global,Eventual stop,503,0.85908
+300.0,0.0,P_M,raw,global,Disruptive,400,0.84595
+300.0,0.0,P_M,raw,global,Data replay,845,0.89229
+300.0,0.0,P_M,raw,global,Delayed messages,434,0.39852
+300.0,0.0,P_M,raw,global,DoS,1177,0.99617
+300.0,0.0,P_M,raw,global,DoS random,731,0.99312
+300.0,0.0,P_M,raw,global,DoS disruptive,1439,0.99547
+300.0,0.0,P_M,raw,global,Grid Sybil,2988,0.9144
+300.0,0.0,P_M,raw,global,Data replay Sybil,949,0.71064
+300.0,0.0,P_M,raw,global,DoS random Sybil,853,0.99124
+300.0,0.0,P_M,raw,global,DoS disruptive Sybil,1202,0.83685
+300.0,0.0,P_M,acc,global,Genuine,27645,0.98015
+300.0,0.0,P_M,acc,global,Constant speed,877,0.9874
+300.0,0.0,P_M,acc,global,Constant speed offset,1084,0.99305
+300.0,0.0,P_M,acc,global,Random speed,726,0.98139
+300.0,0.0,P_M,acc,global,Random speed offset,801,0.99056
+300.0,0.0,P_M,acc,global,Eventual stop,503,0.81914
+300.0,0.0,P_M,acc,global,Disruptive,400,0.85986
+300.0,0.0,P_M,acc,global,Data replay,845,0.88655
+300.0,0.0,P_M,acc,global,Delayed messages,434,0.54362
+300.0,0.0,P_M,acc,global,DoS,1177,0.99531
+300.0,0.0,P_M,acc,global,DoS random,731,0.9945
+300.0,0.0,P_M,acc,global,DoS disruptive,1439,0.99616
+300.0,0.0,P_M,acc,global,Grid Sybil,2988,0.9037
+300.0,0.0,P_M,acc,global,Data replay Sybil,949,0.69481
+300.0,0.0,P_M,acc,global,DoS random Sybil,853,0.99124
+300.0,0.0,P_M,acc,global,DoS disruptive Sybil,1202,0.8326
+300.0,10.0,B_M,raw,local,Genuine,24920,0.4941
+300.0,10.0,B_M,raw,local,Constant speed,779,0.95658
+300.0,10.0,B_M,raw,local,Constant speed offset,976,0.79927
+300.0,10.0,B_M,raw,local,Random speed,640,0.89916
+300.0,10.0,B_M,raw,local,Random speed offset,751,0.59108
+300.0,10.0,B_M,raw,local,Eventual stop,457,0.78173
+300.0,10.0,B_M,raw,local,Disruptive,370,0.07421
+300.0,10.0,B_M,raw,local,Data replay,752,0.1549
+300.0,10.0,B_M,raw,local,Delayed messages,391,0.21719
+300.0,10.0,B_M,raw,local,DoS,1065,0.87774
+300.0,10.0,B_M,raw,local,DoS random,638,0.05766
+300.0,10.0,B_M,raw,local,DoS disruptive,1270,0.66121
+300.0,10.0,B_M,raw,local,Grid Sybil,2686,0.21331
+300.0,10.0,B_M,raw,local,Data replay Sybil,868,0.19039
+300.0,10.0,B_M,raw,local,DoS random Sybil,780,0.87115
+300.0,10.0,B_M,raw,local,DoS disruptive Sybil,1064,0.43013
+300.0,10.0,B_M,acc,local,Genuine,24920,0.48583
+300.0,10.0,B_M,acc,local,Constant speed,779,0.95168
+300.0,10.0,B_M,acc,local,Constant speed offset,976,0.90402
+300.0,10.0,B_M,acc,local,Random speed,640,0.93917
+300.0,10.0,B_M,acc,local,Random speed offset,751,0.74099
+300.0,10.0,B_M,acc,local,Eventual stop,457,0.7555
+300.0,10.0,B_M,acc,local,Disruptive,370,0.11219
+300.0,10.0,B_M,acc,local,Data replay,752,0.1288
+300.0,10.0,B_M,acc,local,Delayed messages,391,0.21818
+300.0,10.0,B_M,acc,local,DoS,1065,0.88374
+300.0,10.0,B_M,acc,local,DoS random,638,0.12006
+300.0,10.0,B_M,acc,local,DoS disruptive,1270,0.73522
+300.0,10.0,B_M,acc,local,Grid Sybil,2686,0.21526
+300.0,10.0,B_M,acc,local,Data replay Sybil,868,0.16776
+300.0,10.0,B_M,acc,local,DoS random Sybil,780,0.85891
+300.0,10.0,B_M,acc,local,DoS disruptive Sybil,1064,0.42274
+300.0,10.0,P_M,raw,local,Genuine,24920,0.59232
+300.0,10.0,P_M,raw,local,Constant speed,779,0.96315
+300.0,10.0,P_M,raw,local,Constant speed offset,976,0.94643
+300.0,10.0,P_M,raw,local,Random speed,640,0.93175
+300.0,10.0,P_M,raw,local,Random speed offset,751,0.92427
+300.0,10.0,P_M,raw,local,Eventual stop,457,0.83416
+300.0,10.0,P_M,raw,local,Disruptive,370,0.20595
+300.0,10.0,P_M,raw,local,Data replay,752,0.34195
+300.0,10.0,P_M,raw,local,Delayed messages,391,0.20548
+300.0,10.0,P_M,raw,local,DoS,1065,0.90168
+300.0,10.0,P_M,raw,local,DoS random,638,0.13683
+300.0,10.0,P_M,raw,local,DoS disruptive,1270,0.60445
+300.0,10.0,P_M,raw,local,Grid Sybil,2686,0.24886
+300.0,10.0,P_M,raw,local,Data replay Sybil,868,0.44651
+300.0,10.0,P_M,raw,local,DoS random Sybil,780,0.87367
+300.0,10.0,P_M,raw,local,DoS disruptive Sybil,1064,0.47871
+300.0,10.0,P_M,acc,local,Genuine,24920,0.6615
+300.0,10.0,P_M,acc,local,Constant speed,779,0.96234
+300.0,10.0,P_M,acc,local,Constant speed offset,976,0.96384
+300.0,10.0,P_M,acc,local,Random speed,640,0.95238
+300.0,10.0,P_M,acc,local,Random speed offset,751,0.93623
+300.0,10.0,P_M,acc,local,Eventual stop,457,0.76299
+300.0,10.0,P_M,acc,local,Disruptive,370,0.24349
+300.0,10.0,P_M,acc,local,Data replay,752,0.30226
+300.0,10.0,P_M,acc,local,Delayed messages,391,0.21818
+300.0,10.0,P_M,acc,local,DoS,1065,0.9003
+300.0,10.0,P_M,acc,local,DoS random,638,0.09807
+300.0,10.0,P_M,acc,local,DoS disruptive,1270,0.6252
+300.0,10.0,P_M,acc,local,Grid Sybil,2686,0.26977
+300.0,10.0,P_M,acc,local,Data replay Sybil,868,0.44224
+300.0,10.0,P_M,acc,local,DoS random Sybil,780,0.81972
+300.0,10.0,P_M,acc,local,DoS disruptive Sybil,1064,0.45698
+300.0,10.0,B_Rx,raw,local,Genuine,24920,0.94749
+300.0,10.0,B_Rx,raw,local,Constant speed,779,0.95493
+300.0,10.0,B_Rx,raw,local,Constant speed offset,976,0.95926
+300.0,10.0,B_Rx,raw,local,Random speed,640,0.95817
+300.0,10.0,B_Rx,raw,local,Random speed offset,751,0.96206
+300.0,10.0,B_Rx,raw,local,Eventual stop,457,0.82734
+300.0,10.0,B_Rx,raw,local,Disruptive,370,0.60419
+300.0,10.0,B_Rx,raw,local,Data replay,752,0.74732
+300.0,10.0,B_Rx,raw,local,Delayed messages,391,0.21412
+300.0,10.0,B_Rx,raw,local,DoS,1065,0.96955
+300.0,10.0,B_Rx,raw,local,DoS random,638,0.89082
+300.0,10.0,B_Rx,raw,local,DoS disruptive,1270,0.89863
+300.0,10.0,B_Rx,raw,local,Grid Sybil,2686,0.86196
+300.0,10.0,B_Rx,raw,local,Data replay Sybil,868,0.22066
+300.0,10.0,B_Rx,raw,local,DoS random Sybil,780,0.86678
+300.0,10.0,B_Rx,raw,local,DoS disruptive Sybil,1064,0.20027
+300.0,10.0,B_Rx,acc,local,Genuine,24920,0.94594
+300.0,10.0,B_Rx,acc,local,Constant speed,779,0.94944
+300.0,10.0,B_Rx,acc,local,Constant speed offset,976,0.95992
+300.0,10.0,B_Rx,acc,local,Random speed,640,0.95968
+300.0,10.0,B_Rx,acc,local,Random speed offset,751,0.96995
+300.0,10.0,B_Rx,acc,local,Eventual stop,457,0.79705
+300.0,10.0,B_Rx,acc,local,Disruptive,370,0.64
+300.0,10.0,B_Rx,acc,local,Data replay,752,0.69958
+300.0,10.0,B_Rx,acc,local,Delayed messages,391,0.21818
+300.0,10.0,B_Rx,acc,local,DoS,1065,0.96427
+300.0,10.0,B_Rx,acc,local,DoS random,638,0.91827
+300.0,10.0,B_Rx,acc,local,DoS disruptive,1270,0.93082
+300.0,10.0,B_Rx,acc,local,Grid Sybil,2686,0.86547
+300.0,10.0,B_Rx,acc,local,Data replay Sybil,868,0.20837
+300.0,10.0,B_Rx,acc,local,DoS random Sybil,780,0.86728
+300.0,10.0,B_Rx,acc,local,DoS disruptive Sybil,1064,0.19986
+300.0,10.0,P_Rx,raw,local,Genuine,24920,0.96292
+300.0,10.0,P_Rx,raw,local,Constant speed,779,0.96156
+300.0,10.0,P_Rx,raw,local,Constant speed offset,976,0.96243
+300.0,10.0,P_Rx,raw,local,Random speed,640,0.95447
+300.0,10.0,P_Rx,raw,local,Random speed offset,751,0.96941
+300.0,10.0,P_Rx,raw,local,Eventual stop,457,0.838
+300.0,10.0,P_Rx,raw,local,Disruptive,370,0.59363
+300.0,10.0,P_Rx,raw,local,Data replay,752,0.75296
+300.0,10.0,P_Rx,raw,local,Delayed messages,391,0.19355
+300.0,10.0,P_Rx,raw,local,DoS,1065,0.96092
+300.0,10.0,P_Rx,raw,local,DoS random,638,0.90865
+300.0,10.0,P_Rx,raw,local,DoS disruptive,1270,0.88263
+300.0,10.0,P_Rx,raw,local,Grid Sybil,2686,0.87318
+300.0,10.0,P_Rx,raw,local,Data replay Sybil,868,0.62579
+300.0,10.0,P_Rx,raw,local,DoS random Sybil,780,0.89256
+300.0,10.0,P_Rx,raw,local,DoS disruptive Sybil,1064,0.52836
+300.0,10.0,P_Rx,acc,local,Genuine,24920,0.95892
+300.0,10.0,P_Rx,acc,local,Constant speed,779,0.95407
+300.0,10.0,P_Rx,acc,local,Constant speed offset,976,0.96164
+300.0,10.0,P_Rx,acc,local,Random speed,640,0.95987
+300.0,10.0,P_Rx,acc,local,Random speed offset,751,0.95172
+300.0,10.0,P_Rx,acc,local,Eventual stop,457,0.7746
+300.0,10.0,P_Rx,acc,local,Disruptive,370,0.61176
+300.0,10.0,P_Rx,acc,local,Data replay,752,0.73751
+300.0,10.0,P_Rx,acc,local,Delayed messages,391,0.21769
+300.0,10.0,P_Rx,acc,local,DoS,1065,0.94837
+300.0,10.0,P_Rx,acc,local,DoS random,638,0.93847
+300.0,10.0,P_Rx,acc,local,DoS disruptive,1270,0.9139
+300.0,10.0,P_Rx,acc,local,Grid Sybil,2686,0.86714
+300.0,10.0,P_Rx,acc,local,Data replay Sybil,868,0.60266
+300.0,10.0,P_Rx,acc,local,DoS random Sybil,780,0.88863
+300.0,10.0,P_Rx,acc,local,DoS disruptive Sybil,1064,0.48952
+300.0,10.0,B_M,raw,global,Genuine,24920,0.96793
+300.0,10.0,B_M,raw,global,Constant speed,779,0.98571
+300.0,10.0,B_M,raw,global,Constant speed offset,976,0.98762
+300.0,10.0,B_M,raw,global,Random speed,640,0.97956
+300.0,10.0,B_M,raw,global,Random speed offset,751,0.98455
+300.0,10.0,B_M,raw,global,Eventual stop,457,0.83333
+300.0,10.0,B_M,raw,global,Disruptive,370,0.79555
+300.0,10.0,B_M,raw,global,Data replay,752,0.87041
+300.0,10.0,B_M,raw,global,Delayed messages,391,0.32409
+300.0,10.0,B_M,raw,global,DoS,1065,0.99529
+300.0,10.0,B_M,raw,global,DoS random,638,0.93623
+300.0,10.0,B_M,raw,global,DoS disruptive,1270,0.96473
+300.0,10.0,B_M,raw,global,Grid Sybil,2686,0.90851
+300.0,10.0,B_M,raw,global,Data replay Sybil,868,0.2279
+300.0,10.0,B_M,raw,global,DoS random Sybil,780,0.92438
+300.0,10.0,B_M,raw,global,DoS disruptive Sybil,1064,0.61464
+300.0,10.0,B_M,acc,global,Genuine,24920,0.96785
+300.0,10.0,B_M,acc,global,Constant speed,779,0.98506
+300.0,10.0,B_M,acc,global,Constant speed offset,976,0.98605
+300.0,10.0,B_M,acc,global,Random speed,640,0.98036
+300.0,10.0,B_M,acc,global,Random speed offset,751,0.9865
+300.0,10.0,B_M,acc,global,Eventual stop,457,0.79188
+300.0,10.0,B_M,acc,global,Disruptive,370,0.8389
+300.0,10.0,B_M,acc,global,Data replay,752,0.86544
+300.0,10.0,B_M,acc,global,Delayed messages,391,0.50951
+300.0,10.0,B_M,acc,global,DoS,1065,0.99528
+300.0,10.0,B_M,acc,global,DoS random,638,0.97829
+300.0,10.0,B_M,acc,global,DoS disruptive,1270,0.98764
+300.0,10.0,B_M,acc,global,Grid Sybil,2686,0.90651
+300.0,10.0,B_M,acc,global,Data replay Sybil,868,0.21576
+300.0,10.0,B_M,acc,global,DoS random Sybil,780,0.92718
+300.0,10.0,B_M,acc,global,DoS disruptive Sybil,1064,0.6166
+300.0,10.0,P_M,raw,global,Genuine,24920,0.98193
+300.0,10.0,P_M,raw,global,Constant speed,779,0.9871
+300.0,10.0,P_M,raw,global,Constant speed offset,976,0.99072
+300.0,10.0,P_M,raw,global,Random speed,640,0.97966
+300.0,10.0,P_M,raw,global,Random speed offset,751,0.98727
+300.0,10.0,P_M,raw,global,Eventual stop,457,0.85714
+300.0,10.0,P_M,raw,global,Disruptive,370,0.85106
+300.0,10.0,P_M,raw,global,Data replay,752,0.89679
+300.0,10.0,P_M,raw,global,Delayed messages,391,0.38763
+300.0,10.0,P_M,raw,global,DoS,1065,0.99529
+300.0,10.0,P_M,raw,global,DoS random,638,0.99211
+300.0,10.0,P_M,raw,global,DoS disruptive,1270,0.99566
+300.0,10.0,P_M,raw,global,Grid Sybil,2686,0.91822
+300.0,10.0,P_M,raw,global,Data replay Sybil,868,0.71956
+300.0,10.0,P_M,raw,global,DoS random Sybil,780,0.9917
+300.0,10.0,P_M,raw,global,DoS disruptive Sybil,1064,0.8358
+300.0,10.0,P_M,acc,global,Genuine,24920,0.98034
+300.0,10.0,P_M,acc,global,Constant speed,779,0.9871
+300.0,10.0,P_M,acc,global,Constant speed offset,976,0.99176
+300.0,10.0,P_M,acc,global,Random speed,640,0.98125
+300.0,10.0,P_M,acc,global,Random speed offset,751,0.99262
+300.0,10.0,P_M,acc,global,Eventual stop,457,0.8129
+300.0,10.0,P_M,acc,global,Disruptive,370,0.87097
+300.0,10.0,P_M,acc,global,Data replay,752,0.88719
+300.0,10.0,P_M,acc,global,Delayed messages,391,0.54376
+300.0,10.0,P_M,acc,global,DoS,1065,0.99481
+300.0,10.0,P_M,acc,global,DoS random,638,0.99448
+300.0,10.0,P_M,acc,global,DoS disruptive,1270,0.99644
+300.0,10.0,P_M,acc,global,Grid Sybil,2686,0.90641
+300.0,10.0,P_M,acc,global,Data replay Sybil,868,0.70317
+300.0,10.0,P_M,acc,global,DoS random Sybil,780,0.9917
+300.0,10.0,P_M,acc,global,DoS disruptive Sybil,1064,0.83313
+300.0,30.0,B_M,raw,local,Genuine,19389,0.22047
+300.0,30.0,B_M,raw,local,Constant speed,640,0.94849
+300.0,30.0,B_M,raw,local,Constant speed offset,760,0.58662
+300.0,30.0,B_M,raw,local,Random speed,532,0.75086
+300.0,30.0,B_M,raw,local,Random speed offset,580,0.22762
+300.0,30.0,B_M,raw,local,Eventual stop,349,0.77796
+300.0,30.0,B_M,raw,local,Disruptive,280,0.0567
+300.0,30.0,B_M,raw,local,Data replay,626,0.05436
+300.0,30.0,B_M,raw,local,Delayed messages,309,0.16519
+300.0,30.0,B_M,raw,local,DoS,828,0.74492
+300.0,30.0,B_M,raw,local,DoS random,514,0.06716
+300.0,30.0,B_M,raw,local,DoS disruptive,993,0.53962
+300.0,30.0,B_M,raw,local,Grid Sybil,2125,0.17471
+300.0,30.0,B_M,raw,local,Data replay Sybil,675,0.1325
+300.0,30.0,B_M,raw,local,DoS random Sybil,620,0.86121
+300.0,30.0,B_M,raw,local,DoS disruptive Sybil,864,0.38803
+300.0,30.0,B_M,acc,local,Genuine,19389,0.30073
+300.0,30.0,B_M,acc,local,Constant speed,640,0.94504
+300.0,30.0,B_M,acc,local,Constant speed offset,760,0.6614
+300.0,30.0,B_M,acc,local,Random speed,532,0.85684
+300.0,30.0,B_M,acc,local,Random speed offset,580,0.45745
+300.0,30.0,B_M,acc,local,Eventual stop,349,0.72917
+300.0,30.0,B_M,acc,local,Disruptive,280,0.05627
+300.0,30.0,B_M,acc,local,Data replay,626,0.0094
+300.0,30.0,B_M,acc,local,Delayed messages,309,0.18768
+300.0,30.0,B_M,acc,local,DoS,828,0.78134
+300.0,30.0,B_M,acc,local,DoS random,514,0.13904
+300.0,30.0,B_M,acc,local,DoS disruptive,993,0.61816
+300.0,30.0,B_M,acc,local,Grid Sybil,2125,0.18606
+300.0,30.0,B_M,acc,local,Data replay Sybil,675,0.13699
+300.0,30.0,B_M,acc,local,DoS random Sybil,620,0.84497
+300.0,30.0,B_M,acc,local,DoS disruptive Sybil,864,0.3816
+300.0,30.0,P_M,raw,local,Genuine,19389,0.37782
+300.0,30.0,P_M,raw,local,Constant speed,640,0.95577
+300.0,30.0,P_M,raw,local,Constant speed offset,760,0.92382
+300.0,30.0,P_M,raw,local,Random speed,532,0.89194
+300.0,30.0,P_M,raw,local,Random speed offset,580,0.86074
+300.0,30.0,P_M,raw,local,Eventual stop,349,0.82623
+300.0,30.0,P_M,raw,local,Disruptive,280,0.17768
+300.0,30.0,P_M,raw,local,Data replay,626,0.21978
+300.0,30.0,P_M,raw,local,Delayed messages,309,0.17109
+300.0,30.0,P_M,raw,local,DoS,828,0.81612
+300.0,30.0,P_M,raw,local,DoS random,514,0.15686
+300.0,30.0,P_M,raw,local,DoS disruptive,993,0.51365
+300.0,30.0,P_M,raw,local,Grid Sybil,2125,0.20142
+300.0,30.0,P_M,raw,local,Data replay Sybil,675,0.3501
+300.0,30.0,P_M,raw,local,DoS random Sybil,620,0.85162
+300.0,30.0,P_M,raw,local,DoS disruptive Sybil,864,0.43754
+300.0,30.0,P_M,acc,local,Genuine,19389,0.48039
+300.0,30.0,P_M,acc,local,Constant speed,640,0.9548
+300.0,30.0,P_M,acc,local,Constant speed offset,760,0.95187
+300.0,30.0,P_M,acc,local,Random speed,532,0.94865
+300.0,30.0,P_M,acc,local,Random speed offset,580,0.90791
+300.0,30.0,P_M,acc,local,Eventual stop,349,0.76717
+300.0,30.0,P_M,acc,local,Disruptive,280,0.20923
+300.0,30.0,P_M,acc,local,Data replay,626,0.16553
+300.0,30.0,P_M,acc,local,Delayed messages,309,0.18182
+300.0,30.0,P_M,acc,local,DoS,828,0.80507
+300.0,30.0,P_M,acc,local,DoS random,514,0.09541
+300.0,30.0,P_M,acc,local,DoS disruptive,993,0.53176
+300.0,30.0,P_M,acc,local,Grid Sybil,2125,0.22155
+300.0,30.0,P_M,acc,local,Data replay Sybil,675,0.3715
+300.0,30.0,P_M,acc,local,DoS random Sybil,620,0.79587
+300.0,30.0,P_M,acc,local,DoS disruptive Sybil,864,0.41335
+300.0,30.0,B_Rx,raw,local,Genuine,19389,0.94328
+300.0,30.0,B_Rx,raw,local,Constant speed,640,0.94728
+300.0,30.0,B_Rx,raw,local,Constant speed offset,760,0.95378
+300.0,30.0,B_Rx,raw,local,Random speed,532,0.95175
+300.0,30.0,B_Rx,raw,local,Random speed offset,580,0.96035
+300.0,30.0,B_Rx,raw,local,Eventual stop,349,0.8254
+300.0,30.0,B_Rx,raw,local,Disruptive,280,0.52326
+300.0,30.0,B_Rx,raw,local,Data replay,626,0.62863
+300.0,30.0,B_Rx,raw,local,Delayed messages,309,0.18768
+300.0,30.0,B_Rx,raw,local,DoS,828,0.95851
+300.0,30.0,B_Rx,raw,local,DoS random,514,0.86861
+300.0,30.0,B_Rx,raw,local,DoS disruptive,993,0.86514
+300.0,30.0,B_Rx,raw,local,Grid Sybil,2125,0.86076
+300.0,30.0,B_Rx,raw,local,Data replay Sybil,675,0.1847
+300.0,30.0,B_Rx,raw,local,DoS random Sybil,620,0.86143
+300.0,30.0,B_Rx,raw,local,DoS disruptive Sybil,864,0.2127
+300.0,30.0,B_Rx,acc,local,Genuine,19389,0.94126
+300.0,30.0,B_Rx,acc,local,Constant speed,640,0.94137
+300.0,30.0,B_Rx,acc,local,Constant speed offset,760,0.956
+300.0,30.0,B_Rx,acc,local,Random speed,532,0.95455
+300.0,30.0,B_Rx,acc,local,Random speed offset,580,0.96729
+300.0,30.0,B_Rx,acc,local,Eventual stop,349,0.79282
+300.0,30.0,B_Rx,acc,local,Disruptive,280,0.56101
+300.0,30.0,B_Rx,acc,local,Data replay,626,0.5673
+300.0,30.0,B_Rx,acc,local,Delayed messages,309,0.18768
+300.0,30.0,B_Rx,acc,local,DoS,828,0.94816
+300.0,30.0,B_Rx,acc,local,DoS random,514,0.892
+300.0,30.0,B_Rx,acc,local,DoS disruptive,993,0.91354
+300.0,30.0,B_Rx,acc,local,Grid Sybil,2125,0.86662
+300.0,30.0,B_Rx,acc,local,Data replay Sybil,675,0.17325
+300.0,30.0,B_Rx,acc,local,DoS random Sybil,620,0.86143
+300.0,30.0,B_Rx,acc,local,DoS disruptive Sybil,864,0.21253
+300.0,30.0,P_Rx,raw,local,Genuine,19389,0.956
+300.0,30.0,P_Rx,raw,local,Constant speed,640,0.95397
+300.0,30.0,P_Rx,raw,local,Constant speed offset,760,0.95542
+300.0,30.0,P_Rx,raw,local,Random speed,532,0.95033
+300.0,30.0,P_Rx,raw,local,Random speed offset,580,0.96191
+300.0,30.0,P_Rx,raw,local,Eventual stop,349,0.83923
+300.0,30.0,P_Rx,raw,local,Disruptive,280,0.5268
+300.0,30.0,P_Rx,raw,local,Data replay,626,0.66789
+300.0,30.0,P_Rx,raw,local,Delayed messages,309,0.17699
+300.0,30.0,P_Rx,raw,local,DoS,828,0.92677
+300.0,30.0,P_Rx,raw,local,DoS random,514,0.87936
+300.0,30.0,P_Rx,raw,local,DoS disruptive,993,0.84848
+300.0,30.0,P_Rx,raw,local,Grid Sybil,2125,0.86329
+300.0,30.0,P_Rx,raw,local,Data replay Sybil,675,0.5183
+300.0,30.0,P_Rx,raw,local,DoS random Sybil,620,0.88365
+300.0,30.0,P_Rx,raw,local,DoS disruptive Sybil,864,0.4856
+300.0,30.0,P_Rx,acc,local,Genuine,19389,0.9531
+300.0,30.0,P_Rx,acc,local,Constant speed,640,0.94391
+300.0,30.0,P_Rx,acc,local,Constant speed offset,760,0.95646
+300.0,30.0,P_Rx,acc,local,Random speed,532,0.95587
+300.0,30.0,P_Rx,acc,local,Random speed offset,580,0.93478
+300.0,30.0,P_Rx,acc,local,Eventual stop,349,0.78347
+300.0,30.0,P_Rx,acc,local,Disruptive,280,0.54202
+300.0,30.0,P_Rx,acc,local,Data replay,626,0.69875
+300.0,30.0,P_Rx,acc,local,Delayed messages,309,0.18713
+300.0,30.0,P_Rx,acc,local,DoS,828,0.91233
+300.0,30.0,P_Rx,acc,local,DoS random,514,0.89606
+300.0,30.0,P_Rx,acc,local,DoS disruptive,993,0.89696
+300.0,30.0,P_Rx,acc,local,Grid Sybil,2125,0.86187
+300.0,30.0,P_Rx,acc,local,Data replay Sybil,675,0.53527
+300.0,30.0,P_Rx,acc,local,DoS random Sybil,620,0.88123
+300.0,30.0,P_Rx,acc,local,DoS disruptive Sybil,864,0.45589
+300.0,30.0,B_M,raw,global,Genuine,19389,0.96696
+300.0,30.0,B_M,raw,global,Constant speed,640,0.98498
+300.0,30.0,B_M,raw,global,Constant speed offset,760,0.98672
+300.0,30.0,B_M,raw,global,Random speed,532,0.98199
+300.0,30.0,B_M,raw,global,Random speed offset,580,0.9852
+300.0,30.0,B_M,raw,global,Eventual stop,349,0.8384
+300.0,30.0,B_M,raw,global,Disruptive,280,0.7964
+300.0,30.0,B_M,raw,global,Data replay,626,0.87605
+300.0,30.0,B_M,raw,global,Delayed messages,309,0.30055
+300.0,30.0,B_M,raw,global,DoS,828,0.99515
+300.0,30.0,B_M,raw,global,DoS random,514,0.93704
+300.0,30.0,B_M,raw,global,DoS disruptive,993,0.96466
+300.0,30.0,B_M,raw,global,Grid Sybil,2125,0.90468
+300.0,30.0,B_M,raw,global,Data replay Sybil,675,0.22023
+300.0,30.0,B_M,raw,global,DoS random Sybil,620,0.92296
+300.0,30.0,B_M,raw,global,DoS disruptive Sybil,864,0.62447
+300.0,30.0,B_M,acc,global,Genuine,19389,0.96684
+300.0,30.0,B_M,acc,global,Constant speed,640,0.98498
+300.0,30.0,B_M,acc,global,Constant speed offset,760,0.98607
+300.0,30.0,B_M,acc,global,Random speed,532,0.98199
+300.0,30.0,B_M,acc,global,Random speed offset,580,0.98601
+300.0,30.0,B_M,acc,global,Eventual stop,349,0.79602
+300.0,30.0,B_M,acc,global,Disruptive,280,0.8381
+300.0,30.0,B_M,acc,global,Data replay,626,0.87648
+300.0,30.0,B_M,acc,global,Delayed messages,309,0.47407
+300.0,30.0,B_M,acc,global,DoS,828,0.99515
+300.0,30.0,B_M,acc,global,DoS random,514,0.97416
+300.0,30.0,B_M,acc,global,DoS disruptive,993,0.9857
+300.0,30.0,B_M,acc,global,Grid Sybil,2125,0.9037
+300.0,30.0,B_M,acc,global,Data replay Sybil,675,0.21734
+300.0,30.0,B_M,acc,global,DoS random Sybil,620,0.9272
+300.0,30.0,B_M,acc,global,DoS disruptive Sybil,864,0.62743
+300.0,30.0,P_M,raw,global,Genuine,19389,0.98142
+300.0,30.0,P_M,raw,global,Constant speed,640,0.98273
+300.0,30.0,P_M,raw,global,Constant speed offset,760,0.99072
+300.0,30.0,P_M,raw,global,Random speed,532,0.9774
+300.0,30.0,P_M,raw,global,Random speed offset,580,0.98787
+300.0,30.0,P_M,raw,global,Eventual stop,349,0.85714
+300.0,30.0,P_M,raw,global,Disruptive,280,0.84074
+300.0,30.0,P_M,raw,global,Data replay,626,0.8953
+300.0,30.0,P_M,raw,global,Delayed messages,309,0.36939
+300.0,30.0,P_M,raw,global,DoS,828,0.99515
+300.0,30.0,P_M,raw,global,DoS random,514,0.99023
+300.0,30.0,P_M,raw,global,DoS disruptive,993,0.99546
+300.0,30.0,P_M,raw,global,Grid Sybil,2125,0.91339
+300.0,30.0,P_M,raw,global,Data replay Sybil,675,0.70783
+300.0,30.0,P_M,raw,global,DoS random Sybil,620,0.99116
+300.0,30.0,P_M,raw,global,DoS disruptive Sybil,864,0.84845
+300.0,30.0,P_M,acc,global,Genuine,19389,0.9801
+300.0,30.0,P_M,acc,global,Constant speed,640,0.98273
+300.0,30.0,P_M,acc,global,Constant speed offset,760,0.99206
+300.0,30.0,P_M,acc,global,Random speed,532,0.97836
+300.0,30.0,P_M,acc,global,Random speed offset,580,0.99132
+300.0,30.0,P_M,acc,global,Eventual stop,349,0.81081
+300.0,30.0,P_M,acc,global,Disruptive,280,0.87091
+300.0,30.0,P_M,acc,global,Data replay,626,0.89372
+300.0,30.0,P_M,acc,global,Delayed messages,309,0.52506
+300.0,30.0,P_M,acc,global,DoS,828,0.99515
+300.0,30.0,P_M,acc,global,DoS random,514,0.99511
+300.0,30.0,P_M,acc,global,DoS disruptive,993,0.99697
+300.0,30.0,P_M,acc,global,Grid Sybil,2125,0.9056
+300.0,30.0,P_M,acc,global,Data replay Sybil,675,0.69128
+300.0,30.0,P_M,acc,global,DoS random Sybil,620,0.99116
+300.0,30.0,P_M,acc,global,DoS disruptive Sybil,864,0.84205
+150.0,10.0,B_M,raw,local,Genuine,10910,0.53807
+150.0,10.0,B_M,raw,local,Constant speed,409,0.96203
+150.0,10.0,B_M,raw,local,Constant speed offset,535,0.81015
+150.0,10.0,B_M,raw,local,Random speed,430,0.9125
+150.0,10.0,B_M,raw,local,Random speed offset,444,0.54693
+150.0,10.0,B_M,raw,local,Eventual stop,220,0.89904
+150.0,10.0,B_M,raw,local,Disruptive,141,0.06061
+150.0,10.0,B_M,raw,local,Data replay,313,0.17617
+150.0,10.0,B_M,raw,local,Delayed messages,157,0.0
+150.0,10.0,B_M,raw,local,DoS,289,0.812
+150.0,10.0,B_M,raw,local,DoS random,168,0.01176
+150.0,10.0,B_M,raw,local,DoS disruptive,589,0.44416
+150.0,10.0,B_M,raw,local,Grid Sybil,1363,0.24487
+150.0,10.0,B_M,raw,local,Data replay Sybil,496,0.20421
+150.0,10.0,B_M,raw,local,DoS random Sybil,208,0.76836
+150.0,10.0,B_M,raw,local,DoS disruptive Sybil,451,0.37882
+150.0,10.0,B_M,acc,local,Genuine,10910,0.55935
+150.0,10.0,B_M,acc,local,Constant speed,409,0.95939
+150.0,10.0,B_M,acc,local,Constant speed offset,535,0.91001
+150.0,10.0,B_M,acc,local,Random speed,430,0.94532
+150.0,10.0,B_M,acc,local,Random speed offset,444,0.7223
+150.0,10.0,B_M,acc,local,Eventual stop,220,0.89423
+150.0,10.0,B_M,acc,local,Disruptive,141,0.0355
+150.0,10.0,B_M,acc,local,Data replay,313,0.20112
+150.0,10.0,B_M,acc,local,Delayed messages,157,0.0
+150.0,10.0,B_M,acc,local,DoS,289,0.83237
+150.0,10.0,B_M,acc,local,DoS random,168,0.02339
+150.0,10.0,B_M,acc,local,DoS disruptive,589,0.41667
+150.0,10.0,B_M,acc,local,Grid Sybil,1363,0.2585
+150.0,10.0,B_M,acc,local,Data replay Sybil,496,0.18942
+150.0,10.0,B_M,acc,local,DoS random Sybil,208,0.73514
+150.0,10.0,B_M,acc,local,DoS disruptive Sybil,451,0.37277
+150.0,10.0,P_M,raw,local,Genuine,10910,0.65438
+150.0,10.0,P_M,raw,local,Constant speed,409,0.94424
+150.0,10.0,P_M,raw,local,Constant speed offset,535,0.93046
+150.0,10.0,P_M,raw,local,Random speed,430,0.94062
+150.0,10.0,P_M,raw,local,Random speed offset,444,0.91278
+150.0,10.0,P_M,raw,local,Eventual stop,220,0.9375
+150.0,10.0,P_M,raw,local,Disruptive,141,0.15094
+150.0,10.0,P_M,raw,local,Data replay,313,0.28571
+150.0,10.0,P_M,raw,local,Delayed messages,157,0.0
+150.0,10.0,P_M,raw,local,DoS,289,0.83784
+150.0,10.0,P_M,raw,local,DoS random,168,0.07955
+150.0,10.0,P_M,raw,local,DoS disruptive,589,0.37466
+150.0,10.0,P_M,raw,local,Grid Sybil,1363,0.29369
+150.0,10.0,P_M,raw,local,Data replay Sybil,496,0.47455
+150.0,10.0,P_M,raw,local,DoS random Sybil,208,0.70912
+150.0,10.0,P_M,raw,local,DoS disruptive Sybil,451,0.4218
+150.0,10.0,P_M,acc,local,Genuine,10910,0.74244
+150.0,10.0,P_M,acc,local,Constant speed,409,0.935
+150.0,10.0,P_M,acc,local,Constant speed offset,535,0.93846
+150.0,10.0,P_M,acc,local,Random speed,430,0.96009
+150.0,10.0,P_M,acc,local,Random speed offset,444,0.89383
+150.0,10.0,P_M,acc,local,Eventual stop,220,0.89372
+150.0,10.0,P_M,acc,local,Disruptive,141,0.07826
+150.0,10.0,P_M,acc,local,Data replay,313,0.25483
+150.0,10.0,P_M,acc,local,Delayed messages,157,0.0
+150.0,10.0,P_M,acc,local,DoS,289,0.81836
+150.0,10.0,P_M,acc,local,DoS random,168,0.01176
+150.0,10.0,P_M,acc,local,DoS disruptive,589,0.35475
+150.0,10.0,P_M,acc,local,Grid Sybil,1363,0.33474
+150.0,10.0,P_M,acc,local,Data replay Sybil,496,0.46858
+150.0,10.0,P_M,acc,local,DoS random Sybil,208,0.656
+150.0,10.0,P_M,acc,local,DoS disruptive Sybil,451,0.41299
+150.0,10.0,B_Rx,raw,local,Genuine,10910,0.93883
+150.0,10.0,B_Rx,raw,local,Constant speed,409,0.96296
+150.0,10.0,B_Rx,raw,local,Constant speed offset,535,0.9697
+150.0,10.0,B_Rx,raw,local,Random speed,430,0.95519
+150.0,10.0,B_Rx,raw,local,Random speed offset,444,0.9611
+150.0,10.0,B_Rx,raw,local,Eventual stop,220,0.92774
+150.0,10.0,B_Rx,raw,local,Disruptive,141,0.49547
+150.0,10.0,B_Rx,raw,local,Data replay,313,0.60561
+150.0,10.0,B_Rx,raw,local,Delayed messages,157,0.0
+150.0,10.0,B_Rx,raw,local,DoS,289,0.93814
+150.0,10.0,B_Rx,raw,local,DoS random,168,0.75789
+150.0,10.0,B_Rx,raw,local,DoS disruptive,589,0.812
+150.0,10.0,B_Rx,raw,local,Grid Sybil,1363,0.84982
+150.0,10.0,B_Rx,raw,local,Data replay Sybil,496,0.23611
+150.0,10.0,B_Rx,raw,local,DoS random Sybil,208,0.77273
+150.0,10.0,B_Rx,raw,local,DoS disruptive Sybil,451,0.19308
+150.0,10.0,B_Rx,acc,local,Genuine,10910,0.93689
+150.0,10.0,B_Rx,acc,local,Constant speed,409,0.95782
+150.0,10.0,B_Rx,acc,local,Constant speed offset,535,0.96578
+150.0,10.0,B_Rx,acc,local,Random speed,430,0.96104
+150.0,10.0,B_Rx,acc,local,Random speed offset,444,0.96879
+150.0,10.0,B_Rx,acc,local,Eventual stop,220,0.92523
+150.0,10.0,B_Rx,acc,local,Disruptive,141,0.58472
+150.0,10.0,B_Rx,acc,local,Data replay,313,0.59701
+150.0,10.0,B_Rx,acc,local,Delayed messages,157,0.0
+150.0,10.0,B_Rx,acc,local,DoS,289,0.9375
+150.0,10.0,B_Rx,acc,local,DoS random,168,0.76703
+150.0,10.0,B_Rx,acc,local,DoS disruptive,589,0.8781
+150.0,10.0,B_Rx,acc,local,Grid Sybil,1363,0.85367
+150.0,10.0,B_Rx,acc,local,Data replay Sybil,496,0.22411
+150.0,10.0,B_Rx,acc,local,DoS random Sybil,208,0.76692
+150.0,10.0,B_Rx,acc,local,DoS disruptive Sybil,451,0.19308
+150.0,10.0,P_Rx,raw,local,Genuine,10910,0.95506
+150.0,10.0,P_Rx,raw,local,Constant speed,409,0.95119
+150.0,10.0,P_Rx,raw,local,Constant speed offset,535,0.95885
+150.0,10.0,P_Rx,raw,local,Random speed,430,0.95693
+150.0,10.0,P_Rx,raw,local,Random speed offset,444,0.95491
+150.0,10.0,P_Rx,raw,local,Eventual stop,220,0.92925
+150.0,10.0,P_Rx,raw,local,Disruptive,141,0.4
+150.0,10.0,P_Rx,raw,local,Data replay,313,0.61111
+150.0,10.0,P_Rx,raw,local,Delayed messages,157,0.0
+150.0,10.0,P_Rx,raw,local,DoS,289,0.9021
+150.0,10.0,P_Rx,raw,local,DoS random,168,0.77739
+150.0,10.0,P_Rx,raw,local,DoS disruptive,589,0.78521
+150.0,10.0,P_Rx,raw,local,Grid Sybil,1363,0.85035
+150.0,10.0,P_Rx,raw,local,Data replay Sybil,496,0.64198
+150.0,10.0,P_Rx,raw,local,DoS random Sybil,208,0.78978
+150.0,10.0,P_Rx,raw,local,DoS disruptive Sybil,451,0.47393
+150.0,10.0,P_Rx,acc,local,Genuine,10910,0.94863
+150.0,10.0,P_Rx,acc,local,Constant speed,409,0.94058
+150.0,10.0,P_Rx,acc,local,Constant speed offset,535,0.9606
+150.0,10.0,P_Rx,acc,local,Random speed,430,0.96262
+150.0,10.0,P_Rx,acc,local,Random speed offset,444,0.8963
+150.0,10.0,P_Rx,acc,local,Eventual stop,220,0.88626
+150.0,10.0,P_Rx,acc,local,Disruptive,141,0.42804
+150.0,10.0,P_Rx,acc,local,Data replay,313,0.61977
+150.0,10.0,P_Rx,acc,local,Delayed messages,157,0.0
+150.0,10.0,P_Rx,acc,local,DoS,289,0.90435
+150.0,10.0,P_Rx,acc,local,DoS random,168,0.76812
+150.0,10.0,P_Rx,acc,local,DoS disruptive,589,0.85082
+150.0,10.0,P_Rx,acc,local,Grid Sybil,1363,0.84344
+150.0,10.0,P_Rx,acc,local,Data replay Sybil,496,0.63397
+150.0,10.0,P_Rx,acc,local,DoS random Sybil,208,0.77907
+150.0,10.0,P_Rx,acc,local,DoS disruptive Sybil,451,0.45136
+150.0,10.0,B_M,raw,global,Genuine,10910,0.96522
+150.0,10.0,B_M,raw,global,Constant speed,409,0.98515
+150.0,10.0,B_M,raw,global,Constant speed offset,535,0.98963
+150.0,10.0,B_M,raw,global,Random speed,430,0.98122
+150.0,10.0,B_M,raw,global,Random speed offset,444,0.98066
+150.0,10.0,B_M,raw,global,Eventual stop,220,0.93176
+150.0,10.0,B_M,raw,global,Disruptive,141,0.85517
+150.0,10.0,B_M,raw,global,Data replay,313,0.89304
+150.0,10.0,B_M,raw,global,Delayed messages,157,0.26374
+150.0,10.0,B_M,raw,global,DoS,289,0.99478
+150.0,10.0,B_M,raw,global,DoS random,168,0.90859
+150.0,10.0,B_M,raw,global,DoS disruptive,589,0.97038
+150.0,10.0,B_M,raw,global,Grid Sybil,1363,0.90115
+150.0,10.0,B_M,raw,global,Data replay Sybil,496,0.25043
+150.0,10.0,B_M,raw,global,DoS random Sybil,208,0.91275
+150.0,10.0,B_M,raw,global,DoS disruptive Sybil,451,0.60437
+150.0,10.0,B_M,acc,global,Genuine,10910,0.96649
+150.0,10.0,B_M,acc,global,Constant speed,409,0.98515
+150.0,10.0,B_M,acc,global,Constant speed offset,535,0.98868
+150.0,10.0,B_M,acc,global,Random speed,430,0.98242
+150.0,10.0,B_M,acc,global,Random speed offset,444,0.98398
+150.0,10.0,B_M,acc,global,Eventual stop,220,0.92925
+150.0,10.0,B_M,acc,global,Disruptive,141,0.89377
+150.0,10.0,B_M,acc,global,Data replay,313,0.88889
+150.0,10.0,B_M,acc,global,Delayed messages,157,0.52582
+150.0,10.0,B_M,acc,global,DoS,289,0.99478
+150.0,10.0,B_M,acc,global,DoS random,168,0.96512
+150.0,10.0,B_M,acc,global,DoS disruptive,589,0.98797
+150.0,10.0,B_M,acc,global,Grid Sybil,1363,0.90238
+150.0,10.0,B_M,acc,global,Data replay Sybil,496,0.23841
+150.0,10.0,B_M,acc,global,DoS random Sybil,208,0.91892
+150.0,10.0,B_M,acc,global,DoS disruptive Sybil,451,0.60706
+150.0,10.0,P_M,raw,global,Genuine,10910,0.98127
+150.0,10.0,P_M,raw,global,Constant speed,409,0.98405
+150.0,10.0,P_M,raw,global,Constant speed offset,535,0.99437
+150.0,10.0,P_M,raw,global,Random speed,430,0.98126
+150.0,10.0,P_M,raw,global,Random speed offset,444,0.98754
+150.0,10.0,P_M,raw,global,Eventual stop,220,0.94737
+150.0,10.0,P_M,raw,global,Disruptive,141,0.89825
+150.0,10.0,P_M,raw,global,Data replay,313,0.90878
+150.0,10.0,P_M,raw,global,Delayed messages,157,0.37306
+150.0,10.0,P_M,raw,global,DoS,289,0.99478
+150.0,10.0,P_M,raw,global,DoS random,168,0.99401
+150.0,10.0,P_M,raw,global,DoS disruptive,589,0.99745
+150.0,10.0,P_M,raw,global,Grid Sybil,1363,0.91118
+150.0,10.0,P_M,raw,global,Data replay Sybil,496,0.74374
+150.0,10.0,P_M,raw,global,DoS random Sybil,208,0.98558
+150.0,10.0,P_M,raw,global,DoS disruptive Sybil,451,0.806
+150.0,10.0,P_M,acc,global,Genuine,10910,0.97959
+150.0,10.0,P_M,acc,global,Constant speed,409,0.98405
+150.0,10.0,P_M,acc,global,Constant speed offset,535,0.99437
+150.0,10.0,P_M,acc,global,Random speed,430,0.98246
+150.0,10.0,P_M,acc,global,Random speed offset,444,0.9932
+150.0,10.0,P_M,acc,global,Eventual stop,220,0.94231
+150.0,10.0,P_M,acc,global,Disruptive,141,0.94161
+150.0,10.0,P_M,acc,global,Data replay,313,0.90971
+150.0,10.0,P_M,acc,global,Delayed messages,157,0.52582
+150.0,10.0,P_M,acc,global,DoS,289,0.99478
+150.0,10.0,P_M,acc,global,DoS random,168,0.99401
+150.0,10.0,P_M,acc,global,DoS disruptive,589,0.99659
+150.0,10.0,P_M,acc,global,Grid Sybil,1363,0.8988
+150.0,10.0,P_M,acc,global,Data replay Sybil,496,0.7451
+150.0,10.0,P_M,acc,global,DoS random Sybil,208,0.98558
+150.0,10.0,P_M,acc,global,DoS disruptive Sybil,451,0.80654
+500.0,10.0,B_M,raw,local,Genuine,48035,0.48974
+500.0,10.0,B_M,raw,local,Constant speed,1549,0.96508
+500.0,10.0,B_M,raw,local,Constant speed offset,1678,0.74788
+500.0,10.0,B_M,raw,local,Random speed,1083,0.84547
+500.0,10.0,B_M,raw,local,Random speed offset,1197,0.46603
+500.0,10.0,B_M,raw,local,Eventual stop,773,0.81268
+500.0,10.0,B_M,raw,local,Disruptive,737,0.11738
+500.0,10.0,B_M,raw,local,Data replay,1377,0.21103
+500.0,10.0,B_M,raw,local,Delayed messages,723,0.39384
+500.0,10.0,B_M,raw,local,DoS,2484,0.88241
+500.0,10.0,B_M,raw,local,DoS random,1648,0.5383
+500.0,10.0,B_M,raw,local,DoS disruptive,2561,0.71415
+500.0,10.0,B_M,raw,local,Grid Sybil,5453,0.21838
+500.0,10.0,B_M,raw,local,Data replay Sybil,1525,0.15515
+500.0,10.0,B_M,raw,local,DoS random Sybil,1949,0.90028
+500.0,10.0,B_M,raw,local,DoS disruptive Sybil,1953,0.44717
+500.0,10.0,B_M,acc,local,Genuine,48035,0.48185
+500.0,10.0,B_M,acc,local,Constant speed,1549,0.96508
+500.0,10.0,B_M,acc,local,Constant speed offset,1678,0.83236
+500.0,10.0,B_M,acc,local,Random speed,1083,0.88788
+500.0,10.0,B_M,acc,local,Random speed offset,1197,0.66034
+500.0,10.0,B_M,acc,local,Eventual stop,773,0.75387
+500.0,10.0,B_M,acc,local,Disruptive,737,0.31152
+500.0,10.0,B_M,acc,local,Data replay,1377,0.19987
+500.0,10.0,B_M,acc,local,Delayed messages,723,0.4057
+500.0,10.0,B_M,acc,local,DoS,2484,0.88908
+500.0,10.0,B_M,acc,local,DoS random,1648,0.70734
+500.0,10.0,B_M,acc,local,DoS disruptive,2561,0.78691
+500.0,10.0,B_M,acc,local,Grid Sybil,5453,0.22258
+500.0,10.0,B_M,acc,local,Data replay Sybil,1525,0.16372
+500.0,10.0,B_M,acc,local,DoS random Sybil,1949,0.89645
+500.0,10.0,B_M,acc,local,DoS disruptive Sybil,1953,0.44144
+500.0,10.0,P_M,raw,local,Genuine,48035,0.57129
+500.0,10.0,P_M,raw,local,Constant speed,1549,0.96572
+500.0,10.0,P_M,raw,local,Constant speed offset,1678,0.93189
+500.0,10.0,P_M,raw,local,Random speed,1083,0.91313
+500.0,10.0,P_M,raw,local,Random speed offset,1197,0.91242
+500.0,10.0,P_M,raw,local,Eventual stop,773,0.83885
+500.0,10.0,P_M,raw,local,Disruptive,737,0.29653
+500.0,10.0,P_M,raw,local,Data replay,1377,0.48552
+500.0,10.0,P_M,raw,local,Delayed messages,723,0.39387
+500.0,10.0,P_M,raw,local,DoS,2484,0.9081
+500.0,10.0,P_M,raw,local,DoS random,1648,0.48383
+500.0,10.0,P_M,raw,local,DoS disruptive,2561,0.68567
+500.0,10.0,P_M,raw,local,Grid Sybil,5453,0.25112
+500.0,10.0,P_M,raw,local,Data replay Sybil,1525,0.44315
+500.0,10.0,P_M,raw,local,DoS random Sybil,1949,0.94004
+500.0,10.0,P_M,raw,local,DoS disruptive Sybil,1953,0.56134
+500.0,10.0,P_M,acc,local,Genuine,48035,0.64671
+500.0,10.0,P_M,acc,local,Constant speed,1549,0.96464
+500.0,10.0,P_M,acc,local,Constant speed offset,1678,0.94721
+500.0,10.0,P_M,acc,local,Random speed,1083,0.93409
+500.0,10.0,P_M,acc,local,Random speed offset,1197,0.93856
+500.0,10.0,P_M,acc,local,Eventual stop,773,0.77249
+500.0,10.0,P_M,acc,local,Disruptive,737,0.32119
+500.0,10.0,P_M,acc,local,Data replay,1377,0.48061
+500.0,10.0,P_M,acc,local,Delayed messages,723,0.39824
+500.0,10.0,P_M,acc,local,DoS,2484,0.91273
+500.0,10.0,P_M,acc,local,DoS random,1648,0.51213
+500.0,10.0,P_M,acc,local,DoS disruptive,2561,0.70914
+500.0,10.0,P_M,acc,local,Grid Sybil,5453,0.27663
+500.0,10.0,P_M,acc,local,Data replay Sybil,1525,0.44584
+500.0,10.0,P_M,acc,local,DoS random Sybil,1949,0.92319
+500.0,10.0,P_M,acc,local,DoS disruptive Sybil,1953,0.5324
+500.0,10.0,B_Rx,raw,local,Genuine,48035,0.95106
+500.0,10.0,B_Rx,raw,local,Constant speed,1549,0.96572
+500.0,10.0,B_Rx,raw,local,Constant speed offset,1678,0.96105
+500.0,10.0,B_Rx,raw,local,Random speed,1083,0.96497
+500.0,10.0,B_Rx,raw,local,Random speed offset,1197,0.96422
+500.0,10.0,B_Rx,raw,local,Eventual stop,773,0.83119
+500.0,10.0,B_Rx,raw,local,Disruptive,737,0.65602
+500.0,10.0,B_Rx,raw,local,Data replay,1377,0.7602
+500.0,10.0,B_Rx,raw,local,Delayed messages,723,0.40395
+500.0,10.0,B_Rx,raw,local,DoS,2484,0.97272
+500.0,10.0,B_Rx,raw,local,DoS random,1648,0.90877
+500.0,10.0,B_Rx,raw,local,DoS disruptive,2561,0.90593
+500.0,10.0,B_Rx,raw,local,Grid Sybil,5453,0.86244
+500.0,10.0,B_Rx,raw,local,Data replay Sybil,1525,0.19003
+500.0,10.0,B_Rx,raw,local,DoS random Sybil,1949,0.90012
+500.0,10.0,B_Rx,raw,local,DoS disruptive Sybil,1953,0.20748
+500.0,10.0,B_Rx,acc,local,Genuine,48035,0.94954
+500.0,10.0,B_Rx,acc,local,Constant speed,1549,0.96592
+500.0,10.0,B_Rx,acc,local,Constant speed offset,1678,0.96132
+500.0,10.0,B_Rx,acc,local,Random speed,1083,0.96636
+500.0,10.0,B_Rx,acc,local,Random speed offset,1197,0.96442
+500.0,10.0,B_Rx,acc,local,Eventual stop,773,0.78873
+500.0,10.0,B_Rx,acc,local,Disruptive,737,0.7121
+500.0,10.0,B_Rx,acc,local,Data replay,1377,0.76563
+500.0,10.0,B_Rx,acc,local,Delayed messages,723,0.40395
+500.0,10.0,B_Rx,acc,local,DoS,2484,0.96339
+500.0,10.0,B_Rx,acc,local,DoS random,1648,0.93911
+500.0,10.0,B_Rx,acc,local,DoS disruptive,2561,0.94002
+500.0,10.0,B_Rx,acc,local,Grid Sybil,5453,0.86531
+500.0,10.0,B_Rx,acc,local,Data replay Sybil,1525,0.1855
+500.0,10.0,B_Rx,acc,local,DoS random Sybil,1949,0.90038
+500.0,10.0,B_Rx,acc,local,DoS disruptive Sybil,1953,0.2083
+500.0,10.0,P_Rx,raw,local,Genuine,48035,0.96712
+500.0,10.0,P_Rx,raw,local,Constant speed,1549,0.96457
+500.0,10.0,P_Rx,raw,local,Constant speed offset,1678,0.96363
+500.0,10.0,P_Rx,raw,local,Random speed,1083,0.96104
+500.0,10.0,P_Rx,raw,local,Random speed offset,1197,0.96458
+500.0,10.0,P_Rx,raw,local,Eventual stop,773,0.83504
+500.0,10.0,P_Rx,raw,local,Disruptive,737,0.6485
+500.0,10.0,P_Rx,raw,local,Data replay,1377,0.78146
+500.0,10.0,P_Rx,raw,local,Delayed messages,723,0.39735
+500.0,10.0,P_Rx,raw,local,DoS,2484,0.96301
+500.0,10.0,P_Rx,raw,local,DoS random,1648,0.9323
+500.0,10.0,P_Rx,raw,local,DoS disruptive,2561,0.90053
+500.0,10.0,P_Rx,raw,local,Grid Sybil,5453,0.86793
+500.0,10.0,P_Rx,raw,local,Data replay Sybil,1525,0.58153
+500.0,10.0,P_Rx,raw,local,DoS random Sybil,1949,0.93146
+500.0,10.0,P_Rx,raw,local,DoS disruptive Sybil,1953,0.58858
+500.0,10.0,P_Rx,acc,local,Genuine,48035,0.96257
+500.0,10.0,P_Rx,acc,local,Constant speed,1549,0.95876
+500.0,10.0,P_Rx,acc,local,Constant speed offset,1678,0.95986
+500.0,10.0,P_Rx,acc,local,Random speed,1083,0.96609
+500.0,10.0,P_Rx,acc,local,Random speed offset,1197,0.94505
+500.0,10.0,P_Rx,acc,local,Eventual stop,773,0.78455
+500.0,10.0,P_Rx,acc,local,Disruptive,737,0.69456
+500.0,10.0,P_Rx,acc,local,Data replay,1377,0.7966
+500.0,10.0,P_Rx,acc,local,Delayed messages,723,0.40437
+500.0,10.0,P_Rx,acc,local,DoS,2484,0.95047
+500.0,10.0,P_Rx,acc,local,DoS random,1648,0.96934
+500.0,10.0,P_Rx,acc,local,DoS disruptive,2561,0.9332
+500.0,10.0,P_Rx,acc,local,Grid Sybil,5453,0.86446
+500.0,10.0,P_Rx,acc,local,Data replay Sybil,1525,0.56931
+500.0,10.0,P_Rx,acc,local,DoS random Sybil,1949,0.9312
+500.0,10.0,P_Rx,acc,local,DoS disruptive Sybil,1953,0.5519
+500.0,10.0,B_M,raw,global,Genuine,48035,0.96951
+500.0,10.0,B_M,raw,global,Constant speed,1549,0.9873
+500.0,10.0,B_M,raw,global,Constant speed offset,1678,0.98528
+500.0,10.0,B_M,raw,global,Random speed,1083,0.98374
+500.0,10.0,B_M,raw,global,Random speed offset,1197,0.98398
+500.0,10.0,B_M,raw,global,Eventual stop,773,0.83997
+500.0,10.0,B_M,raw,global,Disruptive,737,0.79018
+500.0,10.0,B_M,raw,global,Data replay,1377,0.85736
+500.0,10.0,B_M,raw,global,Delayed messages,723,0.50308
+500.0,10.0,B_M,raw,global,DoS,2484,0.99395
+500.0,10.0,B_M,raw,global,DoS random,1648,0.9377
+500.0,10.0,B_M,raw,global,DoS disruptive,2561,0.95285
+500.0,10.0,B_M,raw,global,Grid Sybil,5453,0.90159
+500.0,10.0,B_M,raw,global,Data replay Sybil,1525,0.22397
+500.0,10.0,B_M,raw,global,DoS random Sybil,1949,0.92398
+500.0,10.0,B_M,raw,global,DoS disruptive Sybil,1953,0.59635
+500.0,10.0,B_M,acc,global,Genuine,48035,0.96936
+500.0,10.0,B_M,acc,global,Constant speed,1549,0.98697
+500.0,10.0,B_M,acc,global,Constant speed offset,1678,0.98588
+500.0,10.0,B_M,acc,global,Random speed,1083,0.98374
+500.0,10.0,B_M,acc,global,Random speed offset,1197,0.98602
+500.0,10.0,B_M,acc,global,Eventual stop,773,0.79549
+500.0,10.0,B_M,acc,global,Disruptive,737,0.83296
+500.0,10.0,B_M,acc,global,Data replay,1377,0.86245
+500.0,10.0,B_M,acc,global,Delayed messages,723,0.60461
+500.0,10.0,B_M,acc,global,DoS,2484,0.99113
+500.0,10.0,B_M,acc,global,DoS random,1648,0.9758
+500.0,10.0,B_M,acc,global,DoS disruptive,2561,0.97846
+500.0,10.0,B_M,acc,global,Grid Sybil,5453,0.90282
+500.0,10.0,B_M,acc,global,Data replay Sybil,1525,0.22294
+500.0,10.0,B_M,acc,global,DoS random Sybil,1949,0.92669
+500.0,10.0,B_M,acc,global,DoS disruptive Sybil,1953,0.59895
+500.0,10.0,P_M,raw,global,Genuine,48035,0.98228
+500.0,10.0,P_M,raw,global,Constant speed,1549,0.98768
+500.0,10.0,P_M,raw,global,Constant speed offset,1678,0.9904
+500.0,10.0,P_M,raw,global,Random speed,1083,0.98333
+500.0,10.0,P_M,raw,global,Random speed offset,1197,0.98696
+500.0,10.0,P_M,raw,global,Eventual stop,773,0.85861
+500.0,10.0,P_M,raw,global,Disruptive,737,0.83569
+500.0,10.0,P_M,raw,global,Data replay,1377,0.88154
+500.0,10.0,P_M,raw,global,Delayed messages,723,0.53885
+500.0,10.0,P_M,raw,global,DoS,2484,0.99414
+500.0,10.0,P_M,raw,global,DoS random,1648,0.99209
+500.0,10.0,P_M,raw,global,DoS disruptive,2561,0.99194
+500.0,10.0,P_M,raw,global,Grid Sybil,5453,0.90859
+500.0,10.0,P_M,raw,global,Data replay Sybil,1525,0.69405
+500.0,10.0,P_M,raw,global,DoS random Sybil,1949,0.99335
+500.0,10.0,P_M,raw,global,DoS disruptive Sybil,1953,0.83337
+500.0,10.0,P_M,acc,global,Genuine,48035,0.98081
+500.0,10.0,P_M,acc,global,Constant speed,1549,0.98768
+500.0,10.0,P_M,acc,global,Constant speed offset,1678,0.99191
+500.0,10.0,P_M,acc,global,Random speed,1083,0.98427
+500.0,10.0,P_M,acc,global,Random speed offset,1197,0.99116
+500.0,10.0,P_M,acc,global,Eventual stop,773,0.8134
+500.0,10.0,P_M,acc,global,Disruptive,737,0.84966
+500.0,10.0,P_M,acc,global,Data replay,1377,0.88259
+500.0,10.0,P_M,acc,global,Delayed messages,723,0.62689
+500.0,10.0,P_M,acc,global,DoS,2484,0.99313
+500.0,10.0,P_M,acc,global,DoS random,1648,0.99543
+500.0,10.0,P_M,acc,global,DoS disruptive,2561,0.99371
+500.0,10.0,P_M,acc,global,Grid Sybil,5453,0.90102
+500.0,10.0,P_M,acc,global,Data replay Sybil,1525,0.69033
+500.0,10.0,P_M,acc,global,DoS random Sybil,1949,0.99361
+500.0,10.0,P_M,acc,global,DoS disruptive Sybil,1953,0.83296

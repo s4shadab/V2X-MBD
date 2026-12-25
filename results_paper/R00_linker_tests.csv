@@ -1,0 +1,7 @@
+test,expected,linker,brute_force_reference
+T1 high-speed vehicle (105 m in a 3 s gap),change linked,True,True
+T2 evicted claimant keeps its own state,claimant's next pseudonym linked to its own track,True,True
+T3 stale track re-indexed when it transmits again,later change linked,True,True
+"T4 completeness, cell 25 m (228,495 msgs)",identical to brute force,True,True
+"T4 completeness, cell 50 m (228,495 msgs)",identical to brute force,True,True
+"T4 completeness, cell 100 m (228,495 msgs)",identical to brute force,True,True

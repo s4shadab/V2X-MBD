@@ -1,0 +1,10 @@
+archive,part,receivers,messages,honest_senders,honest_senders_with_more_than_one_alias,honest_intervals,intervals_above_1.5_s_pct
+InTAS_highway_2,Train,482,37701,482,0,35608,0.68
+InTAS_highway_2,Test,476,44259,476,0,41561,0.325
+InTAS_highway_2,Validation,152,17977,152,0,17105,0.368
+InTAS_urban_2,Train,1165,291050,1165,0,282050,0.239
+InTAS_urban_2,Test,1019,406801,1019,0,394314,0.269
+InTAS_urban_2,Validation,317,114944,317,0,111501,0.441
+InTAS_urban_7,Train,435,1271415,435,0,1239714,1.488
+InTAS_urban_7,Test,601,4653931,601,0,4572485,1.989
+InTAS_urban_7,Validation,175,168715,175,0,161783,0.859

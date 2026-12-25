@@ -1,0 +1,11 @@
+replacement,intervention,decisions,mean_prob_drop,decisions_changed_pct
+missing,top group (largest positive signed attribution),6000,0.52983,50.33333
+missing,lowest group (most negative signed attribution),6000,0.07066,5.13333
+missing,random group (average over groups),6000,0.21189,19.76944
+missing,top-5 features,6000,0.65558,68.91667
+missing,random 5 features (5 draws),6000,0.12132,10.85667
+genuine training values,top group (largest positive signed attribution),6000,0.78651,83.11667
+genuine training values,lowest group (most negative signed attribution),6000,0.03197,4.26667
+genuine training values,random group (average over groups),6000,0.20019,21.005
+genuine training values,top-5 features,6000,0.76414,80.05333
+genuine training values,random 5 features (5 draws),6000,0.10892,10.95867

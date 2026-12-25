@@ -1,0 +1,411 @@
+condition,true,pred,count
+"released traces, Proposed-S",0,0,287931
+"released traces, Proposed-S",0,2,1
+"released traces, Proposed-S",0,4,1
+"released traces, Proposed-S",0,6,1
+"released traces, Proposed-S",0,8,1
+"released traces, Proposed-S",0,12,23
+"released traces, Proposed-S",0,14,2
+"released traces, Proposed-S",0,16,43
+"released traces, Proposed-S",0,18,2
+"released traces, Proposed-S",1,0,4
+"released traces, Proposed-S",1,1,6212
+"released traces, Proposed-S",1,2,6
+"released traces, Proposed-S",1,3,18
+"released traces, Proposed-S",1,4,6
+"released traces, Proposed-S",2,0,843
+"released traces, Proposed-S",2,1,1
+"released traces, Proposed-S",2,2,5717
+"released traces, Proposed-S",2,4,3
+"released traces, Proposed-S",2,12,1
+"released traces, Proposed-S",2,16,1
+"released traces, Proposed-S",3,0,9
+"released traces, Proposed-S",3,1,22
+"released traces, Proposed-S",3,2,4
+"released traces, Proposed-S",3,3,5490
+"released traces, Proposed-S",3,4,2
+"released traces, Proposed-S",4,0,21
+"released traces, Proposed-S",4,1,4
+"released traces, Proposed-S",4,2,2
+"released traces, Proposed-S",4,3,3
+"released traces, Proposed-S",4,4,6887
+"released traces, Proposed-S",4,16,7
+"released traces, Proposed-S",5,0,10
+"released traces, Proposed-S",5,5,6062
+"released traces, Proposed-S",5,6,3
+"released traces, Proposed-S",5,7,26
+"released traces, Proposed-S",5,8,1
+"released traces, Proposed-S",5,18,1
+"released traces, Proposed-S",6,0,4
+"released traces, Proposed-S",6,5,1
+"released traces, Proposed-S",6,6,6917
+"released traces, Proposed-S",6,8,2
+"released traces, Proposed-S",7,0,1
+"released traces, Proposed-S",7,5,27
+"released traces, Proposed-S",7,6,3
+"released traces, Proposed-S",7,7,6718
+"released traces, Proposed-S",7,8,3
+"released traces, Proposed-S",8,0,24
+"released traces, Proposed-S",8,6,12
+"released traces, Proposed-S",8,7,1
+"released traces, Proposed-S",8,8,6850
+"released traces, Proposed-S",9,0,1109
+"released traces, Proposed-S",9,9,4886
+"released traces, Proposed-S",10,0,30
+"released traces, Proposed-S",10,1,8
+"released traces, Proposed-S",10,10,4687
+"released traces, Proposed-S",10,11,652
+"released traces, Proposed-S",10,17,129
+"released traces, Proposed-S",10,19,20
+"released traces, Proposed-S",11,0,61
+"released traces, Proposed-S",11,3,1
+"released traces, Proposed-S",11,10,620
+"released traces, Proposed-S",11,11,5216
+"released traces, Proposed-S",11,16,9
+"released traces, Proposed-S",11,17,182
+"released traces, Proposed-S",11,19,9
+"released traces, Proposed-S",12,0,1916
+"released traces, Proposed-S",12,4,1
+"released traces, Proposed-S",12,12,4118
+"released traces, Proposed-S",12,16,1
+"released traces, Proposed-S",12,17,1
+"released traces, Proposed-S",13,0,61
+"released traces, Proposed-S",13,13,18265
+"released traces, Proposed-S",13,15,7
+"released traces, Proposed-S",14,1,1
+"released traces, Proposed-S",14,6,1
+"released traces, Proposed-S",14,14,19776
+"released traces, Proposed-S",14,18,45
+"released traces, Proposed-S",15,0,18
+"released traces, Proposed-S",15,13,355
+"released traces, Proposed-S",15,15,18924
+"released traces, Proposed-S",15,17,34
+"released traces, Proposed-S",15,19,20
+"released traces, Proposed-S",16,0,4243
+"released traces, Proposed-S",16,2,1
+"released traces, Proposed-S",16,4,5
+"released traces, Proposed-S",16,6,1
+"released traces, Proposed-S",16,9,1
+"released traces, Proposed-S",16,12,15
+"released traces, Proposed-S",16,13,45
+"released traces, Proposed-S",16,16,20079
+"released traces, Proposed-S",17,0,30
+"released traces, Proposed-S",17,10,27
+"released traces, Proposed-S",17,11,85
+"released traces, Proposed-S",17,12,1
+"released traces, Proposed-S",17,15,4
+"released traces, Proposed-S",17,17,4861
+"released traces, Proposed-S",17,19,1539
+"released traces, Proposed-S",18,0,2
+"released traces, Proposed-S",18,4,1
+"released traces, Proposed-S",18,14,26
+"released traces, Proposed-S",18,15,1
+"released traces, Proposed-S",18,16,1
+"released traces, Proposed-S",18,18,13113
+"released traces, Proposed-S",19,0,10
+"released traces, Proposed-S",19,2,2
+"released traces, Proposed-S",19,10,1
+"released traces, Proposed-S",19,11,2
+"released traces, Proposed-S",19,12,3
+"released traces, Proposed-S",19,13,48
+"released traces, Proposed-S",19,15,1
+"released traces, Proposed-S",19,17,842
+"released traces, Proposed-S",19,19,12099
+"mixed-policy fleet, Proposed-M",0,0,267054
+"mixed-policy fleet, Proposed-M",0,2,3
+"mixed-policy fleet, Proposed-M",0,4,1
+"mixed-policy fleet, Proposed-M",0,6,1
+"mixed-policy fleet, Proposed-M",0,8,1
+"mixed-policy fleet, Proposed-M",0,11,9
+"mixed-policy fleet, Proposed-M",0,13,3
+"mixed-policy fleet, Proposed-M",0,15,1
+"mixed-policy fleet, Proposed-M",0,16,106
+"mixed-policy fleet, Proposed-M",0,17,123
+"mixed-policy fleet, Proposed-M",0,19,7
+"mixed-policy fleet, Proposed-M",1,0,10
+"mixed-policy fleet, Proposed-M",1,1,5632
+"mixed-policy fleet, Proposed-M",1,2,26
+"mixed-policy fleet, Proposed-M",1,3,55
+"mixed-policy fleet, Proposed-M",1,4,16
+"mixed-policy fleet, Proposed-M",1,16,1
+"mixed-policy fleet, Proposed-M",1,17,6
+"mixed-policy fleet, Proposed-M",1,18,9
+"mixed-policy fleet, Proposed-M",1,19,3
+"mixed-policy fleet, Proposed-M",2,0,789
+"mixed-policy fleet, Proposed-M",2,2,5224
+"mixed-policy fleet, Proposed-M",2,4,14
+"mixed-policy fleet, Proposed-M",2,17,8
+"mixed-policy fleet, Proposed-M",2,18,5
+"mixed-policy fleet, Proposed-M",3,0,13
+"mixed-policy fleet, Proposed-M",3,1,39
+"mixed-policy fleet, Proposed-M",3,2,16
+"mixed-policy fleet, Proposed-M",3,3,4975
+"mixed-policy fleet, Proposed-M",3,4,7
+"mixed-policy fleet, Proposed-M",3,10,10
+"mixed-policy fleet, Proposed-M",3,15,1
+"mixed-policy fleet, Proposed-M",3,16,1
+"mixed-policy fleet, Proposed-M",3,17,8
+"mixed-policy fleet, Proposed-M",3,18,7
+"mixed-policy fleet, Proposed-M",4,0,53
+"mixed-policy fleet, Proposed-M",4,1,3
+"mixed-policy fleet, Proposed-M",4,2,19
+"mixed-policy fleet, Proposed-M",4,3,5
+"mixed-policy fleet, Proposed-M",4,4,6278
+"mixed-policy fleet, Proposed-M",4,8,1
+"mixed-policy fleet, Proposed-M",4,11,12
+"mixed-policy fleet, Proposed-M",4,15,1
+"mixed-policy fleet, Proposed-M",4,16,5
+"mixed-policy fleet, Proposed-M",4,17,20
+"mixed-policy fleet, Proposed-M",4,18,5
+"mixed-policy fleet, Proposed-M",5,0,15
+"mixed-policy fleet, Proposed-M",5,5,5571
+"mixed-policy fleet, Proposed-M",5,6,7
+"mixed-policy fleet, Proposed-M",5,7,66
+"mixed-policy fleet, Proposed-M",5,14,1
+"mixed-policy fleet, Proposed-M",5,17,8
+"mixed-policy fleet, Proposed-M",5,18,10
+"mixed-policy fleet, Proposed-M",5,19,2
+"mixed-policy fleet, Proposed-M",6,0,56
+"mixed-policy fleet, Proposed-M",6,6,6357
+"mixed-policy fleet, Proposed-M",6,8,7
+"mixed-policy fleet, Proposed-M",6,16,4
+"mixed-policy fleet, Proposed-M",6,17,15
+"mixed-policy fleet, Proposed-M",6,18,6
+"mixed-policy fleet, Proposed-M",7,0,9
+"mixed-policy fleet, Proposed-M",7,5,53
+"mixed-policy fleet, Proposed-M",7,6,10
+"mixed-policy fleet, Proposed-M",7,7,6197
+"mixed-policy fleet, Proposed-M",7,8,14
+"mixed-policy fleet, Proposed-M",7,11,1
+"mixed-policy fleet, Proposed-M",7,16,2
+"mixed-policy fleet, Proposed-M",7,17,11
+"mixed-policy fleet, Proposed-M",7,18,8
+"mixed-policy fleet, Proposed-M",7,19,1
+"mixed-policy fleet, Proposed-M",8,0,78
+"mixed-policy fleet, Proposed-M",8,5,1
+"mixed-policy fleet, Proposed-M",8,6,21
+"mixed-policy fleet, Proposed-M",8,7,1
+"mixed-policy fleet, Proposed-M",8,8,6251
+"mixed-policy fleet, Proposed-M",8,16,2
+"mixed-policy fleet, Proposed-M",8,17,8
+"mixed-policy fleet, Proposed-M",8,18,1
+"mixed-policy fleet, Proposed-M",9,0,1031
+"mixed-policy fleet, Proposed-M",9,9,4466
+"mixed-policy fleet, Proposed-M",9,17,3
+"mixed-policy fleet, Proposed-M",9,19,32
+"mixed-policy fleet, Proposed-M",10,0,31
+"mixed-policy fleet, Proposed-M",10,1,18
+"mixed-policy fleet, Proposed-M",10,10,3783
+"mixed-policy fleet, Proposed-M",10,11,1074
+"mixed-policy fleet, Proposed-M",10,12,1
+"mixed-policy fleet, Proposed-M",10,15,1
+"mixed-policy fleet, Proposed-M",10,16,1
+"mixed-policy fleet, Proposed-M",10,17,76
+"mixed-policy fleet, Proposed-M",10,18,1
+"mixed-policy fleet, Proposed-M",10,19,139
+"mixed-policy fleet, Proposed-M",11,0,80
+"mixed-policy fleet, Proposed-M",11,2,2
+"mixed-policy fleet, Proposed-M",11,4,2
+"mixed-policy fleet, Proposed-M",11,6,3
+"mixed-policy fleet, Proposed-M",11,7,3
+"mixed-policy fleet, Proposed-M",11,9,1
+"mixed-policy fleet, Proposed-M",11,10,379
+"mixed-policy fleet, Proposed-M",11,11,4835
+"mixed-policy fleet, Proposed-M",11,16,2
+"mixed-policy fleet, Proposed-M",11,17,262
+"mixed-policy fleet, Proposed-M",11,18,1
+"mixed-policy fleet, Proposed-M",11,19,121
+"mixed-policy fleet, Proposed-M",12,0,1980
+"mixed-policy fleet, Proposed-M",12,4,1
+"mixed-policy fleet, Proposed-M",12,10,4
+"mixed-policy fleet, Proposed-M",12,11,10
+"mixed-policy fleet, Proposed-M",12,12,3531
+"mixed-policy fleet, Proposed-M",12,16,1
+"mixed-policy fleet, Proposed-M",12,17,1
+"mixed-policy fleet, Proposed-M",12,19,4
+"mixed-policy fleet, Proposed-M",13,0,146
+"mixed-policy fleet, Proposed-M",13,13,16807
+"mixed-policy fleet, Proposed-M",13,16,1
+"mixed-policy fleet, Proposed-M",13,17,4
+"mixed-policy fleet, Proposed-M",13,19,13
+"mixed-policy fleet, Proposed-M",14,0,1
+"mixed-policy fleet, Proposed-M",14,14,18205
+"mixed-policy fleet, Proposed-M",14,15,84
+"mixed-policy fleet, Proposed-M",14,18,151
+"mixed-policy fleet, Proposed-M",15,0,25
+"mixed-policy fleet, Proposed-M",15,4,1
+"mixed-policy fleet, Proposed-M",15,9,1
+"mixed-policy fleet, Proposed-M",15,13,341
+"mixed-policy fleet, Proposed-M",15,14,60
+"mixed-policy fleet, Proposed-M",15,15,17150
+"mixed-policy fleet, Proposed-M",15,16,2
+"mixed-policy fleet, Proposed-M",15,17,19
+"mixed-policy fleet, Proposed-M",15,19,139
+"mixed-policy fleet, Proposed-M",16,0,4164
+"mixed-policy fleet, Proposed-M",16,2,2
+"mixed-policy fleet, Proposed-M",16,4,1
+"mixed-policy fleet, Proposed-M",16,10,4
+"mixed-policy fleet, Proposed-M",16,11,8
+"mixed-policy fleet, Proposed-M",16,12,3
+"mixed-policy fleet, Proposed-M",16,13,44
+"mixed-policy fleet, Proposed-M",16,15,3
+"mixed-policy fleet, Proposed-M",16,16,18672
+"mixed-policy fleet, Proposed-M",16,17,20
+"mixed-policy fleet, Proposed-M",16,18,3
+"mixed-policy fleet, Proposed-M",16,19,1
+"mixed-policy fleet, Proposed-M",17,0,210
+"mixed-policy fleet, Proposed-M",17,1,15
+"mixed-policy fleet, Proposed-M",17,2,7
+"mixed-policy fleet, Proposed-M",17,3,2
+"mixed-policy fleet, Proposed-M",17,4,16
+"mixed-policy fleet, Proposed-M",17,5,3
+"mixed-policy fleet, Proposed-M",17,6,2
+"mixed-policy fleet, Proposed-M",17,7,2
+"mixed-policy fleet, Proposed-M",17,9,33
+"mixed-policy fleet, Proposed-M",17,10,18
+"mixed-policy fleet, Proposed-M",17,11,122
+"mixed-policy fleet, Proposed-M",17,12,1
+"mixed-policy fleet, Proposed-M",17,15,2
+"mixed-policy fleet, Proposed-M",17,16,7
+"mixed-policy fleet, Proposed-M",17,17,3455
+"mixed-policy fleet, Proposed-M",17,18,4
+"mixed-policy fleet, Proposed-M",17,19,2537
+"mixed-policy fleet, Proposed-M",18,0,15
+"mixed-policy fleet, Proposed-M",18,4,1
+"mixed-policy fleet, Proposed-M",18,7,1
+"mixed-policy fleet, Proposed-M",18,14,3
+"mixed-policy fleet, Proposed-M",18,16,2
+"mixed-policy fleet, Proposed-M",18,17,2
+"mixed-policy fleet, Proposed-M",18,18,12559
+"mixed-policy fleet, Proposed-M",19,0,318
+"mixed-policy fleet, Proposed-M",19,1,4
+"mixed-policy fleet, Proposed-M",19,2,8
+"mixed-policy fleet, Proposed-M",19,3,3
+"mixed-policy fleet, Proposed-M",19,4,5
+"mixed-policy fleet, Proposed-M",19,6,6
+"mixed-policy fleet, Proposed-M",19,7,4
+"mixed-policy fleet, Proposed-M",19,8,1
+"mixed-policy fleet, Proposed-M",19,9,34
+"mixed-policy fleet, Proposed-M",19,11,3
+"mixed-policy fleet, Proposed-M",19,12,8
+"mixed-policy fleet, Proposed-M",19,13,49
+"mixed-policy fleet, Proposed-M",19,15,2
+"mixed-policy fleet, Proposed-M",19,16,15
+"mixed-policy fleet, Proposed-M",19,17,181
+"mixed-policy fleet, Proposed-M",19,18,30
+"mixed-policy fleet, Proposed-M",19,19,11773
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",0,0,24849
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",0,11,17
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",0,13,6
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",0,15,3
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",0,16,24
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",0,17,8
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",0,19,13
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",5,0,4
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",5,5,738
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",5,6,14
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",5,7,16
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",5,18,1
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",5,19,6
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",6,0,26
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",6,6,935
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",6,7,2
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",6,8,1
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",6,14,1
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",6,16,2
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",6,17,2
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",6,18,3
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",6,19,4
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",7,0,4
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",7,5,13
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",7,7,608
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",7,8,4
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",7,16,2
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",7,17,1
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",7,18,4
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",7,19,4
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",8,0,26
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",8,6,8
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",8,7,2
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",8,8,713
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",8,19,2
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",9,0,109
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",9,9,344
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",9,19,4
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",10,0,28
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",10,7,1
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",10,10,233
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",10,11,41
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",10,14,7
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",10,15,19
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",10,16,6
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",10,17,6
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",10,18,10
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",10,19,19
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",11,0,62
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",11,7,1
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",11,9,1
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",11,10,86
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",11,11,509
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",11,14,1
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",11,15,14
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",11,16,4
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",11,17,53
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",11,18,2
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",11,19,19
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",12,0,347
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",12,12,42
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",12,15,1
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",12,17,1
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",13,0,56
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",13,13,1008
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",13,17,1
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",14,7,1
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",14,10,4
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",14,14,567
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",14,15,2
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",14,18,64
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",15,0,27
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",15,9,2
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",15,10,87
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",15,11,24
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",15,13,18
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",15,14,32
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",15,15,1034
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",15,16,2
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",15,17,9
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",15,18,9
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",15,19,26
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",16,0,552
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",16,10,1
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",16,13,1
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",16,16,2131
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",16,19,1
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",17,0,162
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",17,5,2
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",17,6,2
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",17,9,1
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",17,10,4
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",17,11,8
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",17,16,5
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",17,17,444
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",17,18,15
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",17,19,225
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",18,0,6
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",18,14,2
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",18,16,1
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",18,17,1
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",18,18,756
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",18,19,14
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",19,0,434
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",19,5,3
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",19,6,8
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",19,7,3
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",19,8,2
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",19,9,16
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",19,11,1
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",19,12,1
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",19,16,18
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",19,17,25
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",19,18,50
+"single receivers (R = 300 m, 10% loss), Proposed-Rx",19,19,503

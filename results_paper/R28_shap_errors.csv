@@ -1,0 +1,4 @@
+decisions,n,Per-message kinematics,Identity timing,Motion history,Road-map plausibility,Cross-identity evidence,Track linking
+correct decisions,5389,15.78,14.42,51.5,5.53,9.63,3.15
+missed attacks,301,5.94,5.57,68.34,10.15,7.85,2.16
+wrong attack class,310,9.74,20.39,29.33,3.04,26.59,10.91

@@ -1,0 +1,17 @@
+policy,model,honest_test_vehicles,message_false_alarm_pct,vehicles_with_any_flag_pct,vehicles_with_3_or_more_flags_pct,vehicles_majority_flagged_pct
+none,Proposed-M,2589,0.014,1.197,0.039,0.0
+none,Cross-identity only,2589,0.005,0.463,0.039,0.0
+none,Baseline-M,2589,0.009,0.502,0.154,0.0
+none,Published pipeline,2589,0.014,1.159,0.116,0.0
+60,Proposed-M,2589,0.035,1.893,0.348,0.0
+60,Cross-identity only,2589,0.041,3.94,0.116,0.0
+60,Baseline-M,2589,1.635,91.039,24.99,0.0
+60,Published pipeline,2589,8.569,91.773,86.365,0.0
+60s10,Proposed-M,2589,0.123,6.991,0.927,0.0
+60s10,Cross-identity only,2589,0.036,3.013,0.077,0.0
+60s10,Baseline-M,2589,1.762,87.872,19.544,0.0
+60s10,Published pipeline,2589,9.369,88.413,83.739,0.154
+mix,Proposed-M,2589,0.095,6.334,0.811,0.0
+mix,Cross-identity only,2589,0.042,3.708,0.116,0.0
+mix,Baseline-M,2589,1.695,89.764,22.905,0.0
+mix,Published pipeline,2589,8.926,90.189,85.4,0.077

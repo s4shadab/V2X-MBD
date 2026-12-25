@@ -1,0 +1,26 @@
+view,intervals,median_s,share_within_0.95_1.05_s_pct,share_above_1.5_s_pct
+"single receiver, R=300 m, loss 0%",26105,1.0,92.2582,7.7418
+"single receiver, R=300 m, loss 10%",23401,1.0,83.7443,16.2557
+"single receiver, R=300 m, loss 30%",17897,1.0,66.1508,33.8492
+"single receiver, R=150 m, loss 10%",10093,1.0,85.1382,14.8618
+"single receiver, R=500 m, loss 10%",45576,1.0,82.9143,17.0857
+"global, class 0 Genuine",1883275,1.0,100.0,0.0
+"global, class 1 Constant position",43263,1.0,100.0,0.0
+"global, class 2 Constant position offset",43177,1.0,100.0,0.0
+"global, class 3 Random position",43467,1.0,100.0,0.0
+"global, class 4 Random position offset",42186,1.0,100.0,0.0
+"global, class 5 Constant speed",41535,1.0,100.0,0.0
+"global, class 6 Constant speed offset",43970,1.0,100.0,0.0
+"global, class 7 Random speed",41869,1.0,100.0,0.0
+"global, class 8 Random speed offset",42194,1.0,100.0,0.0
+"global, class 9 Eventual stop",42401,1.0,100.0,0.0
+"global, class 10 Disruptive",42874,1.0,100.0,0.0
+"global, class 11 Data replay",43948,1.0,100.0,0.0
+"global, class 12 Delayed messages",42728,1.0,100.0,0.0
+"global, class 13 DoS",130915,0.25,0.0,0.0
+"global, class 14 DoS random",126335,0.25,0.0,0.0
+"global, class 15 DoS disruptive",128881,0.25,0.0,0.0
+"global, class 16 Grid Sybil",175002,0.1667,0.0,0.0
+"global, class 17 Data replay Sybil",43921,1.0,100.0,0.0
+"global, class 18 DoS random Sybil",86493,0.5,0.0,0.0
+"global, class 19 DoS disruptive Sybil",81711,0.5,0.0,0.0

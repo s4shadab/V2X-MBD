@@ -1,0 +1,5 @@
+feature_set,config,eta,max_depth,best_iteration,val_macro_f1
+B,0,0.1,6,145,0.87122
+B,1,0.1,8,79,0.87131
+X,0,0.1,6,146,0.92551
+X,1,0.1,8,114,0.92581

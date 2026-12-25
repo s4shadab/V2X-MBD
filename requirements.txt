@@ -1,0 +1,9 @@
+# Tested versions (Python 3.12)
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.10.0
+xgboost==3.5.0
+torch==2.16.0        # CPU build is enough (exp16)
+matplotlib==3.11.2
+psutil          # optional: records the RAM size in the provenance file

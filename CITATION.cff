@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "V2X-MBD"
+version: 1.0.0
+authors:
+  - family-names: Alam
+    given-names: Shadab
+    affiliation: "Department of Computer Sciences, College of Engineering and Computer Sciences, Jazan University, Jazan, Saudi Arabia"
+type: software
+license: MIT
